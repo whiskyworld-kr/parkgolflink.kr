@@ -1,0 +1,560 @@
+{
+  "generated_at": "2027-01-01T05:50:12+0900",
+  "cb": "1798750212",
+  "main_sha": "f29fd04",
+  "gh_pages_sha": "a19ab47",
+  "prev_gh_pages": "8b6829a",
+  "fails": [],
+  "sitemap": {
+    "http": 200,
+    "urls": 93
+  },
+  "all_urls": {
+    "ok200": 93,
+    "index_follow": 93,
+    "noindex": 0,
+    "banned": 0,
+    "mihwakin": 0,
+    "check_need_total": 39,
+    "phone_check": 39,
+    "tech_tokens": 0,
+    "region_same_as_dist": 18,
+    "region_bad": [],
+    "non_region_same_as_dist": 75,
+    "non_region_bad": [],
+    "non_region_same_as_prev": 75,
+    "non_region_changed_since_prev": [],
+    "bad": []
+  },
+  "details": {
+    "regions": {
+      "seoul": {
+        "count": 5,
+        "lead": "서울에 있는 파크골프장 5곳입니다. 예약 방법, 타지역 주민 이용 여부, 이용료, 홀 수를 구장마다 정리했습니다.",
+        "lead_ok": true,
+        "chip": [
+          "2026년 12월 31일 확인"
+        ],
+        "chip_ok": true,
+        "h2": [
+          "공식 출처 · 최종 확인일",
+          "함께 보면 좋은 가이드"
+        ],
+        "confirmed_heading": false,
+        "cards": 5,
+        "cards_ok": true,
+        "source_links_in_cards": 5,
+        "source_rows": [
+          "각 구장 페이지의 공식 출처 링크",
+          "2026-12-31"
+        ],
+        "old_hits": {},
+        "ok": true
+      },
+      "gyeonggi": {
+        "count": 7,
+        "lead": "경기에 있는 파크골프장 7곳입니다. 예약 방법, 타지역 주민 이용 여부, 이용료, 홀 수를 구장마다 정리했습니다.",
+        "lead_ok": true,
+        "chip": [
+          "2026년 12월 31일 확인"
+        ],
+        "chip_ok": true,
+        "h2": [
+          "공식 출처 · 최종 확인일",
+          "함께 보면 좋은 가이드"
+        ],
+        "confirmed_heading": false,
+        "cards": 7,
+        "cards_ok": true,
+        "source_links_in_cards": 7,
+        "source_rows": [
+          "각 구장 페이지의 공식 출처 링크",
+          "2026-12-31"
+        ],
+        "old_hits": {},
+        "ok": true
+      },
+      "incheon": {
+        "count": 2,
+        "lead": "인천에 있는 파크골프장 2곳입니다. 예약 방법, 타지역 주민 이용 여부, 이용료, 홀 수를 구장마다 정리했습니다.",
+        "lead_ok": true,
+        "chip": [
+          "2026년 12월 31일 확인"
+        ],
+        "chip_ok": true,
+        "h2": [
+          "공식 출처 · 최종 확인일",
+          "함께 보면 좋은 가이드"
+        ],
+        "confirmed_heading": false,
+        "cards": 2,
+        "cards_ok": true,
+        "source_links_in_cards": 2,
+        "source_rows": [
+          "각 구장 페이지의 공식 출처 링크",
+          "2026-12-31"
+        ],
+        "old_hits": {},
+        "ok": true
+      },
+      "gangwon": {
+        "count": 5,
+        "lead": "강원에 있는 파크골프장 5곳입니다. 예약 방법, 타지역 주민 이용 여부, 이용료, 홀 수를 구장마다 정리했습니다.",
+        "lead_ok": true,
+        "chip": [
+          "2026년 12월 31일 확인"
+        ],
+        "chip_ok": true,
+        "h2": [
+          "공식 출처 · 최종 확인일",
+          "함께 보면 좋은 가이드"
+        ],
+        "confirmed_heading": false,
+        "cards": 5,
+        "cards_ok": true,
+        "source_links_in_cards": 5,
+        "source_rows": [
+          "각 구장 페이지의 공식 출처 링크",
+          "2026-12-31"
+        ],
+        "old_hits": {},
+        "ok": true
+      },
+      "chungbuk": {
+        "count": 1,
+        "lead": "충북에 있는 파크골프장 1곳입니다. 예약 방법, 타지역 주민 이용 여부, 이용료, 홀 수를 구장마다 정리했습니다.",
+        "lead_ok": true,
+        "chip": [
+          "2026년 12월 31일 확인"
+        ],
+        "chip_ok": true,
+        "h2": [
+          "공식 출처 · 최종 확인일",
+          "함께 보면 좋은 가이드"
+        ],
+        "confirmed_heading": false,
+        "cards": 1,
+        "cards_ok": true,
+        "source_links_in_cards": 1,
+        "source_rows": [
+          "각 구장 페이지의 공식 출처 링크",
+          "2026-12-31"
+        ],
+        "old_hits": {},
+        "ok": true
+      },
+      "chungnam": {
+        "count": 3,
+        "lead": "충남에 있는 파크골프장 3곳입니다. 예약 방법, 타지역 주민 이용 여부, 이용료, 홀 수를 구장마다 정리했습니다.",
+        "lead_ok": true,
+        "chip": [
+          "2026년 12월 31일 확인"
+        ],
+        "chip_ok": true,
+        "h2": [
+          "공식 출처 · 최종 확인일",
+          "함께 보면 좋은 가이드"
+        ],
+        "confirmed_heading": false,
+        "cards": 3,
+        "cards_ok": true,
+        "source_links_in_cards": 3,
+        "source_rows": [
+          "각 구장 페이지의 공식 출처 링크",
+          "2026-12-31"
+        ],
+        "old_hits": {},
+        "ok": true
+      },
+      "daejeon": {
+        "count": 3,
+        "lead": "대전에 있는 파크골프장 3곳입니다. 예약 방법, 타지역 주민 이용 여부, 이용료, 홀 수를 구장마다 정리했습니다.",
+        "lead_ok": true,
+        "chip": [
+          "2026년 12월 31일 확인"
+        ],
+        "chip_ok": true,
+        "h2": [
+          "공식 출처 · 최종 확인일",
+          "함께 보면 좋은 가이드"
+        ],
+        "confirmed_heading": false,
+        "cards": 3,
+        "cards_ok": true,
+        "source_links_in_cards": 3,
+        "source_rows": [
+          "각 구장 페이지의 공식 출처 링크",
+          "2026-12-31"
+        ],
+        "old_hits": {},
+        "ok": true
+      },
+      "sejong": {
+        "count": 1,
+        "lead": "세종에 있는 파크골프장 1곳입니다. 예약 방법, 타지역 주민 이용 여부, 이용료, 홀 수를 구장마다 정리했습니다.",
+        "lead_ok": true,
+        "chip": [
+          "2026년 12월 31일 확인"
+        ],
+        "chip_ok": true,
+        "h2": [
+          "공식 출처 · 최종 확인일",
+          "함께 보면 좋은 가이드"
+        ],
+        "confirmed_heading": false,
+        "cards": 1,
+        "cards_ok": true,
+        "source_links_in_cards": 1,
+        "source_rows": [
+          "각 구장 페이지의 공식 출처 링크",
+          "2026-12-31"
+        ],
+        "old_hits": {},
+        "ok": true
+      },
+      "jeonbuk": {
+        "count": 3,
+        "lead": "전북에 있는 파크골프장 3곳입니다. 예약 방법, 타지역 주민 이용 여부, 이용료, 홀 수를 구장마다 정리했습니다.",
+        "lead_ok": true,
+        "chip": [
+          "2026년 12월 31일 확인"
+        ],
+        "chip_ok": true,
+        "h2": [
+          "공식 출처 · 최종 확인일",
+          "함께 보면 좋은 가이드"
+        ],
+        "confirmed_heading": false,
+        "cards": 3,
+        "cards_ok": true,
+        "source_links_in_cards": 3,
+        "source_rows": [
+          "각 구장 페이지의 공식 출처 링크",
+          "2026-12-31"
+        ],
+        "old_hits": {},
+        "ok": true
+      },
+      "jeonnam": {
+        "count": 2,
+        "lead": "전남에 있는 파크골프장 2곳입니다. 예약 방법, 타지역 주민 이용 여부, 이용료, 홀 수를 구장마다 정리했습니다.",
+        "lead_ok": true,
+        "chip": [
+          "2026년 12월 31일 확인"
+        ],
+        "chip_ok": true,
+        "h2": [
+          "공식 출처 · 최종 확인일",
+          "함께 보면 좋은 가이드"
+        ],
+        "confirmed_heading": false,
+        "cards": 2,
+        "cards_ok": true,
+        "source_links_in_cards": 2,
+        "source_rows": [
+          "각 구장 페이지의 공식 출처 링크",
+          "2026-12-31"
+        ],
+        "old_hits": {},
+        "ok": true
+      },
+      "gwangju": {
+        "count": 1,
+        "lead": "광주에 있는 파크골프장 1곳입니다. 예약 방법, 타지역 주민 이용 여부, 이용료, 홀 수를 구장마다 정리했습니다.",
+        "lead_ok": true,
+        "chip": [
+          "2026년 12월 31일 확인"
+        ],
+        "chip_ok": true,
+        "h2": [
+          "공식 출처 · 최종 확인일",
+          "함께 보면 좋은 가이드"
+        ],
+        "confirmed_heading": false,
+        "cards": 1,
+        "cards_ok": true,
+        "source_links_in_cards": 1,
+        "source_rows": [
+          "각 구장 페이지의 공식 출처 링크",
+          "2026-12-31"
+        ],
+        "old_hits": {},
+        "ok": true
+      },
+      "gyeongbuk": {
+        "count": 5,
+        "lead": "경북에 있는 파크골프장 5곳입니다. 예약 방법, 타지역 주민 이용 여부, 이용료, 홀 수를 구장마다 정리했습니다.",
+        "lead_ok": true,
+        "chip": [
+          "2026년 12월 31일 확인"
+        ],
+        "chip_ok": true,
+        "h2": [
+          "공식 출처 · 최종 확인일",
+          "함께 보면 좋은 가이드"
+        ],
+        "confirmed_heading": false,
+        "cards": 5,
+        "cards_ok": true,
+        "source_links_in_cards": 5,
+        "source_rows": [
+          "각 구장 페이지의 공식 출처 링크",
+          "2026-12-31"
+        ],
+        "old_hits": {},
+        "ok": true
+      },
+      "gyeongnam": {
+        "count": 4,
+        "lead": "경남에 있는 파크골프장 4곳입니다. 예약 방법, 타지역 주민 이용 여부, 이용료, 홀 수를 구장마다 정리했습니다.",
+        "lead_ok": true,
+        "chip": [
+          "2026년 12월 31일 확인"
+        ],
+        "chip_ok": true,
+        "h2": [
+          "공식 출처 · 최종 확인일",
+          "함께 보면 좋은 가이드"
+        ],
+        "confirmed_heading": false,
+        "cards": 4,
+        "cards_ok": true,
+        "source_links_in_cards": 4,
+        "source_rows": [
+          "각 구장 페이지의 공식 출처 링크",
+          "2026-12-31"
+        ],
+        "old_hits": {},
+        "ok": true
+      },
+      "daegu": {
+        "count": 3,
+        "lead": "대구에 있는 파크골프장 3곳입니다. 예약 방법, 타지역 주민 이용 여부, 이용료, 홀 수를 구장마다 정리했습니다.",
+        "lead_ok": true,
+        "chip": [
+          "2026년 12월 31일 확인"
+        ],
+        "chip_ok": true,
+        "h2": [
+          "공식 출처 · 최종 확인일",
+          "함께 보면 좋은 가이드"
+        ],
+        "confirmed_heading": false,
+        "cards": 3,
+        "cards_ok": true,
+        "source_links_in_cards": 3,
+        "source_rows": [
+          "각 구장 페이지의 공식 출처 링크",
+          "2026-12-31"
+        ],
+        "old_hits": {},
+        "ok": true
+      },
+      "busan": {
+        "count": 3,
+        "lead": "부산에 있는 파크골프장 3곳입니다. 예약 방법, 타지역 주민 이용 여부, 이용료, 홀 수를 구장마다 정리했습니다.",
+        "lead_ok": true,
+        "chip": [
+          "2026년 12월 31일 확인"
+        ],
+        "chip_ok": true,
+        "h2": [
+          "공식 출처 · 최종 확인일",
+          "함께 보면 좋은 가이드"
+        ],
+        "confirmed_heading": false,
+        "cards": 3,
+        "cards_ok": true,
+        "source_links_in_cards": 3,
+        "source_rows": [
+          "각 구장 페이지의 공식 출처 링크",
+          "2026-12-31"
+        ],
+        "old_hits": {},
+        "ok": true
+      },
+      "ulsan": {
+        "count": 1,
+        "lead": "울산에 있는 파크골프장 1곳입니다. 예약 방법, 타지역 주민 이용 여부, 이용료, 홀 수를 구장마다 정리했습니다.",
+        "lead_ok": true,
+        "chip": [
+          "2026년 12월 31일 확인"
+        ],
+        "chip_ok": true,
+        "h2": [
+          "공식 출처 · 최종 확인일",
+          "함께 보면 좋은 가이드"
+        ],
+        "confirmed_heading": false,
+        "cards": 1,
+        "cards_ok": true,
+        "source_links_in_cards": 1,
+        "source_rows": [
+          "각 구장 페이지의 공식 출처 링크",
+          "2026-12-31"
+        ],
+        "old_hits": {},
+        "ok": true
+      },
+      "jeju": {
+        "count": 1,
+        "lead": "제주에 있는 파크골프장 1곳입니다. 예약 방법, 타지역 주민 이용 여부, 이용료, 홀 수를 구장마다 정리했습니다.",
+        "lead_ok": true,
+        "chip": [
+          "2026년 12월 31일 확인"
+        ],
+        "chip_ok": true,
+        "h2": [
+          "공식 출처 · 최종 확인일",
+          "함께 보면 좋은 가이드"
+        ],
+        "confirmed_heading": false,
+        "cards": 1,
+        "cards_ok": true,
+        "source_links_in_cards": 1,
+        "source_rows": [
+          "각 구장 페이지의 공식 출처 링크",
+          "2026-12-31"
+        ],
+        "old_hits": {},
+        "ok": true
+      }
+    },
+    "bad": []
+  },
+  "index": {
+    "http": 200,
+    "h1": "전국 17개 시·도 파크골프장 50곳",
+    "h1_ok": true,
+    "lead": "지역 이름을 눌러 그 지역 구장만 모아 보거나, 구장 이름·지역으로 검색하고 조건을 골라 찾아보세요.",
+    "lead_ok": true,
+    "chips": [
+      "2026년 12월 31일 확인"
+    ],
+    "chip_ok": true,
+    "tiles": [
+      {
+        "slug": "free",
+        "title": "무료 파크골프장",
+        "desc": "돈 내지 않고 칠 수 있는 곳",
+        "count": "15곳"
+      },
+      {
+        "slug": "non-resident",
+        "title": "관외 이용 가능 파크골프장",
+        "desc": "타지역 주민도 갈 수 있는 곳",
+        "count": "12곳"
+      },
+      {
+        "slug": "online-reservation",
+        "title": "온라인 예약 가능 파크골프장",
+        "desc": "집에서 미리 예약할 수 있는 곳",
+        "count": "34곳"
+      },
+      {
+        "slug": "open-monday",
+        "title": "월요일 여는 파크골프장",
+        "desc": "월요일에도 여는 곳",
+        "count": "7곳"
+      }
+    ],
+    "tiles_ok": true,
+    "old_tile_desc_hits": {},
+    "region_tiles": 17,
+    "region_tile_sum": 50,
+    "region_tiles_ok": true,
+    "cards": 50,
+    "notice": "원하는 구장을 못 찾았거나, 다녀와 보니 안내와 다른 점이 있으면 문의하기 로 알려 주세요.",
+    "notice_ok": true,
+    "old_hits": {},
+    "title": "지역별 파크골프장 — 전국 17개 시·도 | 파크골프링크",
+    "ok": true
+  },
+  "fixed": {
+    "robots.txt": {
+      "http": 200,
+      "same": true,
+      "same_prev": true,
+      "sha256": "d91b490ca7254910f2767b7655869d763fa40b0eee84c3b814578ec87a732a0e"
+    },
+    "sitemap.xml": {
+      "http": 200,
+      "same": true,
+      "same_prev": true,
+      "sha256": "c5e7befddf6bcae18968ae7de27361a6f383c87fba3c3e40229ed343c9b2c7e4"
+    },
+    "google86024c57f47f9ef7.html": {
+      "http": 200,
+      "same": true,
+      "same_prev": true,
+      "sha256": "0deb59a05d8e421b9a4f2b987d4d86b52d4a708c01aaed0866a479ae63718648"
+    },
+    "CNAME": {
+      "http": 200,
+      "same": true,
+      "same_prev": true,
+      "sha256": "16cf886ca414cd5a7fd35cba2b43c2a43245bc4598710e120f10c61aa5f4ee0f"
+    },
+    ".nojekyll": {
+      "http": 200,
+      "same": true,
+      "same_prev": true,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  "playwright": {
+    "console_errors": [],
+    "page_errors": [],
+    "http_ge_400": [],
+    "shots": {
+      "region-index-m360.png": "/workspace/downloads/parkgolf_region_20270101/region-index-m360.png",
+      "region-seoul-m360.png": "/workspace/downloads/parkgolf_region_20270101/region-seoul-m360.png"
+    },
+    "pages": {
+      "/region/": {
+        "status": 200,
+        "metrics": {
+          "overflowPx": 0,
+          "h1Visible": true,
+          "h1": "전국 17개 시·도 파크골프장 50곳",
+          "lead": "지역 이름을 눌러 그 지역 구장만 모아 보거나, 구장 이름·지역으로 검색하고 조건을 골라 찾아보세요.",
+          "chips": [
+            "2026년 12월 31일 확인"
+          ],
+          "h2": [
+            "시·도별 구장 수",
+            "테마별로 찾기",
+            "전체 구장 검색"
+          ],
+          "cards": 50,
+          "bodyFont": 17
+        },
+        "filters": {
+          "free": "표시 15곳",
+          "monday": "표시 7곳",
+          "all": "표시 50곳"
+        }
+      },
+      "/region/seoul/": {
+        "status": 200,
+        "metrics": {
+          "overflowPx": 0,
+          "h1Visible": true,
+          "h1": "서울특별시 파크골프장",
+          "lead": "서울에 있는 파크골프장 5곳입니다. 예약 방법, 타지역 주민 이용 여부, 이용료, 홀 수를 구장마다 정리했습니다.",
+          "chips": [
+            "2026년 12월 31일 확인"
+          ],
+          "h2": [
+            "공식 출처 · 최종 확인일",
+            "함께 보면 좋은 가이드"
+          ],
+          "cards": 5,
+          "bodyFont": 17
+        },
+        "filters": null
+      }
+    }
+  },
+  "pass": true
+}

@@ -393,6 +393,29 @@ python3 scripts/qa_pre_adsense.py   # PRE-ADSENSE 전체 QA (93페이지 × 3뷰
 - **배포·라이브 검증**(`scripts/verify_live_home_20270101.py` → `qa/live_verify_home_20270101.json`): `main` `e868f29` · `gh-pages` `8b6829a`(dist 동기화, 부모 `265520b`) · GitHub Pages build `status: built`(commit `8b6829a`). `sitemap.xml` 93 URL 전수(`?cb=`) HTTP **200 93/93** · `index,follow` **93/93** · 금지어 0 · `미확인` 0 · `확인 필요` 39건 전부 `전화 확인 필요` · 기술 토큰 0 · 비홈 92페이지 라이브 sha256 = 로컬 dist(변경 없음). 홈: 새 h1·리드 노출, 옛 문구 0(`네 칸으로 먼저 봅니다`·`가기 전에 꼭 알아야 할`·옛 테마 설명 4개·`정보 기준`·`공식 출처 우선`·`데이터 기준일`), 테마 타일 4개(15/12/34/7곳)·`8곳` 0, 한 줄 알약 1개. `robots.txt`·`sitemap.xml`·`google86024c57f47f9ef7.html`·`CNAME`·`.nojekyll` 해시 무변경. 라이브 Playwright 360×780(2x) 홈: overflow 0px · console 0 · pageerror 0 · HTTP ≥400 0 · h1 표시.
 - **스크린샷(라이브 360px, 2x)**: `/workspace/downloads/parkgolf_home_20270101/home-m360.png`(+ 같은 폴더 `home-m360-themes.png` · `home-m360-bottom.png`).
 
+## AI 문구 정리 — region 카피 자연화 (PG-AI-COPYFIX-20270101, 2027-01-01)
+
+`ai_copyfix.json` 의 `page_fixes.region` 2건과 `template_fixes`(상단 확인일 1회·'확인된 구장' 정리·편집자 시점 삭제)를 지역 18페이지에만 반영했다. **`dist/region/` 하위 18개 HTML만** 바뀌고 홈·테마·구장 상세·가이드·정책·`404.html`·데이터·URL·`sitemap.xml`(93 URL)·`robots.txt`·인증파일·`CNAME`·에셋은 그대로다. 바뀐 파일: `templates/pages/region.html`, `templates/pages/region_index.html`, `scripts/build.py`(지역 렌더 + `korean_date`), `dist/region/**` 18개.
+
+| 위치 | 전 | 후 |
+| --- | --- | --- |
+| 지역 상세 리드 (17p) | 서울특별시 지역의 파크골프장 정보를 모읍니다. 예약 방법·관외 이용·이용료·홀 수를 공식 출처로 확인된 구장만 4칸 요약 카드로 보여 드립니다. | **서울에 있는 파크골프장 5곳입니다. 예약 방법, 타지역 주민 이용 여부, 이용료, 홀 수를 구장마다 정리했습니다.** (지역 약칭+실제 구장 수: 서울 5·경기 7·강원 5·경북 5·경남 4·충남/대전/전북/대구/부산 3·인천/전남 2·충북/세종/광주/울산/제주 1 = 합 50) |
+| 지역 상세 상단 | `서울 · 5곳` + 칩 `확인된 구장 5곳` / `최종 확인일: 2026-12-31` | 중복인 구장 수 줄·`확인된 구장` 칩 삭제, 칩 **`2026년 12월 31일 확인`** 하나 |
+| 목록 소제목 | `<h2>확인된 구장</h2>` | **삭제** — 목록이 바로 이어지고 섹션은 `aria-label="{약칭} 파크골프장 목록"` |
+| 출처 행 | `각 구장 페이지의 공식 출처 링크 참조 (확인된 구장 5곳)` / `데이터 기준일 2026-12-31` | `각 구장 페이지의 공식 출처 링크` / `2026-12-31` (출처 슬롯 제목·안내 한 줄은 공용 그대로) |
+| 상세 메타 설명 | …공식 출처로 확인된 구장만 게시합니다. | `서울특별시에 있는 파크골프장 5곳입니다. 예약 방법, 타지역 주민 이용 여부, 이용료, 홀 수를 구장마다 정리했습니다.` |
+| `/region/` 제목 | 전국 17개 지역 파크골프장 | **전국 17개 시·도 파크골프장 50곳** |
+| `/region/` 리드 | 전국 17개 시·도에서 공식 출처로 확인된 구장 50곳을 지역별로 모았습니다. 구장명·지역 검색과 조건 필터로 원하는 구장을 찾아보세요. | `지역 이름을 눌러 그 지역 구장만 모아 보거나, 구장 이름·지역으로 검색하고 조건을 골라 찾아보세요.` |
+| `/region/` 상단 칩 | `지역 17곳` / `확인된 구장 50곳` / `최종 확인일: 2026-12-31` | 칩 **`2026년 12월 31일 확인`** 하나 (구장 수는 h1·타일·필터에 유지) |
+| `/region/` 테마 타일 | 이용료가 무료로 공식 확인된 구장 등 옛 설명 4개 | 홈과 같은 `HOME_THEME_DESCS` (돈 내지 않고 칠 수 있는 곳 · 타지역 주민도 갈 수 있는 곳 · 집에서 미리 예약할 수 있는 곳 · 월요일에도 여는 곳) · **15/12/34/7곳** |
+| `/region/` 안내문 | 지역 이름을 누르면 그 지역의 구장 목록과 확인 현황을 볼 수 있습니다. 구장 정보는 공식 출처로 확인된 기록만 게시합니다. | `원하는 구장을 못 찾았거나, 다녀와 보니 안내와 다른 점이 있으면 문의하기로 알려 주세요.` (`/contact.html` 인라인 링크) |
+
+- `/region/` 테마 타일도 `HOME_THEME_DESCS` 를 쓰게 되어 직전 홈 라운드의 "`/region/` 타일은 기존 설명 유지" 메모를 이 라운드에서 닫았다(테마 4페이지는 `THEMES.desc` 를 쓰지 않아 무변경).
+- 구장 카드 한 줄(`확인일 2026-12-31 · 요금 …`), 미니칸 라벨, 헤더 `공식 출처 확인`·푸터·출처 슬롯(제목 `공식 출처 · 최종 확인일`, 안내 한 줄)은 홈·테마·구장 상세와 공용이라 손대지 않았다. 옛 `qa_pre_adsense.py` 는 이전 단계에서 이미 낡은 스크립트라 수정하지 않았다.
+- **로컬 QA**: `qa_copyfix_p0.py` **FAILURES 0**(한 줄 안내 86/86p · `미확인` 0 · 금지어/토큰 0) · `qa_copyfix_p058.py` **FAILURES 0**(무료 15·월요일 7·필터 50/15/7) · `qa_h4.py` **93페이지 × 3뷰포트 = 279/279 PASS**(overflow 0px · body 17px · touch 44px · console 0). 빌드 `git diff --stat`: `dist/region/` 18개 HTML만 변경.
+- **배포·라이브 검증**(`scripts/verify_live_region_20270101.py` → `qa/live_verify_region_20270101.json`): `main` `f29fd04` · `gh-pages` `a19ab47`(dist 동기화, 부모 `8b6829a`) · GitHub Pages build `status: built`(commit `a19ab47`). `sitemap.xml` 93 URL 전수(`?cb=`) HTTP **200 93/93** · `index,follow` **93/93** · 금지어 0 · `미확인` 0 · `확인 필요` 39건 전부 `전화 확인 필요` · 기술 토큰 0 · 지역 18페이지 라이브 sha256 = 로컬 dist · **비region 75페이지 라이브 sha256 = 직전 배포(`8b6829a`)와 동일(무변경)**. 지역 상세 17페이지 전부 새 리드(약칭·카드 수 일치)·칩 `2026년 12월 31일 확인`·`확인된 구장` h2 0·옛 문구 0·출처 행 2줄 확인. `/region/`: h1·리드·칩·테마 타일 4개(15/12/34/7)·지역 타일 17개(합 50)·카드 50·필터 50/15/7·새 안내문+문의하기 링크·옛 문구 0. `robots.txt`·`sitemap.xml`·`google86024c57f47f9ef7.html`·`CNAME`·`.nojekyll` 해시 직전 배포와 동일. 라이브 Playwright 360×780(2x): `/region/`·`/region/seoul/` overflow 0px · console 0 · pageerror 0 · HTTP ≥400 0.
+- **스크린샷(라이브 360px, 2x)**: `/workspace/downloads/parkgolf_region_20270101/region-index-m360.png` · `region-seoul-m360.png`.
+
 ## Phase 2로 넘어가기 전 체크리스트
 
 - [x] GitHub Pages 연결: `whiskyworld-kr/parkgolflink.kr` (public, 저장소 이름에 점 포함) · `gh-pages` 브랜치 루트 · CNAME `parkgolflink.kr`
