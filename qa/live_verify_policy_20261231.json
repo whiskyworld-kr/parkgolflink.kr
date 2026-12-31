@@ -1,0 +1,122 @@
+{
+  "origin": "https://parkgolflink.kr",
+  "verified_at": "2026-12-31T08:36:09Z",
+  "pages": {
+    "/about.html": {
+      "status": 200,
+      "bytes": 3950
+    },
+    "/contact.html": {
+      "status": 200,
+      "bytes": 3925
+    },
+    "/terms.html": {
+      "status": 200,
+      "bytes": 3956
+    },
+    "/": {
+      "status": 200,
+      "bytes": 55434
+    },
+    "/google86024c57f47f9ef7.html": {
+      "status": 200,
+      "bytes": 54
+    },
+    "/robots.txt": {
+      "status": 200,
+      "bytes": 68
+    },
+    "/sitemap.xml": {
+      "status": 200,
+      "bytes": 9909
+    }
+  },
+  "contact": {
+    "gentlemcw_present": true,
+    "contact_email_token_absent": true,
+    "mailto_button_count": 1,
+    "heading_present": true,
+    "sections": {
+      "이런 내용을 보내 주세요": true,
+      "답변 안내": true,
+      "개인정보 안내": true
+    },
+    "footer_note": true,
+    "index_follow": true,
+    "tech_token_hits": {
+      "VERIFIED": 0,
+      "NEED_REVIEW": 0,
+      "UNVERIFIED": 0,
+      "UNKNOWN": 0,
+      "index,follow": 0,
+      "sitemap.xml": 0,
+      "robots.txt": 0,
+      "null": 0
+    },
+    "forbidden_char_hits": 0
+  },
+  "about": {
+    "heading_present": true,
+    "sections": {
+      "무엇을 알려 드리나요": true,
+      "정보를 확인하는 기준": true,
+      "파크골프링크가 하지 않는 일": true,
+      "함께 더 정확하게 만들기": true
+    },
+    "footer_note": true,
+    "index_follow": true,
+    "tech_token_hits": {
+      "VERIFIED": 0,
+      "NEED_REVIEW": 0,
+      "UNVERIFIED": 0,
+      "UNKNOWN": 0,
+      "index,follow": 0,
+      "sitemap.xml": 0,
+      "robots.txt": 0,
+      "null": 0
+    },
+    "forbidden_char_hits": 0
+  },
+  "terms": {
+    "heading_present": true,
+    "articles": {
+      "제1조": true,
+      "제2조": true,
+      "제3조": true,
+      "제4조": true,
+      "제5조": true,
+      "제6조": true
+    },
+    "footer_note": true,
+    "index_follow": true,
+    "tech_token_hits": {
+      "VERIFIED": 0,
+      "NEED_REVIEW": 0,
+      "UNVERIFIED": 0,
+      "UNKNOWN": 0,
+      "index,follow": 0,
+      "sitemap.xml": 0,
+      "robots.txt": 0,
+      "null": 0
+    },
+    "forbidden_char_hits": 0
+  },
+  "home": {
+    "naver_meta": true,
+    "index_follow": true
+  },
+  "robots": {
+    "allow": true,
+    "sitemap": true
+  },
+  "sitemap": {
+    "urls": 89,
+    "about": true,
+    "contact": true,
+    "terms": true
+  },
+  "google_verification": {
+    "ok_body_contains": true,
+    "len": 54
+  }
+}
