@@ -1,0 +1,2334 @@
+{
+  "generated_at": "2027-01-01T06:37:15+0900",
+  "cb": "1798753035",
+  "main_sha": "fcd42d4",
+  "gh_pages_sha": "e04b08f",
+  "prev_gh_pages": "8183f42",
+  "fails": [
+    "course page checks failed: ['/course/busan/busan-daejeo-ecopark-parkgolf/', '/course/busan/busan-hwamyeong-ecopark-parkgolf/', '/course/busan/busan-samrak-ecopark-parkgolf/', '/course/chungbuk/chungbuk-provincial-parkgolf/', '/course/chungnam/chungnam-asan-yisunsin-parkgolf/']",
+    "old phrases remain: {'최종 확인일 2026-12-31': 50}",
+    "detail block pages ['/course/chungbuk/chungbuk-provincial-parkgolf/', '/course/daejeon/daejeon-gapcheon-1-parkgolf/', '/course/daejeon/daejeon-gapcheon-2-parkgolf/', '/course/gyeongbuk/gumi-dongnak/', '/course/gyeonggi/gyeonggi-dangjeong-parkgolf/', '/course/gyeonggi/yangpyeong/', '/course/gyeongnam/gyeongnam-gimhae-hallim-sulmoe-parkgolf/'] != ['/course/chungbuk/chungbuk-provincial-parkgolf/', '/course/gyeongbuk/gumi-dongnak/', '/course/gyeonggi/gyeonggi-dangjeong-parkgolf/', '/course/gyeonggi/yangpyeong/']"
+  ],
+  "sitemap": {
+    "http": 200,
+    "urls": 93
+  },
+  "all_urls": {
+    "ok200": 93,
+    "index_follow": 93,
+    "noindex": 0,
+    "banned": 0,
+    "mihwakin": 0,
+    "check_need_total": 39,
+    "phone_check": 39,
+    "tech_tokens": 0,
+    "course_same_as_dist": 50,
+    "course_bad": [],
+    "non_course_same_as_dist": 43,
+    "non_course_bad": [],
+    "non_course_same_as_prev": 43,
+    "non_course_changed_since_prev": [],
+    "bad": []
+  },
+  "spots": {
+    "dangjeong": {
+      "path": "/course/gyeonggi/gyeonggi-dangjeong-parkgolf/",
+      "missing": [],
+      "present_bad": [],
+      "ok": true
+    },
+    "aradong": {
+      "path": "/course/jeju/jeju-aradong-parkgolf/",
+      "missing": [],
+      "present_bad": [],
+      "ok": true
+    },
+    "worldcup": {
+      "path": "/course/seoul/seoul-worldcup-park-parkgolf/",
+      "missing": [],
+      "present_bad": [],
+      "ok": true
+    },
+    "chungbuk": {
+      "path": "/course/chungbuk/chungbuk-provincial-parkgolf/",
+      "missing": [],
+      "present_bad": [],
+      "ok": true
+    },
+    "yangpyeong": {
+      "path": "/course/gyeonggi/yangpyeong/",
+      "missing": [],
+      "present_bad": [],
+      "ok": true
+    },
+    "gumi_dongnak": {
+      "path": "/course/gyeongbuk/gumi-dongnak/",
+      "missing": [],
+      "present_bad": [],
+      "ok": true
+    },
+    "bullo": {
+      "path": "/course/daegu/daegu-bullo-parkgolf/",
+      "missing": [],
+      "present_bad": [],
+      "ok": true
+    }
+  },
+  "courses": {
+    "pages": 50,
+    "notice_live": 21,
+    "notice_expected": 21,
+    "detail_pages": [
+      "/course/chungbuk/chungbuk-provincial-parkgolf/",
+      "/course/daejeon/daejeon-gapcheon-1-parkgolf/",
+      "/course/daejeon/daejeon-gapcheon-2-parkgolf/",
+      "/course/gyeongbuk/gumi-dongnak/",
+      "/course/gyeonggi/gyeonggi-dangjeong-parkgolf/",
+      "/course/gyeonggi/yangpyeong/",
+      "/course/gyeongnam/gyeongnam-gimhae-hallim-sulmoe-parkgolf/"
+    ],
+    "detail_expected": [
+      "/course/chungbuk/chungbuk-provincial-parkgolf/",
+      "/course/gyeongbuk/gumi-dongnak/",
+      "/course/gyeonggi/gyeonggi-dangjeong-parkgolf/",
+      "/course/gyeonggi/yangpyeong/"
+    ],
+    "old_hits_total": {
+      "최종 확인일 2026-12-31": 50
+    },
+    "phone_glued_pages": [],
+    "bad": [
+      [
+        "/course/busan/busan-daejeo-ecopark-parkgolf/",
+        {
+          "h1": "대저생태공원 파크골프장",
+          "title_ok": true,
+          "desc_ok": true,
+          "chips": [
+            "2026년 12월 31일 확인"
+          ],
+          "chip_ok": true,
+          "labels": [
+            "예약",
+            "타지역 주민",
+            "이용료",
+            "홀 수"
+          ],
+          "labels_ok": true,
+          "sum_cells": 4,
+          "sum_cells_ok": true,
+          "summary_title_ok": true,
+          "info_dts": [
+            "주소",
+            "대표전화",
+            "운영시간",
+            "주차",
+            "쉬는 날",
+            "공식 출처",
+            "최종 확인일"
+          ],
+          "info_dt_ok": true,
+          "phone_text": "051-310-6052",
+          "phone_glued": false,
+          "notice": false,
+          "detail": false,
+          "caution_count": 1,
+          "caution_ok": true,
+          "old_hits": {
+            "최종 확인일 2026-12-31": 1
+          },
+          "source_note_ok": true,
+          "ok": false
+        }
+      ],
+      [
+        "/course/busan/busan-hwamyeong-ecopark-parkgolf/",
+        {
+          "h1": "화명생태공원 파크골프장",
+          "title_ok": true,
+          "desc_ok": true,
+          "chips": [
+            "2026년 12월 31일 확인"
+          ],
+          "chip_ok": true,
+          "labels": [
+            "예약",
+            "타지역 주민",
+            "이용료",
+            "홀 수"
+          ],
+          "labels_ok": true,
+          "sum_cells": 4,
+          "sum_cells_ok": true,
+          "summary_title_ok": true,
+          "info_dts": [
+            "주소",
+            "대표전화",
+            "운영시간",
+            "주차",
+            "쉬는 날",
+            "공식 출처",
+            "최종 확인일"
+          ],
+          "info_dt_ok": true,
+          "phone_text": "051-310-6052",
+          "phone_glued": false,
+          "notice": false,
+          "detail": false,
+          "caution_count": 1,
+          "caution_ok": true,
+          "old_hits": {
+            "최종 확인일 2026-12-31": 1
+          },
+          "source_note_ok": true,
+          "ok": false
+        }
+      ],
+      [
+        "/course/busan/busan-samrak-ecopark-parkgolf/",
+        {
+          "h1": "삼락생태공원 파크골프장",
+          "title_ok": true,
+          "desc_ok": true,
+          "chips": [
+            "2026년 12월 31일 확인"
+          ],
+          "chip_ok": true,
+          "labels": [
+            "예약",
+            "타지역 주민",
+            "이용료",
+            "홀 수"
+          ],
+          "labels_ok": true,
+          "sum_cells": 4,
+          "sum_cells_ok": true,
+          "summary_title_ok": true,
+          "info_dts": [
+            "주소",
+            "대표전화",
+            "운영시간",
+            "주차",
+            "쉬는 날",
+            "공식 출처",
+            "최종 확인일"
+          ],
+          "info_dt_ok": true,
+          "phone_text": "051-310-6052",
+          "phone_glued": false,
+          "notice": false,
+          "detail": false,
+          "caution_count": 1,
+          "caution_ok": true,
+          "old_hits": {
+            "최종 확인일 2026-12-31": 1
+          },
+          "source_note_ok": true,
+          "ok": false
+        }
+      ],
+      [
+        "/course/chungbuk/chungbuk-provincial-parkgolf/",
+        {
+          "h1": "충청북도 도립파크골프장",
+          "title_ok": true,
+          "desc_ok": true,
+          "chips": [
+            "2026년 12월 31일 확인"
+          ],
+          "chip_ok": true,
+          "labels": [
+            "예약",
+            "타지역 주민",
+            "이용료",
+            "홀 수"
+          ],
+          "labels_ok": true,
+          "sum_cells": 4,
+          "sum_cells_ok": true,
+          "summary_title_ok": true,
+          "info_dts": [
+            "주소",
+            "대표전화",
+            "운영시간",
+            "쉬는 날",
+            "공식 출처",
+            "최종 확인일"
+          ],
+          "info_dt_ok": true,
+          "phone_text": "043-213-2573~2574\n· 행정문의(충청북도 체육진흥과) 043-220-3883",
+          "phone_glued": false,
+          "notice": false,
+          "detail": true,
+          "caution_count": 1,
+          "caution_ok": true,
+          "old_hits": {
+            "최종 확인일 2026-12-31": 1
+          },
+          "source_note_ok": true,
+          "ok": false
+        }
+      ],
+      [
+        "/course/chungnam/chungnam-asan-yisunsin-parkgolf/",
+        {
+          "h1": "이순신파크골프장",
+          "title_ok": true,
+          "desc_ok": true,
+          "chips": [
+            "2026년 12월 31일 확인"
+          ],
+          "chip_ok": true,
+          "labels": [
+            "예약",
+            "타지역 주민",
+            "이용료",
+            "홀 수"
+          ],
+          "labels_ok": true,
+          "sum_cells": 4,
+          "sum_cells_ok": true,
+          "summary_title_ok": true,
+          "info_dts": [
+            "주소",
+            "대표전화",
+            "쉬는 날",
+            "공식 출처",
+            "최종 확인일"
+          ],
+          "info_dt_ok": true,
+          "phone_text": "041-540-2396",
+          "phone_glued": false,
+          "notice": false,
+          "detail": false,
+          "caution_count": 1,
+          "caution_ok": true,
+          "old_hits": {
+            "최종 확인일 2026-12-31": 1
+          },
+          "source_note_ok": true,
+          "ok": false
+        }
+      ],
+      [
+        "/course/chungnam/chungnam-cheonan-yugwansun-parkgolf/",
+        {
+          "h1": "천안 유관순파크골프장",
+          "title_ok": true,
+          "desc_ok": true,
+          "chips": [
+            "2026년 12월 31일 확인"
+          ],
+          "chip_ok": true,
+          "labels": [
+            "예약",
+            "타지역 주민",
+            "이용료",
+            "홀 수"
+          ],
+          "labels_ok": true,
+          "sum_cells": 4,
+          "sum_cells_ok": true,
+          "summary_title_ok": true,
+          "info_dts": [
+            "주소",
+            "대표전화",
+            "운영시간",
+            "주차",
+            "쉬는 날",
+            "공식 출처",
+            "최종 확인일"
+          ],
+          "info_dt_ok": true,
+          "phone_text": "041-559-3645",
+          "phone_glued": false,
+          "notice": true,
+          "detail": false,
+          "caution_count": 1,
+          "caution_ok": true,
+          "old_hits": {
+            "최종 확인일 2026-12-31": 1
+          },
+          "source_note_ok": true,
+          "ok": false
+        }
+      ],
+      [
+        "/course/chungnam/chungnam-seosan-parkgolf/",
+        {
+          "h1": "서산파크골프장",
+          "title_ok": true,
+          "desc_ok": true,
+          "chips": [
+            "2026년 12월 31일 확인"
+          ],
+          "chip_ok": true,
+          "labels": [
+            "예약",
+            "타지역 주민",
+            "이용료",
+            "홀 수"
+          ],
+          "labels_ok": true,
+          "sum_cells": 4,
+          "sum_cells_ok": true,
+          "summary_title_ok": true,
+          "info_dts": [
+            "주소",
+            "대표전화",
+            "운영시간",
+            "쉬는 날",
+            "공식 출처",
+            "최종 확인일"
+          ],
+          "info_dt_ok": true,
+          "phone_text": "041-660-3984",
+          "phone_glued": false,
+          "notice": false,
+          "detail": false,
+          "caution_count": 1,
+          "caution_ok": true,
+          "old_hits": {
+            "최종 확인일 2026-12-31": 1
+          },
+          "source_note_ok": true,
+          "ok": false
+        }
+      ],
+      [
+        "/course/daegu/daegu-bullo-parkgolf/",
+        {
+          "h1": "불로파크골프장",
+          "title_ok": true,
+          "desc_ok": true,
+          "chips": [
+            "2026년 12월 31일 확인"
+          ],
+          "chip_ok": true,
+          "labels": [
+            "예약",
+            "타지역 주민",
+            "이용료",
+            "홀 수"
+          ],
+          "labels_ok": true,
+          "sum_cells": 4,
+          "sum_cells_ok": true,
+          "summary_title_ok": true,
+          "info_dts": [
+            "주소",
+            "쉬는 날",
+            "공식 출처",
+            "최종 확인일"
+          ],
+          "info_dt_ok": true,
+          "phone_text": "",
+          "phone_glued": false,
+          "notice": false,
+          "detail": false,
+          "caution_count": 1,
+          "caution_ok": true,
+          "old_hits": {
+            "최종 확인일 2026-12-31": 1
+          },
+          "source_note_ok": true,
+          "ok": false
+        }
+      ],
+      [
+        "/course/daegu/daegu-dalseong-jincheoncheon-parkgolf/",
+        {
+          "h1": "대구 달성 진천천 파크골프장",
+          "title_ok": true,
+          "desc_ok": true,
+          "chips": [
+            "2026년 12월 31일 확인"
+          ],
+          "chip_ok": true,
+          "labels": [
+            "예약",
+            "타지역 주민",
+            "이용료",
+            "홀 수"
+          ],
+          "labels_ok": true,
+          "sum_cells": 4,
+          "sum_cells_ok": true,
+          "summary_title_ok": true,
+          "info_dts": [
+            "주소",
+            "대표전화",
+            "운영시간",
+            "쉬는 날",
+            "공식 출처",
+            "최종 확인일"
+          ],
+          "info_dt_ok": true,
+          "phone_text": "053-659-4108",
+          "phone_glued": false,
+          "notice": true,
+          "detail": false,
+          "caution_count": 1,
+          "caution_ok": true,
+          "old_hits": {
+            "최종 확인일 2026-12-31": 1
+          },
+          "source_note_ok": true,
+          "ok": false
+        }
+      ],
+      [
+        "/course/daegu/daegu-gangbyeon-parkgolf/",
+        {
+          "h1": "강변파크골프장",
+          "title_ok": true,
+          "desc_ok": true,
+          "chips": [
+            "2026년 12월 31일 확인"
+          ],
+          "chip_ok": true,
+          "labels": [
+            "예약",
+            "타지역 주민",
+            "이용료",
+            "홀 수"
+          ],
+          "labels_ok": true,
+          "sum_cells": 4,
+          "sum_cells_ok": true,
+          "summary_title_ok": true,
+          "info_dts": [
+            "주소",
+            "대표전화",
+            "운영시간",
+            "주차",
+            "쉬는 날",
+            "공식 출처",
+            "최종 확인일"
+          ],
+          "info_dt_ok": true,
+          "phone_text": "053-803-8322\n· 예약 문의 053-803-8321",
+          "phone_glued": false,
+          "notice": true,
+          "detail": false,
+          "caution_count": 1,
+          "caution_ok": true,
+          "old_hits": {
+            "최종 확인일 2026-12-31": 1
+          },
+          "source_note_ok": true,
+          "ok": false
+        }
+      ],
+      [
+        "/course/daejeon/daejeon-gapcheon-1-parkgolf/",
+        {
+          "h1": "갑천 파크골프장 1구장",
+          "title_ok": true,
+          "desc_ok": true,
+          "chips": [
+            "2026년 12월 31일 확인"
+          ],
+          "chip_ok": true,
+          "labels": [
+            "예약",
+            "타지역 주민",
+            "이용료",
+            "홀 수"
+          ],
+          "labels_ok": true,
+          "sum_cells": 4,
+          "sum_cells_ok": true,
+          "summary_title_ok": true,
+          "info_dts": [
+            "주소",
+            "대표전화",
+            "운영시간",
+            "쉬는 날",
+            "공식 출처",
+            "최종 확인일"
+          ],
+          "info_dt_ok": true,
+          "phone_text": "042-724-3236",
+          "phone_glued": false,
+          "notice": false,
+          "detail": true,
+          "caution_count": 1,
+          "caution_ok": true,
+          "old_hits": {
+            "최종 확인일 2026-12-31": 1
+          },
+          "source_note_ok": true,
+          "ok": false
+        }
+      ],
+      [
+        "/course/daejeon/daejeon-gapcheon-2-parkgolf/",
+        {
+          "h1": "갑천 파크골프장 2구장",
+          "title_ok": true,
+          "desc_ok": true,
+          "chips": [
+            "2026년 12월 31일 확인"
+          ],
+          "chip_ok": true,
+          "labels": [
+            "예약",
+            "타지역 주민",
+            "이용료",
+            "홀 수"
+          ],
+          "labels_ok": true,
+          "sum_cells": 4,
+          "sum_cells_ok": true,
+          "summary_title_ok": true,
+          "info_dts": [
+            "주소",
+            "대표전화",
+            "운영시간",
+            "쉬는 날",
+            "공식 출처",
+            "최종 확인일"
+          ],
+          "info_dt_ok": true,
+          "phone_text": "070-8822-0129",
+          "phone_glued": false,
+          "notice": false,
+          "detail": true,
+          "caution_count": 1,
+          "caution_ok": true,
+          "old_hits": {
+            "최종 확인일 2026-12-31": 1
+          },
+          "source_note_ok": true,
+          "ok": false
+        }
+      ],
+      [
+        "/course/daejeon/daejeon-yudeungcheon-parkgolf/",
+        {
+          "h1": "유등천 파크골프장",
+          "title_ok": true,
+          "desc_ok": true,
+          "chips": [
+            "2026년 12월 31일 확인"
+          ],
+          "chip_ok": true,
+          "labels": [
+            "예약",
+            "타지역 주민",
+            "이용료",
+            "홀 수"
+          ],
+          "labels_ok": true,
+          "sum_cells": 4,
+          "sum_cells_ok": true,
+          "summary_title_ok": true,
+          "info_dts": [
+            "주소",
+            "대표전화",
+            "운영시간",
+            "쉬는 날",
+            "공식 출처",
+            "최종 확인일"
+          ],
+          "info_dt_ok": true,
+          "phone_text": "070-8822-0130\n· 대전시설관리공단 체육시설관리팀 042-724-3232",
+          "phone_glued": false,
+          "notice": true,
+          "detail": false,
+          "caution_count": 1,
+          "caution_ok": true,
+          "old_hits": {
+            "최종 확인일 2026-12-31": 1
+          },
+          "source_note_ok": true,
+          "ok": false
+        }
+      ],
+      [
+        "/course/gangwon/gangwon-chuncheon-seomyeon-parkgolf/",
+        {
+          "h1": "서면 춘천파크골프장",
+          "title_ok": true,
+          "desc_ok": true,
+          "chips": [
+            "2026년 12월 31일 확인"
+          ],
+          "chip_ok": true,
+          "labels": [
+            "예약",
+            "타지역 주민",
+            "이용료",
+            "홀 수"
+          ],
+          "labels_ok": true,
+          "sum_cells": 4,
+          "sum_cells_ok": true,
+          "summary_title_ok": true,
+          "info_dts": [
+            "주소",
+            "대표전화",
+            "운영시간",
+            "쉬는 날",
+            "공식 출처",
+            "최종 확인일"
+          ],
+          "info_dt_ok": true,
+          "phone_text": "033-240-1760",
+          "phone_glued": false,
+          "notice": true,
+          "detail": false,
+          "caution_count": 1,
+          "caution_ok": true,
+          "old_hits": {
+            "최종 확인일 2026-12-31": 1
+          },
+          "source_note_ok": true,
+          "ok": false
+        }
+      ],
+      [
+        "/course/gangwon/gangwon-donghae-mureung-parkgolf/",
+        {
+          "h1": "동해무릉파크골프장",
+          "title_ok": true,
+          "desc_ok": true,
+          "chips": [
+            "2026년 12월 31일 확인"
+          ],
+          "chip_ok": true,
+          "labels": [
+            "예약",
+            "타지역 주민",
+            "이용료",
+            "홀 수"
+          ],
+          "labels_ok": true,
+          "sum_cells": 4,
+          "sum_cells_ok": true,
+          "summary_title_ok": true,
+          "info_dts": [
+            "주소",
+            "대표전화",
+            "운영시간",
+            "주차",
+            "쉬는 날",
+            "공식 출처",
+            "최종 확인일"
+          ],
+          "info_dt_ok": true,
+          "phone_text": "033-539-3770\n· 예약 문의 033-539-3723",
+          "phone_glued": false,
+          "notice": true,
+          "detail": false,
+          "caution_count": 1,
+          "caution_ok": true,
+          "old_hits": {
+            "최종 확인일 2026-12-31": 1
+          },
+          "source_note_ok": true,
+          "ok": false
+        }
+      ],
+      [
+        "/course/gangwon/gangwon-gangneung-parkgolf/",
+        {
+          "h1": "강릉파크골프장",
+          "title_ok": true,
+          "desc_ok": true,
+          "chips": [
+            "2026년 12월 31일 확인"
+          ],
+          "chip_ok": true,
+          "labels": [
+            "예약",
+            "타지역 주민",
+            "이용료",
+            "홀 수"
+          ],
+          "labels_ok": true,
+          "sum_cells": 4,
+          "sum_cells_ok": true,
+          "summary_title_ok": true,
+          "info_dts": [
+            "주소",
+            "대표전화",
+            "운영시간",
+            "쉬는 날",
+            "공식 출처",
+            "최종 확인일"
+          ],
+          "info_dt_ok": true,
+          "phone_text": "033-646-4177",
+          "phone_glued": false,
+          "notice": false,
+          "detail": false,
+          "caution_count": 1,
+          "caution_ok": true,
+          "old_hits": {
+            "최종 확인일 2026-12-31": 1
+          },
+          "source_note_ok": true,
+          "ok": false
+        }
+      ],
+      [
+        "/course/gangwon/gangwon-namdaecheon-parkgolf/",
+        {
+          "h1": "남대천파크골프장",
+          "title_ok": true,
+          "desc_ok": true,
+          "chips": [
+            "2026년 12월 31일 확인"
+          ],
+          "chip_ok": true,
+          "labels": [
+            "예약",
+            "타지역 주민",
+            "이용료",
+            "홀 수"
+          ],
+          "labels_ok": true,
+          "sum_cells": 4,
+          "sum_cells_ok": true,
+          "summary_title_ok": true,
+          "info_dts": [
+            "주소",
+            "대표전화",
+            "쉬는 날",
+            "공식 출처",
+            "최종 확인일"
+          ],
+          "info_dt_ok": true,
+          "phone_text": "033-670-2602\n· 매표소 033-672-0796\n· 담당(교육체육과 체육시설) 033-670-2606",
+          "phone_glued": false,
+          "notice": false,
+          "detail": false,
+          "caution_count": 1,
+          "caution_ok": true,
+          "old_hits": {
+            "최종 확인일 2026-12-31": 1
+          },
+          "source_note_ok": true,
+          "ok": false
+        }
+      ],
+      [
+        "/course/gangwon/gangwon-sancheoneo-parkgolf/",
+        {
+          "h1": "산천어 파크골프장",
+          "title_ok": true,
+          "desc_ok": true,
+          "chips": [
+            "2026년 12월 31일 확인"
+          ],
+          "chip_ok": true,
+          "labels": [
+            "예약",
+            "타지역 주민",
+            "이용료",
+            "홀 수"
+          ],
+          "labels_ok": true,
+          "sum_cells": 4,
+          "sum_cells_ok": true,
+          "summary_title_ok": true,
+          "info_dts": [
+            "주소",
+            "운영시간",
+            "쉬는 날",
+            "공식 출처",
+            "최종 확인일"
+          ],
+          "info_dt_ok": true,
+          "phone_text": "",
+          "phone_glued": false,
+          "notice": false,
+          "detail": false,
+          "caution_count": 1,
+          "caution_ok": true,
+          "old_hits": {
+            "최종 확인일 2026-12-31": 1
+          },
+          "source_note_ok": true,
+          "ok": false
+        }
+      ],
+      [
+        "/course/gwangju/gwangju-seungchon-parkgolf/",
+        {
+          "h1": "승촌파크골프장",
+          "title_ok": true,
+          "desc_ok": true,
+          "chips": [
+            "2026년 12월 31일 확인"
+          ],
+          "chip_ok": true,
+          "labels": [
+            "예약",
+            "타지역 주민",
+            "이용료",
+            "홀 수"
+          ],
+          "labels_ok": true,
+          "sum_cells": 4,
+          "sum_cells_ok": true,
+          "summary_title_ok": true,
+          "info_dts": [
+            "주소",
+            "대표전화",
+            "운영시간",
+            "주차",
+            "쉬는 날",
+            "공식 출처",
+            "최종 확인일"
+          ],
+          "info_dt_ok": true,
+          "phone_text": "062-655-0283",
+          "phone_glued": false,
+          "notice": false,
+          "detail": false,
+          "caution_count": 1,
+          "caution_ok": true,
+          "old_hits": {
+            "최종 확인일 2026-12-31": 1
+          },
+          "source_note_ok": true,
+          "ok": false
+        }
+      ],
+      [
+        "/course/gyeongbuk/gumi-dongnak/",
+        {
+          "h1": "동락파크골프장",
+          "title_ok": true,
+          "desc_ok": true,
+          "chips": [
+            "2026년 12월 31일 확인"
+          ],
+          "chip_ok": true,
+          "labels": [
+            "예약",
+            "타지역 주민",
+            "이용료",
+            "홀 수"
+          ],
+          "labels_ok": true,
+          "sum_cells": 4,
+          "sum_cells_ok": true,
+          "summary_title_ok": true,
+          "info_dts": [
+            "주소",
+            "대표전화",
+            "운영시간",
+            "쉬는 날",
+            "공식 출처",
+            "최종 확인일"
+          ],
+          "info_dt_ok": true,
+          "phone_text": "054-480-4924~4926",
+          "phone_glued": false,
+          "notice": false,
+          "detail": true,
+          "caution_count": 1,
+          "caution_ok": true,
+          "old_hits": {
+            "최종 확인일 2026-12-31": 1
+          },
+          "source_note_ok": true,
+          "ok": false
+        }
+      ],
+      [
+        "/course/gyeongbuk/gyeongbuk-gumi-parkgolf/",
+        {
+          "h1": "구미파크골프장",
+          "title_ok": true,
+          "desc_ok": true,
+          "chips": [
+            "2026년 12월 31일 확인"
+          ],
+          "chip_ok": true,
+          "labels": [
+            "예약",
+            "타지역 주민",
+            "이용료",
+            "홀 수"
+          ],
+          "labels_ok": true,
+          "sum_cells": 4,
+          "sum_cells_ok": true,
+          "summary_title_ok": true,
+          "info_dts": [
+            "주소",
+            "대표전화",
+            "쉬는 날",
+            "공식 출처",
+            "최종 확인일"
+          ],
+          "info_dt_ok": true,
+          "phone_text": "054-480-4924~4925",
+          "phone_glued": false,
+          "notice": true,
+          "detail": false,
+          "caution_count": 1,
+          "caution_ok": true,
+          "old_hits": {
+            "최종 확인일 2026-12-31": 1
+          },
+          "source_note_ok": true,
+          "ok": false
+        }
+      ],
+      [
+        "/course/gyeongbuk/gyeongbuk-gyeongju-1-parkgolf/",
+        {
+          "h1": "경주파크골프장 1구장",
+          "title_ok": true,
+          "desc_ok": true,
+          "chips": [
+            "2026년 12월 31일 확인"
+          ],
+          "chip_ok": true,
+          "labels": [
+            "예약",
+            "타지역 주민",
+            "이용료",
+            "홀 수"
+          ],
+          "labels_ok": true,
+          "sum_cells": 4,
+          "sum_cells_ok": true,
+          "summary_title_ok": true,
+          "info_dts": [
+            "주소",
+            "대표전화",
+            "운영시간",
+            "주차",
+            "쉬는 날",
+            "공식 출처",
+            "최종 확인일"
+          ],
+          "info_dt_ok": true,
+          "phone_text": "054-750-8595",
+          "phone_glued": false,
+          "notice": false,
+          "detail": false,
+          "caution_count": 1,
+          "caution_ok": true,
+          "old_hits": {
+            "최종 확인일 2026-12-31": 1
+          },
+          "source_note_ok": true,
+          "ok": false
+        }
+      ],
+      [
+        "/course/gyeongbuk/gyeongbuk-gyeongju-parkgolf-2/",
+        {
+          "h1": "경주파크골프장 2구장",
+          "title_ok": true,
+          "desc_ok": true,
+          "chips": [
+            "2026년 12월 31일 확인"
+          ],
+          "chip_ok": true,
+          "labels": [
+            "예약",
+            "타지역 주민",
+            "이용료",
+            "홀 수"
+          ],
+          "labels_ok": true,
+          "sum_cells": 4,
+          "sum_cells_ok": true,
+          "summary_title_ok": true,
+          "info_dts": [
+            "주소",
+            "대표전화",
+            "운영시간",
+            "주차",
+            "쉬는 날",
+            "공식 출처",
+            "추가 확인 출처 1곳",
+            "최종 확인일"
+          ],
+          "info_dt_ok": true,
+          "phone_text": "054-750-8595",
+          "phone_glued": false,
+          "notice": true,
+          "detail": false,
+          "caution_count": 1,
+          "caution_ok": true,
+          "old_hits": {
+            "최종 확인일 2026-12-31": 1
+          },
+          "source_note_ok": true,
+          "ok": false
+        }
+      ],
+      [
+        "/course/gyeongbuk/gyeongbuk-pohang-gokgang-parkgolf/",
+        {
+          "h1": "포항 곡강파크골프장",
+          "title_ok": true,
+          "desc_ok": true,
+          "chips": [
+            "2026년 12월 31일 확인"
+          ],
+          "chip_ok": true,
+          "labels": [
+            "예약",
+            "타지역 주민",
+            "이용료",
+            "홀 수"
+          ],
+          "labels_ok": true,
+          "sum_cells": 4,
+          "sum_cells_ok": true,
+          "summary_title_ok": true,
+          "info_dts": [
+            "주소",
+            "대표전화",
+            "운영시간",
+            "쉬는 날",
+            "공식 출처",
+            "최종 확인일"
+          ],
+          "info_dt_ok": true,
+          "phone_text": "054-280-9515",
+          "phone_glued": false,
+          "notice": false,
+          "detail": false,
+          "caution_count": 1,
+          "caution_ok": true,
+          "old_hits": {
+            "최종 확인일 2026-12-31": 1
+          },
+          "source_note_ok": true,
+          "ok": false
+        }
+      ],
+      [
+        "/course/gyeonggi/gyeonggi-dangjeong-parkgolf/",
+        {
+          "h1": "당정근린공원 파크골프장",
+          "title_ok": true,
+          "desc_ok": true,
+          "chips": [
+            "2026년 12월 31일 확인"
+          ],
+          "chip_ok": true,
+          "labels": [
+            "예약",
+            "타지역 주민",
+            "이용료",
+            "홀 수"
+          ],
+          "labels_ok": true,
+          "sum_cells": 4,
+          "sum_cells_ok": true,
+          "summary_title_ok": true,
+          "info_dts": [
+            "주소",
+            "대표전화",
+            "운영시간",
+            "주차",
+            "쉬는 날",
+            "공식 출처",
+            "최종 확인일"
+          ],
+          "info_dt_ok": true,
+          "phone_text": "031-790-6144",
+          "phone_glued": false,
+          "notice": true,
+          "detail": true,
+          "caution_count": 1,
+          "caution_ok": true,
+          "old_hits": {
+            "최종 확인일 2026-12-31": 1
+          },
+          "source_note_ok": true,
+          "ok": false
+        }
+      ],
+      [
+        "/course/gyeonggi/gyeonggi-paju-simhaksan-parkgolf/",
+        {
+          "h1": "심학산 파크골프장",
+          "title_ok": true,
+          "desc_ok": true,
+          "chips": [
+            "2026년 12월 31일 확인"
+          ],
+          "chip_ok": true,
+          "labels": [
+            "예약",
+            "타지역 주민",
+            "이용료",
+            "홀 수"
+          ],
+          "labels_ok": true,
+          "sum_cells": 4,
+          "sum_cells_ok": true,
+          "summary_title_ok": true,
+          "info_dts": [
+            "대표전화",
+            "쉬는 날",
+            "공식 출처",
+            "최종 확인일"
+          ],
+          "info_dt_ok": true,
+          "phone_text": "031-949-3215\n· 예약전화 031-941-6010",
+          "phone_glued": false,
+          "notice": false,
+          "detail": false,
+          "caution_count": 1,
+          "caution_ok": true,
+          "old_hits": {
+            "최종 확인일 2026-12-31": 1
+          },
+          "source_note_ok": true,
+          "ok": false
+        }
+      ],
+      [
+        "/course/gyeonggi/gyeonggi-seongjeo-parkgolf/",
+        {
+          "h1": "성저파크골프장",
+          "title_ok": true,
+          "desc_ok": true,
+          "chips": [
+            "2026년 12월 31일 확인"
+          ],
+          "chip_ok": true,
+          "labels": [
+            "예약",
+            "타지역 주민",
+            "이용료",
+            "홀 수"
+          ],
+          "labels_ok": true,
+          "sum_cells": 4,
+          "sum_cells_ok": true,
+          "summary_title_ok": true,
+          "info_dts": [
+            "주소",
+            "대표전화",
+            "주차",
+            "쉬는 날",
+            "공식 출처",
+            "최종 확인일"
+          ],
+          "info_dt_ok": true,
+          "phone_text": "031-929-4800",
+          "phone_glued": false,
+          "notice": false,
+          "detail": false,
+          "caution_count": 1,
+          "caution_ok": true,
+          "old_hits": {
+            "최종 확인일 2026-12-31": 1
+          },
+          "source_note_ok": true,
+          "ok": false
+        }
+      ],
+      [
+        "/course/gyeonggi/gyeonggi-seongnam-parkgolf/",
+        {
+          "h1": "성남시파크골프장",
+          "title_ok": true,
+          "desc_ok": true,
+          "chips": [
+            "2026년 12월 31일 확인"
+          ],
+          "chip_ok": true,
+          "labels": [
+            "예약",
+            "타지역 주민",
+            "이용료",
+            "홀 수"
+          ],
+          "labels_ok": true,
+          "sum_cells": 4,
+          "sum_cells_ok": true,
+          "summary_title_ok": true,
+          "info_dts": [
+            "주소",
+            "대표전화",
+            "운영시간",
+            "쉬는 날",
+            "공식 출처",
+            "최종 확인일"
+          ],
+          "info_dt_ok": true,
+          "phone_text": "031-715-4141\n· 파크골프장(18홀) 031-727-9962",
+          "phone_glued": false,
+          "notice": false,
+          "detail": false,
+          "caution_count": 1,
+          "caution_ok": true,
+          "old_hits": {
+            "최종 확인일 2026-12-31": 1
+          },
+          "source_note_ok": true,
+          "ok": false
+        }
+      ],
+      [
+        "/course/gyeonggi/gyeonggi-siheung-huimang-park-parkgolf/",
+        {
+          "h1": "시흥 희망공원 파크골프장",
+          "title_ok": true,
+          "desc_ok": true,
+          "chips": [
+            "2026년 12월 31일 확인"
+          ],
+          "chip_ok": true,
+          "labels": [
+            "예약",
+            "타지역 주민",
+            "이용료",
+            "홀 수"
+          ],
+          "labels_ok": true,
+          "sum_cells": 4,
+          "sum_cells_ok": true,
+          "summary_title_ok": true,
+          "info_dts": [
+            "주소",
+            "대표전화",
+            "운영시간",
+            "쉬는 날",
+            "공식 출처",
+            "최종 확인일"
+          ],
+          "info_dt_ok": true,
+          "phone_text": "031-8084-0145~0146",
+          "phone_glued": false,
+          "notice": true,
+          "detail": false,
+          "caution_count": 1,
+          "caution_ok": true,
+          "old_hits": {
+            "최종 확인일 2026-12-31": 1
+          },
+          "source_note_ok": true,
+          "ok": false
+        }
+      ],
+      [
+        "/course/gyeonggi/gyeonggi-yongin-giheung-lake-parkgolf/",
+        {
+          "h1": "기흥호수공원 파크골프장",
+          "title_ok": true,
+          "desc_ok": true,
+          "chips": [
+            "2026년 12월 31일 확인"
+          ],
+          "chip_ok": true,
+          "labels": [
+            "예약",
+            "타지역 주민",
+            "이용료",
+            "홀 수"
+          ],
+          "labels_ok": true,
+          "sum_cells": 4,
+          "sum_cells_ok": true,
+          "summary_title_ok": true,
+          "info_dts": [
+            "주소",
+            "대표전화",
+            "운영시간",
+            "쉬는 날",
+            "공식 출처",
+            "최종 확인일"
+          ],
+          "info_dt_ok": true,
+          "phone_text": "031-6193-6047\n· 시설관리(기흥구청 자치행정과 문화체육팀) 031-6193-6051",
+          "phone_glued": false,
+          "notice": true,
+          "detail": false,
+          "caution_count": 1,
+          "caution_ok": true,
+          "old_hits": {
+            "최종 확인일 2026-12-31": 1
+          },
+          "source_note_ok": true,
+          "ok": false
+        }
+      ],
+      [
+        "/course/gyeonggi/yangpyeong/",
+        {
+          "h1": "양평파크골프장",
+          "title_ok": true,
+          "desc_ok": true,
+          "chips": [
+            "2026년 12월 31일 확인"
+          ],
+          "chip_ok": true,
+          "labels": [
+            "예약",
+            "타지역 주민",
+            "이용료",
+            "홀 수"
+          ],
+          "labels_ok": true,
+          "sum_cells": 4,
+          "sum_cells_ok": true,
+          "summary_title_ok": true,
+          "info_dts": [
+            "주소",
+            "대표전화",
+            "운영시간",
+            "쉬는 날",
+            "공식 출처",
+            "최종 확인일"
+          ],
+          "info_dt_ok": true,
+          "phone_text": "031-770-2946\n· 매표소 031-773-3052\n· 예약문의 031-770-2947",
+          "phone_glued": false,
+          "notice": false,
+          "detail": true,
+          "caution_count": 1,
+          "caution_ok": true,
+          "old_hits": {
+            "최종 확인일 2026-12-31": 1
+          },
+          "source_note_ok": true,
+          "ok": false
+        }
+      ],
+      [
+        "/course/gyeongnam/gyeongnam-changwon-daesan-parkgolf/",
+        {
+          "h1": "창원 대산면 파크골프장",
+          "title_ok": true,
+          "desc_ok": true,
+          "chips": [
+            "2026년 12월 31일 확인"
+          ],
+          "chip_ok": true,
+          "labels": [
+            "예약",
+            "타지역 주민",
+            "이용료",
+            "홀 수"
+          ],
+          "labels_ok": true,
+          "sum_cells": 4,
+          "sum_cells_ok": true,
+          "summary_title_ok": true,
+          "info_dts": [
+            "운영시간",
+            "주차",
+            "쉬는 날",
+            "공식 출처",
+            "최종 확인일"
+          ],
+          "info_dt_ok": true,
+          "phone_text": "",
+          "phone_glued": false,
+          "notice": true,
+          "detail": false,
+          "caution_count": 1,
+          "caution_ok": true,
+          "old_hits": {
+            "최종 확인일 2026-12-31": 1
+          },
+          "source_note_ok": true,
+          "ok": false
+        }
+      ],
+      [
+        "/course/gyeongnam/gyeongnam-gimhae-hallim-sulmoe-parkgolf/",
+        {
+          "h1": "한림술뫼파크골프장",
+          "title_ok": true,
+          "desc_ok": true,
+          "chips": [
+            "2026년 12월 31일 확인"
+          ],
+          "chip_ok": true,
+          "labels": [
+            "예약",
+            "타지역 주민",
+            "이용료",
+            "홀 수"
+          ],
+          "labels_ok": true,
+          "sum_cells": 4,
+          "sum_cells_ok": true,
+          "summary_title_ok": true,
+          "info_dts": [
+            "주소",
+            "대표전화",
+            "운영시간",
+            "주차",
+            "쉬는 날",
+            "공식 출처",
+            "추가 확인 출처 1곳",
+            "최종 확인일"
+          ],
+          "info_dt_ok": true,
+          "phone_text": "055-344-5689",
+          "phone_glued": false,
+          "notice": true,
+          "detail": true,
+          "caution_count": 1,
+          "caution_ok": true,
+          "old_hits": {
+            "최종 확인일 2026-12-31": 1
+          },
+          "source_note_ok": true,
+          "ok": false
+        }
+      ],
+      [
+        "/course/gyeongnam/gyeongnam-jinju-songbaek-parkgolf/",
+        {
+          "h1": "송백지구 파크골프장",
+          "title_ok": true,
+          "desc_ok": true,
+          "chips": [
+            "2026년 12월 31일 확인"
+          ],
+          "chip_ok": true,
+          "labels": [
+            "예약",
+            "타지역 주민",
+            "이용료",
+            "홀 수"
+          ],
+          "labels_ok": true,
+          "sum_cells": 4,
+          "sum_cells_ok": true,
+          "summary_title_ok": true,
+          "info_dts": [
+            "대표전화",
+            "운영시간",
+            "쉬는 날",
+            "공식 출처",
+            "최종 확인일"
+          ],
+          "info_dt_ok": true,
+          "phone_text": "055-749-8612\n· 체육진흥과 체육시설운영팀 055-749-5913",
+          "phone_glued": false,
+          "notice": true,
+          "detail": false,
+          "caution_count": 1,
+          "caution_ok": true,
+          "old_hits": {
+            "최종 확인일 2026-12-31": 1
+          },
+          "source_note_ok": true,
+          "ok": false
+        }
+      ],
+      [
+        "/course/gyeongnam/gyeongnam-miryang-sanoe-parkgolf/",
+        {
+          "h1": "밀양 산외파크골프장",
+          "title_ok": true,
+          "desc_ok": true,
+          "chips": [
+            "2026년 12월 31일 확인"
+          ],
+          "chip_ok": true,
+          "labels": [
+            "예약",
+            "타지역 주민",
+            "이용료",
+            "홀 수"
+          ],
+          "labels_ok": true,
+          "sum_cells": 4,
+          "sum_cells_ok": true,
+          "summary_title_ok": true,
+          "info_dts": [
+            "주소",
+            "대표전화",
+            "운영시간",
+            "쉬는 날",
+            "공식 출처",
+            "최종 확인일"
+          ],
+          "info_dt_ok": true,
+          "phone_text": "055-359-4679",
+          "phone_glued": false,
+          "notice": true,
+          "detail": false,
+          "caution_count": 1,
+          "caution_ok": true,
+          "old_hits": {
+            "최종 확인일 2026-12-31": 1
+          },
+          "source_note_ok": true,
+          "ok": false
+        }
+      ],
+      [
+        "/course/incheon/incheon-cheongna-parkgolf/",
+        {
+          "h1": "청라파크골프장(공촌유수지 체육시설)",
+          "title_ok": true,
+          "desc_ok": true,
+          "chips": [
+            "2026년 12월 31일 확인"
+          ],
+          "chip_ok": true,
+          "labels": [
+            "예약",
+            "타지역 주민",
+            "이용료",
+            "홀 수"
+          ],
+          "labels_ok": true,
+          "sum_cells": 4,
+          "sum_cells_ok": true,
+          "summary_title_ok": true,
+          "info_dts": [
+            "주소",
+            "대표전화",
+            "운영시간",
+            "주차",
+            "쉬는 날",
+            "공식 출처",
+            "최종 확인일"
+          ],
+          "info_dt_ok": true,
+          "phone_text": "032-456-2724\n· 예약·결제 문의 032-473-8307\n· 예약·결제 문의 032-456-2717",
+          "phone_glued": false,
+          "notice": true,
+          "detail": false,
+          "caution_count": 1,
+          "caution_ok": true,
+          "old_hits": {
+            "최종 확인일 2026-12-31": 1
+          },
+          "source_note_ok": true,
+          "ok": false
+        }
+      ],
+      [
+        "/course/incheon/incheon-songdo-parkgolf/",
+        {
+          "h1": "송도파크골프장",
+          "title_ok": true,
+          "desc_ok": true,
+          "chips": [
+            "2026년 12월 31일 확인"
+          ],
+          "chip_ok": true,
+          "labels": [
+            "예약",
+            "타지역 주민",
+            "이용료",
+            "홀 수"
+          ],
+          "labels_ok": true,
+          "sum_cells": 4,
+          "sum_cells_ok": true,
+          "summary_title_ok": true,
+          "info_dts": [
+            "주소",
+            "대표전화",
+            "운영시간",
+            "주차",
+            "쉬는 날",
+            "공식 출처",
+            "최종 확인일"
+          ],
+          "info_dt_ok": true,
+          "phone_text": "032-456-2867",
+          "phone_glued": false,
+          "notice": true,
+          "detail": false,
+          "caution_count": 1,
+          "caution_ok": true,
+          "old_hits": {
+            "최종 확인일 2026-12-31": 1
+          },
+          "source_note_ok": true,
+          "ok": false
+        }
+      ],
+      [
+        "/course/jeju/jeju-aradong-parkgolf/",
+        {
+          "h1": "아라동파크골프장",
+          "title_ok": true,
+          "desc_ok": true,
+          "chips": [
+            "2026년 12월 31일 확인"
+          ],
+          "chip_ok": true,
+          "labels": [
+            "예약",
+            "타지역 주민",
+            "이용료",
+            "홀 수"
+          ],
+          "labels_ok": true,
+          "sum_cells": 4,
+          "sum_cells_ok": true,
+          "summary_title_ok": true,
+          "info_dts": [
+            "주소",
+            "대표전화",
+            "운영시간",
+            "쉬는 날",
+            "공식 출처",
+            "최종 확인일"
+          ],
+          "info_dt_ok": true,
+          "phone_text": "064-746-1774",
+          "phone_glued": false,
+          "notice": false,
+          "detail": false,
+          "caution_count": 1,
+          "caution_ok": true,
+          "old_hits": {
+            "최종 확인일 2026-12-31": 1
+          },
+          "source_note_ok": true,
+          "ok": false
+        }
+      ],
+      [
+        "/course/jeonbuk/jeonbuk-gunsan-susong-parkgolf/",
+        {
+          "h1": "수송체육공원 파크골프장",
+          "title_ok": true,
+          "desc_ok": true,
+          "chips": [
+            "2026년 12월 31일 확인"
+          ],
+          "chip_ok": true,
+          "labels": [
+            "예약",
+            "타지역 주민",
+            "이용료",
+            "홀 수"
+          ],
+          "labels_ok": true,
+          "sum_cells": 4,
+          "sum_cells_ok": true,
+          "summary_title_ok": true,
+          "info_dts": [
+            "주소",
+            "대표전화",
+            "쉬는 날",
+            "공식 출처",
+            "최종 확인일"
+          ],
+          "info_dt_ok": true,
+          "phone_text": "063-454-5572",
+          "phone_glued": false,
+          "notice": false,
+          "detail": false,
+          "caution_count": 1,
+          "caution_ok": true,
+          "old_hits": {
+            "최종 확인일 2026-12-31": 1
+          },
+          "source_note_ok": true,
+          "ok": false
+        }
+      ],
+      [
+        "/course/jeonbuk/jeonbuk-iksan-mokcheon-parkgolf/",
+        {
+          "h1": "목천지구 파크골프장",
+          "title_ok": true,
+          "desc_ok": true,
+          "chips": [
+            "2026년 12월 31일 확인"
+          ],
+          "chip_ok": true,
+          "labels": [
+            "예약",
+            "타지역 주민",
+            "이용료",
+            "홀 수"
+          ],
+          "labels_ok": true,
+          "sum_cells": 4,
+          "sum_cells_ok": true,
+          "summary_title_ok": true,
+          "info_dts": [
+            "대표전화",
+            "운영시간",
+            "쉬는 날",
+            "공식 출처",
+            "추가 확인 출처 1곳",
+            "최종 확인일"
+          ],
+          "info_dt_ok": true,
+          "phone_text": "063-853-9790",
+          "phone_glued": false,
+          "notice": false,
+          "detail": false,
+          "caution_count": 1,
+          "caution_ok": true,
+          "old_hits": {
+            "최종 확인일 2026-12-31": 1
+          },
+          "source_note_ok": true,
+          "ok": false
+        }
+      ],
+      [
+        "/course/jeonbuk/jeonbuk-jeongeup-sintaein-parkgolf/",
+        {
+          "h1": "정읍 신태인파크골프장",
+          "title_ok": true,
+          "desc_ok": true,
+          "chips": [
+            "2026년 12월 31일 확인"
+          ],
+          "chip_ok": true,
+          "labels": [
+            "예약",
+            "타지역 주민",
+            "이용료",
+            "홀 수"
+          ],
+          "labels_ok": true,
+          "sum_cells": 4,
+          "sum_cells_ok": true,
+          "summary_title_ok": true,
+          "info_dts": [
+            "주소",
+            "대표전화",
+            "운영시간",
+            "주차",
+            "쉬는 날",
+            "공식 출처",
+            "최종 확인일"
+          ],
+          "info_dt_ok": true,
+          "phone_text": "063-571-3575",
+          "phone_glued": false,
+          "notice": true,
+          "detail": false,
+          "caution_count": 1,
+          "caution_ok": true,
+          "old_hits": {
+            "최종 확인일 2026-12-31": 1
+          },
+          "source_note_ok": true,
+          "ok": false
+        }
+      ],
+      [
+        "/course/jeonnam/jeonnam-naju-nampyeong-parkgolf/",
+        {
+          "h1": "나주 남평 파크골프장",
+          "title_ok": true,
+          "desc_ok": true,
+          "chips": [
+            "2026년 12월 31일 확인"
+          ],
+          "chip_ok": true,
+          "labels": [
+            "예약",
+            "타지역 주민",
+            "이용료",
+            "홀 수"
+          ],
+          "labels_ok": true,
+          "sum_cells": 4,
+          "sum_cells_ok": true,
+          "summary_title_ok": true,
+          "info_dts": [
+            "주소",
+            "대표전화",
+            "주차",
+            "쉬는 날",
+            "공식 출처",
+            "최종 확인일"
+          ],
+          "info_dt_ok": true,
+          "phone_text": "061-339-4528",
+          "phone_glued": false,
+          "notice": true,
+          "detail": false,
+          "caution_count": 1,
+          "caution_ok": true,
+          "old_hits": {
+            "최종 확인일 2026-12-31": 1
+          },
+          "source_note_ok": true,
+          "ok": false
+        }
+      ],
+      [
+        "/course/jeonnam/jeonnam-suncheon-oeseo-parkgolf/",
+        {
+          "h1": "외서 파크골프장",
+          "title_ok": true,
+          "desc_ok": true,
+          "chips": [
+            "2026년 12월 31일 확인"
+          ],
+          "chip_ok": true,
+          "labels": [
+            "예약",
+            "타지역 주민",
+            "이용료",
+            "홀 수"
+          ],
+          "labels_ok": true,
+          "sum_cells": 4,
+          "sum_cells_ok": true,
+          "summary_title_ok": true,
+          "info_dts": [
+            "주소",
+            "대표전화",
+            "운영시간",
+            "주차",
+            "쉬는 날",
+            "공식 출처",
+            "추가 확인 출처 1곳",
+            "최종 확인일"
+          ],
+          "info_dt_ok": true,
+          "phone_text": "061-811-0750\n· 순천시 체육시설운영과 061-749-8478",
+          "phone_glued": false,
+          "notice": true,
+          "detail": false,
+          "caution_count": 1,
+          "caution_ok": true,
+          "old_hits": {
+            "최종 확인일 2026-12-31": 1
+          },
+          "source_note_ok": true,
+          "ok": false
+        }
+      ],
+      [
+        "/course/sejong/sejong-geumgang-parkgolf/",
+        {
+          "h1": "금강파크골프장",
+          "title_ok": true,
+          "desc_ok": true,
+          "chips": [
+            "2026년 12월 31일 확인"
+          ],
+          "chip_ok": true,
+          "labels": [
+            "예약",
+            "타지역 주민",
+            "이용료",
+            "홀 수"
+          ],
+          "labels_ok": true,
+          "sum_cells": 4,
+          "sum_cells_ok": true,
+          "summary_title_ok": true,
+          "info_dts": [
+            "주소",
+            "대표전화",
+            "운영시간",
+            "쉬는 날",
+            "공식 출처",
+            "최종 확인일"
+          ],
+          "info_dt_ok": true,
+          "phone_text": "044-301-3334",
+          "phone_glued": false,
+          "notice": false,
+          "detail": false,
+          "caution_count": 1,
+          "caution_ok": true,
+          "old_hits": {
+            "최종 확인일 2026-12-31": 1
+          },
+          "source_note_ok": true,
+          "ok": false
+        }
+      ],
+      [
+        "/course/seoul/seoul-dongjak-parkgolf/",
+        {
+          "h1": "동작파크골프장",
+          "title_ok": true,
+          "desc_ok": true,
+          "chips": [
+            "2026년 12월 31일 확인"
+          ],
+          "chip_ok": true,
+          "labels": [
+            "예약",
+            "타지역 주민",
+            "이용료",
+            "홀 수"
+          ],
+          "labels_ok": true,
+          "sum_cells": 4,
+          "sum_cells_ok": true,
+          "summary_title_ok": true,
+          "info_dts": [
+            "주소",
+            "대표전화",
+            "운영시간",
+            "주차",
+            "쉬는 날",
+            "공식 출처",
+            "추가 확인 출처 1곳",
+            "최종 확인일"
+          ],
+          "info_dt_ok": true,
+          "phone_text": "070-7204-3972",
+          "phone_glued": false,
+          "notice": true,
+          "detail": false,
+          "caution_count": 1,
+          "caution_ok": true,
+          "old_hits": {
+            "최종 확인일 2026-12-31": 1
+          },
+          "source_note_ok": true,
+          "ok": false
+        }
+      ],
+      [
+        "/course/seoul/seoul-jamsil-parkgolf/",
+        {
+          "h1": "잠실파크골프장",
+          "title_ok": true,
+          "desc_ok": true,
+          "chips": [
+            "2026년 12월 31일 확인"
+          ],
+          "chip_ok": true,
+          "labels": [
+            "예약",
+            "타지역 주민",
+            "이용료",
+            "홀 수"
+          ],
+          "labels_ok": true,
+          "sum_cells": 4,
+          "sum_cells_ok": true,
+          "summary_title_ok": true,
+          "info_dts": [
+            "주소",
+            "대표전화",
+            "운영시간",
+            "주차",
+            "쉬는 날",
+            "공식 출처",
+            "추가 확인 출처 2곳",
+            "최종 확인일"
+          ],
+          "info_dt_ok": true,
+          "phone_text": "02-2240-8802\n· 예약 문의 02-2240-8763",
+          "phone_glued": false,
+          "notice": false,
+          "detail": false,
+          "caution_count": 1,
+          "caution_ok": true,
+          "old_hits": {
+            "최종 확인일 2026-12-31": 1
+          },
+          "source_note_ok": true,
+          "ok": false
+        }
+      ],
+      [
+        "/course/seoul/seoul-jungrangcheon-1-parkgolf/",
+        {
+          "h1": "중랑천 제1파크골프장",
+          "title_ok": true,
+          "desc_ok": true,
+          "chips": [
+            "2026년 12월 31일 확인"
+          ],
+          "chip_ok": true,
+          "labels": [
+            "예약",
+            "타지역 주민",
+            "이용료",
+            "홀 수"
+          ],
+          "labels_ok": true,
+          "sum_cells": 4,
+          "sum_cells_ok": true,
+          "summary_title_ok": true,
+          "info_dts": [
+            "주소",
+            "대표전화",
+            "운영시간",
+            "주차",
+            "쉬는 날",
+            "공식 출처",
+            "최종 확인일"
+          ],
+          "info_dt_ok": true,
+          "phone_text": "02-2116-0825",
+          "phone_glued": false,
+          "notice": false,
+          "detail": false,
+          "caution_count": 1,
+          "caution_ok": true,
+          "old_hits": {
+            "최종 확인일 2026-12-31": 1
+          },
+          "source_note_ok": true,
+          "ok": false
+        }
+      ],
+      [
+        "/course/seoul/seoul-seonam-water-reclamation-parkgolf/",
+        {
+          "h1": "서남물재생센터 파크골프장",
+          "title_ok": true,
+          "desc_ok": true,
+          "chips": [
+            "2026년 12월 31일 확인"
+          ],
+          "chip_ok": true,
+          "labels": [
+            "예약",
+            "타지역 주민",
+            "이용료",
+            "홀 수"
+          ],
+          "labels_ok": true,
+          "sum_cells": 4,
+          "sum_cells_ok": true,
+          "summary_title_ok": true,
+          "info_dts": [
+            "주소",
+            "대표전화",
+            "운영시간",
+            "주차",
+            "쉬는 날",
+            "공식 출처",
+            "추가 확인 출처 2곳",
+            "최종 확인일"
+          ],
+          "info_dt_ok": true,
+          "phone_text": "02-3660-2257\n· 서남운영관리팀 02-3660-2226",
+          "phone_glued": false,
+          "notice": false,
+          "detail": false,
+          "caution_count": 1,
+          "caution_ok": true,
+          "old_hits": {
+            "최종 확인일 2026-12-31": 1
+          },
+          "source_note_ok": true,
+          "ok": false
+        }
+      ],
+      [
+        "/course/seoul/seoul-worldcup-park-parkgolf/",
+        {
+          "h1": "월드컵공원 파크골프장",
+          "title_ok": true,
+          "desc_ok": true,
+          "chips": [
+            "2026년 12월 31일 확인"
+          ],
+          "chip_ok": true,
+          "labels": [
+            "예약",
+            "타지역 주민",
+            "이용료",
+            "홀 수"
+          ],
+          "labels_ok": true,
+          "sum_cells": 4,
+          "sum_cells_ok": true,
+          "summary_title_ok": true,
+          "info_dts": [
+            "주소",
+            "대표전화",
+            "운영시간",
+            "주차",
+            "쉬는 날",
+            "공식 출처",
+            "추가 확인 출처 2곳",
+            "최종 확인일"
+          ],
+          "info_dt_ok": true,
+          "phone_text": "02-304-3212\n· 서부공원여가센터 02-300-5576",
+          "phone_glued": false,
+          "notice": false,
+          "detail": false,
+          "caution_count": 1,
+          "caution_ok": true,
+          "old_hits": {
+            "최종 확인일 2026-12-31": 1
+          },
+          "source_note_ok": true,
+          "ok": false
+        }
+      ],
+      [
+        "/course/ulsan/ulsan-grand-park-parkgolf/",
+        {
+          "h1": "울산대공원 파크골프장",
+          "title_ok": true,
+          "desc_ok": true,
+          "chips": [
+            "2026년 12월 31일 확인"
+          ],
+          "chip_ok": true,
+          "labels": [
+            "예약",
+            "타지역 주민",
+            "이용료",
+            "홀 수"
+          ],
+          "labels_ok": true,
+          "sum_cells": 4,
+          "sum_cells_ok": true,
+          "summary_title_ok": true,
+          "info_dts": [
+            "주소",
+            "대표전화",
+            "운영시간",
+            "쉬는 날",
+            "공식 출처",
+            "추가 확인 출처 1곳",
+            "최종 확인일"
+          ],
+          "info_dt_ok": true,
+          "phone_text": "052-226-0390\n· 울산시설공단 대표 052-271-8816~8820",
+          "phone_glued": false,
+          "notice": false,
+          "detail": false,
+          "caution_count": 1,
+          "caution_ok": true,
+          "old_hits": {
+            "최종 확인일 2026-12-31": 1
+          },
+          "source_note_ok": true,
+          "ok": false
+        }
+      ]
+    ]
+  },
+  "fixed": {
+    "robots.txt": {
+      "http": 200,
+      "same": true,
+      "same_prev": true,
+      "sha256": "d91b490ca7254910f2767b7655869d763fa40b0eee84c3b814578ec87a732a0e"
+    },
+    "sitemap.xml": {
+      "http": 200,
+      "same": true,
+      "same_prev": true,
+      "sha256": "c5e7befddf6bcae18968ae7de27361a6f383c87fba3c3e40229ed343c9b2c7e4"
+    },
+    "google86024c57f47f9ef7.html": {
+      "http": 200,
+      "same": true,
+      "same_prev": true,
+      "sha256": "0deb59a05d8e421b9a4f2b987d4d86b52d4a708c01aaed0866a479ae63718648"
+    },
+    "CNAME": {
+      "http": 200,
+      "same": true,
+      "same_prev": true,
+      "sha256": "16cf886ca414cd5a7fd35cba2b43c2a43245bc4598710e120f10c61aa5f4ee0f"
+    },
+    ".nojekyll": {
+      "http": 200,
+      "same": true,
+      "same_prev": true,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  "playwright": {
+    "console_errors": [],
+    "page_errors": [],
+    "http_ge_400": [],
+    "shots": {
+      "course-worldcup-m360.png": "/workspace/downloads/parkgolf_course_20270101/course-worldcup-m360.png",
+      "course-dangjeong-m360.png": "/workspace/downloads/parkgolf_course_20270101/course-dangjeong-m360.png"
+    },
+    "pages": {
+      "/course/seoul/seoul-worldcup-park-parkgolf/": {
+        "status": 200,
+        "metrics": {
+          "overflowPx": 0,
+          "h1Visible": true,
+          "h1": "월드컵공원 파크골프장",
+          "chips": [
+            "2026년 12월 31일 확인"
+          ],
+          "h2": [
+            "예약·요금 한눈에",
+            "구장 기본 정보",
+            "관련 이용 가이드",
+            "공식 출처 · 최종 확인일"
+          ],
+          "summaryLabels": [
+            "예약",
+            "타지역 주민",
+            "이용료",
+            "홀 수"
+          ],
+          "sumCells": 4,
+          "infoDts": [
+            "주소",
+            "대표전화",
+            "운영시간",
+            "주차",
+            "쉬는 날"
+          ],
+          "phoneText": "02-304-3212\n· 서부공원여가센터\n02-300-5576",
+          "detailBlocks": 0,
+          "bodyFont": 17
+        }
+      },
+      "/course/gyeonggi/gyeonggi-dangjeong-parkgolf/": {
+        "status": 200,
+        "metrics": {
+          "overflowPx": 0,
+          "h1Visible": true,
+          "h1": "당정근린공원 파크골프장",
+          "chips": [
+            "2026년 12월 31일 확인"
+          ],
+          "h2": [
+            "예약·요금 한눈에",
+            "구장 기본 정보",
+            "이용요일·운영시간·휴장일",
+            "이용요금",
+            "관련 이용 가이드",
+            "공식 출처 · 최종 확인일"
+          ],
+          "summaryLabels": [
+            "예약",
+            "타지역 주민",
+            "이용료",
+            "홀 수"
+          ],
+          "sumCells": 4,
+          "infoDts": [
+            "주소",
+            "대표전화",
+            "운영시간",
+            "주차",
+            "쉬는 날"
+          ],
+          "phoneText": "031-790-6144",
+          "detailBlocks": 2,
+          "bodyFont": 17
+        }
+      }
+    }
+  },
+  "pass": false
+}

@@ -719,7 +719,7 @@ def detail_shown_pool(course: dict) -> list[str]:
         if summary_item_is_unknown(s[key]):
             continue
         label, value, detail, _tone = summary_cell_display(course, key)
-        entries += [label, value, detail]
+        entries += [label, value, detail, s[key].get("detail")]
     entries += [
         course.get("address"),
         course.get("hours"),
