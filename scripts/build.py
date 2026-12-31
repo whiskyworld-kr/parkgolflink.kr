@@ -162,6 +162,15 @@ THEME_DATA_NOTE = (
     "공식 안내가 바뀌면 실제 운영과 다를 수 있으니 방문 전 구장 페이지의 공식 출처와 전화로 확인하세요."
 )
 
+# PG-AI-COPYFIX-20270101 P0-7 — 월요일 운영 여부가 공지마다 엇갈려 확정하지 못한 구장.
+# 확인된 월요일 운영 목록(/theme/open-monday/)과 개수에서 빼고, 별도 '전화 확인' 안내로 보여 준다.
+MONDAY_PHONE_CHECK_NOTES = {
+    "jeju-aradong-parkgolf": (
+        "제주도 파크골프장 현황표에는 주간 정기 휴장일이 없지만, 다른 공지에는 화요일 휴장으로 안내되어 "
+        "월요일 운영을 확정하지 않았습니다."
+    ),
+}
+
 
 class BuildError(Exception):
     pass
@@ -750,7 +759,7 @@ def theme_notes_html(slug: str, t_courses: list, guide_by_slug: dict, verified: 
     if slug == "free":
         items = [
             f"이용료를 '무료'로 공식 안내한 {n}곳입니다. '무료(사용료 없음)', '무료 개방'처럼 구장마다 표기는 다릅니다.",
-            "당정근린공원 파크골프장(하남)은 2026년 12월 31일까지 무료 시범 운영으로 확인되어 포함했습니다. 이후 운영 방식은 방문 전 확인이 필요합니다.",
+            "당정근린공원 파크골프장(하남)은 2027년 2월 28일까지 무료 시범 운영으로 확인되어 포함했습니다. 정식 운영은 2027년 5월 1일 예정이니 방문 전 운영기관에 문의해 주세요.",
             "진주 송백지구(진주시민 무료·관외 5,000원), 성남시파크골프장(입장 무료·장비 대여료 별도), 순천 외서(2027년 1월 5일 개장 후 2월까지 무료·3월부터 유료 전환 예정)처럼 조건에 따라 달라지는 구장은 '유료'로 분류해 이 목록에서 뺐습니다.",
         ]
         body = '<ul class="note-box__list">\n' + "\n".join(f"    <li>{e(x)}</li>" for x in items) + "\n  </ul>"
@@ -774,15 +783,23 @@ def theme_notes_html(slug: str, t_courses: list, guide_by_slug: dict, verified: 
         body = '<ul class="note-box__list">\n' + "\n".join(f"    <li>{e(x)}</li>" for x in items) + "\n  </ul>"
         blocks.append(note_box_html("온라인 예약 기준", body, "info"))
     elif slug == "open-monday":
-        # 1) 제주 아라동 주의
-        blocks.append(
-            note_box_html(
-                "방문 전 확인 — 아라동파크골프장(제주)",
-                "<p>아라동파크골프장은 제주도 파크골프장 현황표에 주간 정기 휴장일이 표기돼 있지 않아 월요일 운영으로 분류했습니다. "
-                "다만 제주시 공지에서 화요일 휴장으로 안내된 사례가 있어, 방문 전 전화(064-746-1774)로 확인하세요.</p>",
-                "warn",
+        # 1) 방문 전 전화 확인 — 공지가 엇갈려 확인된 목록에서 분리한 구장
+        phone_lis = []
+        for c in verified:
+            note = MONDAY_PHONE_CHECK_NOTES.get(c["slug"])
+            if not note:
+                continue
+            phone = (c.get("phone") or "").strip()
+            phone_txt = f" 방문 전 {phone}로 확인해 주세요." if phone else " 방문 전 운영기관에 전화로 확인해 주세요."
+            phone_lis.append(
+                f'    <li><a class="inline-link" href="/course/{e(c["region"])}/{e(c["slug"])}/">{e(c["name"])}</a> — {e(note)}{e(phone_txt)}</li>'
             )
-        )
+        if phone_lis:
+            body = (
+                '<ul class="note-box__list">\n' + "\n".join(phone_lis) + "\n  </ul>\n"
+                "  <p>공지마다 휴장일이 달라 월요일 운영을 확정할 수 없어 확인된 목록에서 뺐습니다.</p>"
+            )
+            blocks.append(note_box_html("방문 전 전화 확인 — 확인된 목록에서 제외", body, "warn"))
         # 2) 월요일 일부만 쉬는 구장 (파주 심학산·성남시)
         partial = [
             c for c in verified
@@ -801,11 +818,16 @@ def theme_notes_html(slug: str, t_courses: list, guide_by_slug: dict, verified: 
         )
         blocks.append(note_box_html("월요일 일부만 쉬는 구장 (이 목록에서 제외)", body, ""))
         # 3) 기준 안내
-        null_n = count_where(lambda c: c.get("open_monday") is None)
+        partial_slugs = {c["slug"] for c in partial}
+        null_n = count_where(
+            lambda c: c.get("open_monday") is None
+            and c["slug"] not in partial_slugs
+            and c["slug"] not in MONDAY_PHONE_CHECK_NOTES
+        )
         items = [
             f"공식 휴장일이 화요일·수요일이거나 정기 휴장일이 없다고 확인된 {n}곳입니다.",
             "월요일이 공휴일이면 다음 날 쉬는 구장(예: 서울 월드컵공원)이 있고, 공휴일·기상악화·잔디 생육기간(3~4월 등)·동절기에는 쉬거나 운영시간이 줄 수 있습니다.",
-            f"공식 자료에 정기 휴장일이 없어 월요일 운영을 확인하지 못한 구장 {null_n}곳은 이 목록에서 뺐습니다.",
+            f"공식 자료에 정기 휴장일이 없어 월요일 운영을 확인하지 못한 구장 {null_n}곳도 이 목록에서 뺐습니다.",
         ]
         body = '<ul class="note-box__list">\n' + "\n".join(f"    <li>{e(x)}</li>" for x in items) + "\n  </ul>"
         blocks.append(note_box_html("월요일 운영 기준", body, "info"))

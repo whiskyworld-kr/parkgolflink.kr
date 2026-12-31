@@ -90,7 +90,7 @@
     "free": 15,
     "non-resident": 12,
     "online-reservation": 34,
-    "open-monday": 8
+    "open-monday": 7
   },
   "theme_paths": [
     "/theme/free/",
@@ -173,7 +173,6 @@
       "gumi-dongnak",
       "gyeonggi-yongin-giheung-lake-parkgolf",
       "gangwon-gangneung-parkgolf",
-      "jeju-aradong-parkgolf",
       "gangwon-sancheoneo-parkgolf"
     ]
   },

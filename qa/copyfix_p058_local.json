@@ -1,0 +1,97 @@
+{
+  "result": "PASS",
+  "failures": [],
+  "dist_scan": {
+    "html_files": 93,
+    "sitemap_urls": 93,
+    "p05_title_5": true,
+    "p05_table_rows": 5,
+    "p05_old_title_hits": 0,
+    "p06_old_period_hits": 0,
+    "p06_free_count_badge": true,
+    "p06_free_cards": 15,
+    "p06_free_has_dangjeong": true,
+    "p06_free_new_period": true,
+    "p06_home_free_tile_15": true,
+    "p06_home_data_free": 15,
+    "p06_region_data_free": 15,
+    "p06_dangjeong_new_fee": true,
+    "p06_dangjeong_huic_source": true,
+    "p06_dangjeong_old_period": false,
+    "p07_monday_badge": true,
+    "p07_monday_heading": true,
+    "p07_monday_cards": 7,
+    "p07_monday_has_aradong_card": false,
+    "p07_monday_phone_note": true,
+    "p07_home_monday_tile_7": true,
+    "p07_home_data_monday": 7,
+    "p07_region_data_monday": 7,
+    "p07_aradong_data_monday_0": true,
+    "p07_monday_null_note": true,
+    "p08_verified_done_hits": 0,
+    "p08_reservation_sources": 3,
+    "p08_winter_sources": 6,
+    "p08_join_sources": 2,
+    "p08_reservation_new_source": true,
+    "p08_winter_new_sources": true,
+    "p08_join_new_source": true,
+    "p08_old_claims": {
+      "전국 다수 공공 파크골프장": 0,
+      "12월~3월 동절기 또는": 0,
+      "일부 5월 초": 0,
+      "1~2회 게스트": 0,
+      "클럽이 많아": 0,
+      "전국 공공 파크골프장 예약은": 0
+    },
+    "mihwakin_total": 0,
+    "check_need_excl_phone": 0,
+    "banned_hits": 0,
+    "tech_token_hits": 0
+  },
+  "playwright": {
+    "base_url": "http://127.0.0.1:44781",
+    "failures": [],
+    "checks": {
+      "filter_counts": {
+        "all": "표시 50곳",
+        "free": "표시 15곳",
+        "monday": "표시 7곳"
+      },
+      "/theme/free/": {
+        "cards": 15,
+        "overflowPx": 0
+      },
+      "/theme/open-monday/": {
+        "cards": 7,
+        "overflowPx": 0
+      },
+      "etiquette": {
+        "h1": "파크골프 매너 5가지: 처음 가도 눈치 안 보는 법",
+        "rows": 5,
+        "overflow": 0
+      },
+      "aradong_related_guides": {
+        "title": "관련 이용 가이드",
+        "count": 3,
+        "boxes": [
+          {
+            "text": "파크골프장 예약 방법 4가지 총정리 (선착순·온라인)",
+            "w": 328,
+            "h": 52
+          },
+          {
+            "text": "파크골프장 관외(타지역) 이용 가능 기준과 주의점",
+            "w": 328,
+            "h": 52
+          },
+          {
+            "text": "파크골프 초보 준비물 총정리 (필수·선택 구분)",
+            "w": 328,
+            "h": 52
+          }
+        ]
+      },
+      "dangjeong_has_new_fee": true
+    }
+  }
+}
