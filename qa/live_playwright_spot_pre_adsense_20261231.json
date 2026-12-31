@@ -1,0 +1,170 @@
+{
+  "360 /": {
+    "overflow": 0,
+    "bodyFont": 17,
+    "cards": 50,
+    "metaMissing": 0,
+    "infoRows": 0,
+    "fixBtn": 0,
+    "count": "표시 50곳"
+  },
+  "live_filter_360": {
+    "search_천안": "표시 1곳",
+    "chip_monday": "표시 8곳"
+  },
+  "360 /region/": {
+    "overflow": 0,
+    "bodyFont": 17,
+    "cards": 50,
+    "metaMissing": 0,
+    "infoRows": 0,
+    "fixBtn": 0,
+    "count": "표시 50곳"
+  },
+  "360 /theme/free/": {
+    "overflow": 0,
+    "bodyFont": 17,
+    "cards": 15,
+    "metaMissing": 0,
+    "infoRows": 0,
+    "fixBtn": 0,
+    "count": null
+  },
+  "360 /theme/non-resident/": {
+    "overflow": 0,
+    "bodyFont": 17,
+    "cards": 12,
+    "metaMissing": 0,
+    "infoRows": 0,
+    "fixBtn": 0,
+    "count": null
+  },
+  "360 /theme/online-reservation/": {
+    "overflow": 0,
+    "bodyFont": 17,
+    "cards": 34,
+    "metaMissing": 0,
+    "infoRows": 0,
+    "fixBtn": 0,
+    "count": null
+  },
+  "360 /theme/open-monday/": {
+    "overflow": 0,
+    "bodyFont": 17,
+    "cards": 8,
+    "metaMissing": 0,
+    "infoRows": 0,
+    "fixBtn": 0,
+    "count": null
+  },
+  "360 /course/gyeongbuk/gyeongbuk-gyeongju-parkgolf-2/": {
+    "overflow": 0,
+    "bodyFont": 17,
+    "cards": 0,
+    "metaMissing": 0,
+    "infoRows": 5,
+    "fixBtn": 1,
+    "count": null
+  },
+  "360 /course/chungnam/chungnam-cheonan-yugwansun-parkgolf/": {
+    "overflow": 0,
+    "bodyFont": 17,
+    "cards": 0,
+    "metaMissing": 0,
+    "infoRows": 5,
+    "fixBtn": 1,
+    "count": null
+  },
+  "360 /region/seoul/": {
+    "overflow": 0,
+    "bodyFont": 17,
+    "cards": 5,
+    "metaMissing": 0,
+    "infoRows": 0,
+    "fixBtn": 0,
+    "count": null
+  },
+  "console_errors_360": [],
+  "1280 /": {
+    "overflow": 0,
+    "bodyFont": 17,
+    "cards": 50,
+    "metaMissing": 0,
+    "infoRows": 0,
+    "fixBtn": 0,
+    "count": "표시 50곳"
+  },
+  "1280 /region/": {
+    "overflow": 0,
+    "bodyFont": 17,
+    "cards": 50,
+    "metaMissing": 0,
+    "infoRows": 0,
+    "fixBtn": 0,
+    "count": "표시 50곳"
+  },
+  "1280 /theme/free/": {
+    "overflow": 0,
+    "bodyFont": 17,
+    "cards": 15,
+    "metaMissing": 0,
+    "infoRows": 0,
+    "fixBtn": 0,
+    "count": null
+  },
+  "1280 /theme/non-resident/": {
+    "overflow": 0,
+    "bodyFont": 17,
+    "cards": 12,
+    "metaMissing": 0,
+    "infoRows": 0,
+    "fixBtn": 0,
+    "count": null
+  },
+  "1280 /theme/online-reservation/": {
+    "overflow": 0,
+    "bodyFont": 17,
+    "cards": 34,
+    "metaMissing": 0,
+    "infoRows": 0,
+    "fixBtn": 0,
+    "count": null
+  },
+  "1280 /theme/open-monday/": {
+    "overflow": 0,
+    "bodyFont": 17,
+    "cards": 8,
+    "metaMissing": 0,
+    "infoRows": 0,
+    "fixBtn": 0,
+    "count": null
+  },
+  "1280 /course/gyeongbuk/gyeongbuk-gyeongju-parkgolf-2/": {
+    "overflow": 0,
+    "bodyFont": 17,
+    "cards": 0,
+    "metaMissing": 0,
+    "infoRows": 5,
+    "fixBtn": 1,
+    "count": null
+  },
+  "1280 /course/chungnam/chungnam-cheonan-yugwansun-parkgolf/": {
+    "overflow": 0,
+    "bodyFont": 17,
+    "cards": 0,
+    "metaMissing": 0,
+    "infoRows": 5,
+    "fixBtn": 1,
+    "count": null
+  },
+  "1280 /region/seoul/": {
+    "overflow": 0,
+    "bodyFont": 17,
+    "cards": 5,
+    "metaMissing": 0,
+    "infoRows": 0,
+    "fixBtn": 0,
+    "count": null
+  },
+  "console_errors_1280": []
+}

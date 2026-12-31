@@ -1,0 +1,670 @@
+{
+  "origin": "https://parkgolflink.kr",
+  "verified_at": "2026-12-31T10:07:36Z",
+  "cache_buster": "1798711656",
+  "sitemap_status": 200,
+  "sitemap_urls": 93,
+  "http_200": 93,
+  "http_bad": [],
+  "index_follow": 93,
+  "noindex": 0,
+  "robots_bad": [],
+  "forbidden": 0,
+  "forbidden_pages": [],
+  "tech_tokens": {
+    "UNKNOWN": {
+      "total": 0,
+      "urls": []
+    },
+    "UNVERIFIED": {
+      "total": 0,
+      "urls": []
+    },
+    "NEED_REVIEW": {
+      "total": 0,
+      "urls": []
+    },
+    "VERIFIED_CANDIDATE": {
+      "total": 0,
+      "urls": []
+    },
+    "null": {
+      "total": 0,
+      "urls": []
+    },
+    "index,follow": {
+      "total": 0,
+      "urls": []
+    },
+    "sitemap.xml": {
+      "total": 0,
+      "urls": []
+    },
+    "robots.txt": {
+      "total": 0,
+      "urls": []
+    }
+  },
+  "theme_checks": {
+    "free": {
+      "count_badge": true,
+      "last_checked": true,
+      "link_region": true,
+      "link_guide": true,
+      "card_count": true
+    },
+    "non-resident": {
+      "count_badge": true,
+      "last_checked": true,
+      "link_region": true,
+      "link_guide": true,
+      "card_count": true
+    },
+    "online-reservation": {
+      "count_badge": true,
+      "last_checked": true,
+      "link_region": true,
+      "link_guide": true,
+      "card_count": true
+    },
+    "open-monday": {
+      "count_badge": true,
+      "last_checked": true,
+      "link_region": true,
+      "link_guide": true,
+      "card_count": true
+    }
+  },
+  "spot_checks": {
+    "cheonan": {
+      "tel": true,
+      "parking": true,
+      "monday_badge": true,
+      "fix_mailto": true
+    },
+    "gyeongju2": {
+      "address_note": true,
+      "tel": true,
+      "fix_mailto": true,
+      "guide_links": true,
+      "last_checked": true,
+      "monday_badge": true
+    }
+  },
+  "content_bad": [],
+  "google_verification_file_status": 200,
+  "home_status": 200,
+  "naver_meta_on_home": true,
+  "robots_txt_status": 200,
+  "robots_txt": "User-agent: *\nAllow: /\nSitemap: https://parkgolflink.kr/sitemap.xml\n",
+  "robots_txt_ok": true,
+  "cname_status": 200,
+  "cname": "parkgolflink.kr",
+  "assets": {
+    "/assets/style.css": 200,
+    "/assets/tokens.css": 200,
+    "/assets/nav.js": 200,
+    "/assets/filter.js": 200,
+    "/assets/favicon.svg": 200
+  },
+  "pages": [
+    {
+      "url": "https://parkgolflink.kr/",
+      "status": 200,
+      "meta_robots_index_follow": true,
+      "noindex_meta": false
+    },
+    {
+      "url": "https://parkgolflink.kr/about.html",
+      "status": 200,
+      "meta_robots_index_follow": true,
+      "noindex_meta": false
+    },
+    {
+      "url": "https://parkgolflink.kr/contact.html",
+      "status": 200,
+      "meta_robots_index_follow": true,
+      "noindex_meta": false
+    },
+    {
+      "url": "https://parkgolflink.kr/privacy.html",
+      "status": 200,
+      "meta_robots_index_follow": true,
+      "noindex_meta": false
+    },
+    {
+      "url": "https://parkgolflink.kr/terms.html",
+      "status": 200,
+      "meta_robots_index_follow": true,
+      "noindex_meta": false
+    },
+    {
+      "url": "https://parkgolflink.kr/region/",
+      "status": 200,
+      "meta_robots_index_follow": true,
+      "noindex_meta": false
+    },
+    {
+      "url": "https://parkgolflink.kr/region/seoul/",
+      "status": 200,
+      "meta_robots_index_follow": true,
+      "noindex_meta": false
+    },
+    {
+      "url": "https://parkgolflink.kr/region/gyeonggi/",
+      "status": 200,
+      "meta_robots_index_follow": true,
+      "noindex_meta": false
+    },
+    {
+      "url": "https://parkgolflink.kr/region/incheon/",
+      "status": 200,
+      "meta_robots_index_follow": true,
+      "noindex_meta": false
+    },
+    {
+      "url": "https://parkgolflink.kr/region/gangwon/",
+      "status": 200,
+      "meta_robots_index_follow": true,
+      "noindex_meta": false
+    },
+    {
+      "url": "https://parkgolflink.kr/region/chungbuk/",
+      "status": 200,
+      "meta_robots_index_follow": true,
+      "noindex_meta": false
+    },
+    {
+      "url": "https://parkgolflink.kr/region/chungnam/",
+      "status": 200,
+      "meta_robots_index_follow": true,
+      "noindex_meta": false
+    },
+    {
+      "url": "https://parkgolflink.kr/region/daejeon/",
+      "status": 200,
+      "meta_robots_index_follow": true,
+      "noindex_meta": false
+    },
+    {
+      "url": "https://parkgolflink.kr/region/sejong/",
+      "status": 200,
+      "meta_robots_index_follow": true,
+      "noindex_meta": false
+    },
+    {
+      "url": "https://parkgolflink.kr/region/jeonbuk/",
+      "status": 200,
+      "meta_robots_index_follow": true,
+      "noindex_meta": false
+    },
+    {
+      "url": "https://parkgolflink.kr/region/jeonnam/",
+      "status": 200,
+      "meta_robots_index_follow": true,
+      "noindex_meta": false
+    },
+    {
+      "url": "https://parkgolflink.kr/region/gwangju/",
+      "status": 200,
+      "meta_robots_index_follow": true,
+      "noindex_meta": false
+    },
+    {
+      "url": "https://parkgolflink.kr/region/gyeongbuk/",
+      "status": 200,
+      "meta_robots_index_follow": true,
+      "noindex_meta": false
+    },
+    {
+      "url": "https://parkgolflink.kr/region/gyeongnam/",
+      "status": 200,
+      "meta_robots_index_follow": true,
+      "noindex_meta": false
+    },
+    {
+      "url": "https://parkgolflink.kr/region/daegu/",
+      "status": 200,
+      "meta_robots_index_follow": true,
+      "noindex_meta": false
+    },
+    {
+      "url": "https://parkgolflink.kr/region/busan/",
+      "status": 200,
+      "meta_robots_index_follow": true,
+      "noindex_meta": false
+    },
+    {
+      "url": "https://parkgolflink.kr/region/ulsan/",
+      "status": 200,
+      "meta_robots_index_follow": true,
+      "noindex_meta": false
+    },
+    {
+      "url": "https://parkgolflink.kr/region/jeju/",
+      "status": 200,
+      "meta_robots_index_follow": true,
+      "noindex_meta": false
+    },
+    {
+      "url": "https://parkgolflink.kr/guide/",
+      "status": 200,
+      "meta_robots_index_follow": true,
+      "noindex_meta": false
+    },
+    {
+      "url": "https://parkgolflink.kr/guide/what-is-parkgolf/",
+      "status": 200,
+      "meta_robots_index_follow": true,
+      "noindex_meta": false
+    },
+    {
+      "url": "https://parkgolflink.kr/guide/beginner-essentials/",
+      "status": 200,
+      "meta_robots_index_follow": true,
+      "noindex_meta": false
+    },
+    {
+      "url": "https://parkgolflink.kr/guide/how-to-choose-club/",
+      "status": 200,
+      "meta_robots_index_follow": true,
+      "noindex_meta": false
+    },
+    {
+      "url": "https://parkgolflink.kr/guide/ball-glove-shoes/",
+      "status": 200,
+      "meta_robots_index_follow": true,
+      "noindex_meta": false
+    },
+    {
+      "url": "https://parkgolflink.kr/guide/basic-rules/",
+      "status": 200,
+      "meta_robots_index_follow": true,
+      "noindex_meta": false
+    },
+    {
+      "url": "https://parkgolflink.kr/guide/score-calculation/",
+      "status": 200,
+      "meta_robots_index_follow": true,
+      "noindex_meta": false
+    },
+    {
+      "url": "https://parkgolflink.kr/guide/reservation-methods/",
+      "status": 200,
+      "meta_robots_index_follow": true,
+      "noindex_meta": false
+    },
+    {
+      "url": "https://parkgolflink.kr/guide/find-free-courses/",
+      "status": 200,
+      "meta_robots_index_follow": true,
+      "noindex_meta": false
+    },
+    {
+      "url": "https://parkgolflink.kr/guide/out-of-town-guide/",
+      "status": 200,
+      "meta_robots_index_follow": true,
+      "noindex_meta": false
+    },
+    {
+      "url": "https://parkgolflink.kr/guide/join-club/",
+      "status": 200,
+      "meta_robots_index_follow": true,
+      "noindex_meta": false
+    },
+    {
+      "url": "https://parkgolflink.kr/guide/tournament-guide/",
+      "status": 200,
+      "meta_robots_index_follow": true,
+      "noindex_meta": false
+    },
+    {
+      "url": "https://parkgolflink.kr/guide/winter-closure/",
+      "status": 200,
+      "meta_robots_index_follow": true,
+      "noindex_meta": false
+    },
+    {
+      "url": "https://parkgolflink.kr/guide/screen-parkgolf/",
+      "status": 200,
+      "meta_robots_index_follow": true,
+      "noindex_meta": false
+    },
+    {
+      "url": "https://parkgolflink.kr/guide/etiquette-manner/",
+      "status": 200,
+      "meta_robots_index_follow": true,
+      "noindex_meta": false
+    },
+    {
+      "url": "https://parkgolflink.kr/guide/faq/",
+      "status": 200,
+      "meta_robots_index_follow": true,
+      "noindex_meta": false
+    },
+    {
+      "url": "https://parkgolflink.kr/course/seoul/seoul-worldcup-park-parkgolf/",
+      "status": 200,
+      "meta_robots_index_follow": true,
+      "noindex_meta": false
+    },
+    {
+      "url": "https://parkgolflink.kr/course/seoul/seoul-jamsil-parkgolf/",
+      "status": 200,
+      "meta_robots_index_follow": true,
+      "noindex_meta": false
+    },
+    {
+      "url": "https://parkgolflink.kr/course/incheon/incheon-songdo-parkgolf/",
+      "status": 200,
+      "meta_robots_index_follow": true,
+      "noindex_meta": false
+    },
+    {
+      "url": "https://parkgolflink.kr/course/busan/busan-daejeo-ecopark-parkgolf/",
+      "status": 200,
+      "meta_robots_index_follow": true,
+      "noindex_meta": false
+    },
+    {
+      "url": "https://parkgolflink.kr/course/busan/busan-hwamyeong-ecopark-parkgolf/",
+      "status": 200,
+      "meta_robots_index_follow": true,
+      "noindex_meta": false
+    },
+    {
+      "url": "https://parkgolflink.kr/course/busan/busan-samrak-ecopark-parkgolf/",
+      "status": 200,
+      "meta_robots_index_follow": true,
+      "noindex_meta": false
+    },
+    {
+      "url": "https://parkgolflink.kr/course/gwangju/gwangju-seungchon-parkgolf/",
+      "status": 200,
+      "meta_robots_index_follow": true,
+      "noindex_meta": false
+    },
+    {
+      "url": "https://parkgolflink.kr/course/daejeon/daejeon-gapcheon-1-parkgolf/",
+      "status": 200,
+      "meta_robots_index_follow": true,
+      "noindex_meta": false
+    },
+    {
+      "url": "https://parkgolflink.kr/course/daejeon/daejeon-gapcheon-2-parkgolf/",
+      "status": 200,
+      "meta_robots_index_follow": true,
+      "noindex_meta": false
+    },
+    {
+      "url": "https://parkgolflink.kr/course/sejong/sejong-geumgang-parkgolf/",
+      "status": 200,
+      "meta_robots_index_follow": true,
+      "noindex_meta": false
+    },
+    {
+      "url": "https://parkgolflink.kr/course/gangwon/gangwon-chuncheon-seomyeon-parkgolf/",
+      "status": 200,
+      "meta_robots_index_follow": true,
+      "noindex_meta": false
+    },
+    {
+      "url": "https://parkgolflink.kr/course/chungbuk/chungbuk-provincial-parkgolf/",
+      "status": 200,
+      "meta_robots_index_follow": true,
+      "noindex_meta": false
+    },
+    {
+      "url": "https://parkgolflink.kr/course/chungnam/chungnam-cheonan-yugwansun-parkgolf/",
+      "status": 200,
+      "meta_robots_index_follow": true,
+      "noindex_meta": false
+    },
+    {
+      "url": "https://parkgolflink.kr/course/jeonnam/jeonnam-naju-nampyeong-parkgolf/",
+      "status": 200,
+      "meta_robots_index_follow": true,
+      "noindex_meta": false
+    },
+    {
+      "url": "https://parkgolflink.kr/course/gyeongbuk/gyeongbuk-pohang-gokgang-parkgolf/",
+      "status": 200,
+      "meta_robots_index_follow": true,
+      "noindex_meta": false
+    },
+    {
+      "url": "https://parkgolflink.kr/course/gyeongbuk/gyeongbuk-gyeongju-1-parkgolf/",
+      "status": 200,
+      "meta_robots_index_follow": true,
+      "noindex_meta": false
+    },
+    {
+      "url": "https://parkgolflink.kr/course/gyeongnam/gyeongnam-changwon-daesan-parkgolf/",
+      "status": 200,
+      "meta_robots_index_follow": true,
+      "noindex_meta": false
+    },
+    {
+      "url": "https://parkgolflink.kr/course/gyeonggi/yangpyeong/",
+      "status": 200,
+      "meta_robots_index_follow": true,
+      "noindex_meta": false
+    },
+    {
+      "url": "https://parkgolflink.kr/course/gyeongbuk/gumi-dongnak/",
+      "status": 200,
+      "meta_robots_index_follow": true,
+      "noindex_meta": false
+    },
+    {
+      "url": "https://parkgolflink.kr/course/daegu/daegu-bullo-parkgolf/",
+      "status": 200,
+      "meta_robots_index_follow": true,
+      "noindex_meta": false
+    },
+    {
+      "url": "https://parkgolflink.kr/course/ulsan/ulsan-grand-park-parkgolf/",
+      "status": 200,
+      "meta_robots_index_follow": true,
+      "noindex_meta": false
+    },
+    {
+      "url": "https://parkgolflink.kr/course/seoul/seoul-seonam-water-reclamation-parkgolf/",
+      "status": 200,
+      "meta_robots_index_follow": true,
+      "noindex_meta": false
+    },
+    {
+      "url": "https://parkgolflink.kr/course/seoul/seoul-jungrangcheon-1-parkgolf/",
+      "status": 200,
+      "meta_robots_index_follow": true,
+      "noindex_meta": false
+    },
+    {
+      "url": "https://parkgolflink.kr/course/gyeonggi/gyeonggi-yongin-giheung-lake-parkgolf/",
+      "status": 200,
+      "meta_robots_index_follow": true,
+      "noindex_meta": false
+    },
+    {
+      "url": "https://parkgolflink.kr/course/gyeonggi/gyeonggi-paju-simhaksan-parkgolf/",
+      "status": 200,
+      "meta_robots_index_follow": true,
+      "noindex_meta": false
+    },
+    {
+      "url": "https://parkgolflink.kr/course/incheon/incheon-cheongna-parkgolf/",
+      "status": 200,
+      "meta_robots_index_follow": true,
+      "noindex_meta": false
+    },
+    {
+      "url": "https://parkgolflink.kr/course/daegu/daegu-gangbyeon-parkgolf/",
+      "status": 200,
+      "meta_robots_index_follow": true,
+      "noindex_meta": false
+    },
+    {
+      "url": "https://parkgolflink.kr/course/gangwon/gangwon-gangneung-parkgolf/",
+      "status": 200,
+      "meta_robots_index_follow": true,
+      "noindex_meta": false
+    },
+    {
+      "url": "https://parkgolflink.kr/course/chungnam/chungnam-asan-yisunsin-parkgolf/",
+      "status": 200,
+      "meta_robots_index_follow": true,
+      "noindex_meta": false
+    },
+    {
+      "url": "https://parkgolflink.kr/course/chungnam/chungnam-seosan-parkgolf/",
+      "status": 200,
+      "meta_robots_index_follow": true,
+      "noindex_meta": false
+    },
+    {
+      "url": "https://parkgolflink.kr/course/jeonbuk/jeonbuk-iksan-mokcheon-parkgolf/",
+      "status": 200,
+      "meta_robots_index_follow": true,
+      "noindex_meta": false
+    },
+    {
+      "url": "https://parkgolflink.kr/course/jeonbuk/jeonbuk-gunsan-susong-parkgolf/",
+      "status": 200,
+      "meta_robots_index_follow": true,
+      "noindex_meta": false
+    },
+    {
+      "url": "https://parkgolflink.kr/course/jeonnam/jeonnam-suncheon-oeseo-parkgolf/",
+      "status": 200,
+      "meta_robots_index_follow": true,
+      "noindex_meta": false
+    },
+    {
+      "url": "https://parkgolflink.kr/course/gyeongbuk/gyeongbuk-gumi-parkgolf/",
+      "status": 200,
+      "meta_robots_index_follow": true,
+      "noindex_meta": false
+    },
+    {
+      "url": "https://parkgolflink.kr/course/gyeongnam/gyeongnam-jinju-songbaek-parkgolf/",
+      "status": 200,
+      "meta_robots_index_follow": true,
+      "noindex_meta": false
+    },
+    {
+      "url": "https://parkgolflink.kr/course/gyeongnam/gyeongnam-gimhae-hallim-sulmoe-parkgolf/",
+      "status": 200,
+      "meta_robots_index_follow": true,
+      "noindex_meta": false
+    },
+    {
+      "url": "https://parkgolflink.kr/course/jeju/jeju-aradong-parkgolf/",
+      "status": 200,
+      "meta_robots_index_follow": true,
+      "noindex_meta": false
+    },
+    {
+      "url": "https://parkgolflink.kr/course/gangwon/gangwon-namdaecheon-parkgolf/",
+      "status": 200,
+      "meta_robots_index_follow": true,
+      "noindex_meta": false
+    },
+    {
+      "url": "https://parkgolflink.kr/course/gangwon/gangwon-sancheoneo-parkgolf/",
+      "status": 200,
+      "meta_robots_index_follow": true,
+      "noindex_meta": false
+    },
+    {
+      "url": "https://parkgolflink.kr/course/gyeonggi/gyeonggi-seongjeo-parkgolf/",
+      "status": 200,
+      "meta_robots_index_follow": true,
+      "noindex_meta": false
+    },
+    {
+      "url": "https://parkgolflink.kr/course/gyeonggi/gyeonggi-seongnam-parkgolf/",
+      "status": 200,
+      "meta_robots_index_follow": true,
+      "noindex_meta": false
+    },
+    {
+      "url": "https://parkgolflink.kr/course/gyeonggi/gyeonggi-dangjeong-parkgolf/",
+      "status": 200,
+      "meta_robots_index_follow": true,
+      "noindex_meta": false
+    },
+    {
+      "url": "https://parkgolflink.kr/course/seoul/seoul-dongjak-parkgolf/",
+      "status": 200,
+      "meta_robots_index_follow": true,
+      "noindex_meta": false
+    },
+    {
+      "url": "https://parkgolflink.kr/course/gyeonggi/gyeonggi-siheung-huimang-park-parkgolf/",
+      "status": 200,
+      "meta_robots_index_follow": true,
+      "noindex_meta": false
+    },
+    {
+      "url": "https://parkgolflink.kr/course/gangwon/gangwon-donghae-mureung-parkgolf/",
+      "status": 200,
+      "meta_robots_index_follow": true,
+      "noindex_meta": false
+    },
+    {
+      "url": "https://parkgolflink.kr/course/daejeon/daejeon-yudeungcheon-parkgolf/",
+      "status": 200,
+      "meta_robots_index_follow": true,
+      "noindex_meta": false
+    },
+    {
+      "url": "https://parkgolflink.kr/course/jeonbuk/jeonbuk-jeongeup-sintaein-parkgolf/",
+      "status": 200,
+      "meta_robots_index_follow": true,
+      "noindex_meta": false
+    },
+    {
+      "url": "https://parkgolflink.kr/course/gyeongbuk/gyeongbuk-gyeongju-parkgolf-2/",
+      "status": 200,
+      "meta_robots_index_follow": true,
+      "noindex_meta": false
+    },
+    {
+      "url": "https://parkgolflink.kr/course/gyeongnam/gyeongnam-miryang-sanoe-parkgolf/",
+      "status": 200,
+      "meta_robots_index_follow": true,
+      "noindex_meta": false
+    },
+    {
+      "url": "https://parkgolflink.kr/course/daegu/daegu-dalseong-jincheoncheon-parkgolf/",
+      "status": 200,
+      "meta_robots_index_follow": true,
+      "noindex_meta": false
+    },
+    {
+      "url": "https://parkgolflink.kr/theme/free/",
+      "status": 200,
+      "meta_robots_index_follow": true,
+      "noindex_meta": false
+    },
+    {
+      "url": "https://parkgolflink.kr/theme/non-resident/",
+      "status": 200,
+      "meta_robots_index_follow": true,
+      "noindex_meta": false
+    },
+    {
+      "url": "https://parkgolflink.kr/theme/online-reservation/",
+      "status": 200,
+      "meta_robots_index_follow": true,
+      "noindex_meta": false
+    },
+    {
+      "url": "https://parkgolflink.kr/theme/open-monday/",
+      "status": 200,
+      "meta_robots_index_follow": true,
+      "noindex_meta": false
+    }
+  ]
+}
