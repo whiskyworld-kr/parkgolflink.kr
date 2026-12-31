@@ -1,0 +1,4569 @@
+{
+  "base_url": "http://127.0.0.1:53901",
+  "viewports": [
+    {
+      "name": "m360",
+      "width": 360,
+      "height": 780
+    },
+    {
+      "name": "m390",
+      "width": 390,
+      "height": 844
+    },
+    {
+      "name": "pc1280",
+      "width": 1280,
+      "height": 800
+    }
+  ],
+  "pages_tested": 89,
+  "paths": [
+    "/",
+    "/about.html",
+    "/contact.html",
+    "/privacy.html",
+    "/terms.html",
+    "/region/",
+    "/region/seoul/",
+    "/region/gyeonggi/",
+    "/region/incheon/",
+    "/region/gangwon/",
+    "/region/chungbuk/",
+    "/region/chungnam/",
+    "/region/daejeon/",
+    "/region/sejong/",
+    "/region/jeonbuk/",
+    "/region/jeonnam/",
+    "/region/gwangju/",
+    "/region/gyeongbuk/",
+    "/region/gyeongnam/",
+    "/region/daegu/",
+    "/region/busan/",
+    "/region/ulsan/",
+    "/region/jeju/",
+    "/guide/",
+    "/guide/what-is-parkgolf/",
+    "/guide/beginner-essentials/",
+    "/guide/how-to-choose-club/",
+    "/guide/ball-glove-shoes/",
+    "/guide/basic-rules/",
+    "/guide/score-calculation/",
+    "/guide/reservation-methods/",
+    "/guide/find-free-courses/",
+    "/guide/out-of-town-guide/",
+    "/guide/join-club/",
+    "/guide/tournament-guide/",
+    "/guide/winter-closure/",
+    "/guide/screen-parkgolf/",
+    "/guide/etiquette-manner/",
+    "/guide/faq/",
+    "/course/seoul/seoul-worldcup-park-parkgolf/",
+    "/course/seoul/seoul-jamsil-parkgolf/",
+    "/course/incheon/incheon-songdo-parkgolf/",
+    "/course/busan/busan-daejeo-ecopark-parkgolf/",
+    "/course/busan/busan-hwamyeong-ecopark-parkgolf/",
+    "/course/busan/busan-samrak-ecopark-parkgolf/",
+    "/course/gwangju/gwangju-seungchon-parkgolf/",
+    "/course/daejeon/daejeon-gapcheon-1-parkgolf/",
+    "/course/daejeon/daejeon-gapcheon-2-parkgolf/",
+    "/course/sejong/sejong-geumgang-parkgolf/",
+    "/course/gangwon/gangwon-chuncheon-seomyeon-parkgolf/",
+    "/course/chungbuk/chungbuk-provincial-parkgolf/",
+    "/course/chungnam/chungnam-cheonan-yugwansun-parkgolf/",
+    "/course/jeonnam/jeonnam-naju-nampyeong-parkgolf/",
+    "/course/gyeongbuk/gyeongbuk-pohang-gokgang-parkgolf/",
+    "/course/gyeongbuk/gyeongbuk-gyeongju-1-parkgolf/",
+    "/course/gyeongnam/gyeongnam-changwon-daesan-parkgolf/",
+    "/course/gyeonggi/yangpyeong/",
+    "/course/gyeongbuk/gumi-dongnak/",
+    "/course/daegu/daegu-bullo-parkgolf/",
+    "/course/ulsan/ulsan-grand-park-parkgolf/",
+    "/course/seoul/seoul-seonam-water-reclamation-parkgolf/",
+    "/course/seoul/seoul-jungrangcheon-1-parkgolf/",
+    "/course/gyeonggi/gyeonggi-yongin-giheung-lake-parkgolf/",
+    "/course/gyeonggi/gyeonggi-paju-simhaksan-parkgolf/",
+    "/course/incheon/incheon-cheongna-parkgolf/",
+    "/course/daegu/daegu-gangbyeon-parkgolf/",
+    "/course/gangwon/gangwon-gangneung-parkgolf/",
+    "/course/chungnam/chungnam-asan-yisunsin-parkgolf/",
+    "/course/chungnam/chungnam-seosan-parkgolf/",
+    "/course/jeonbuk/jeonbuk-iksan-mokcheon-parkgolf/",
+    "/course/jeonbuk/jeonbuk-gunsan-susong-parkgolf/",
+    "/course/jeonnam/jeonnam-suncheon-oeseo-parkgolf/",
+    "/course/gyeongbuk/gyeongbuk-gumi-parkgolf/",
+    "/course/gyeongnam/gyeongnam-jinju-songbaek-parkgolf/",
+    "/course/gyeongnam/gyeongnam-gimhae-hallim-sulmoe-parkgolf/",
+    "/course/jeju/jeju-aradong-parkgolf/",
+    "/course/gangwon/gangwon-namdaecheon-parkgolf/",
+    "/course/gangwon/gangwon-sancheoneo-parkgolf/",
+    "/course/gyeonggi/gyeonggi-seongjeo-parkgolf/",
+    "/course/gyeonggi/gyeonggi-seongnam-parkgolf/",
+    "/course/gyeonggi/gyeonggi-dangjeong-parkgolf/",
+    "/course/seoul/seoul-dongjak-parkgolf/",
+    "/course/gyeonggi/gyeonggi-siheung-huimang-park-parkgolf/",
+    "/course/gangwon/gangwon-donghae-mureung-parkgolf/",
+    "/course/daejeon/daejeon-yudeungcheon-parkgolf/",
+    "/course/jeonbuk/jeonbuk-jeongeup-sintaein-parkgolf/",
+    "/course/gyeongbuk/gyeongbuk-gyeongju-parkgolf-2/",
+    "/course/gyeongnam/gyeongnam-miryang-sanoe-parkgolf/",
+    "/course/daegu/daegu-dalseong-jincheoncheon-parkgolf/"
+  ],
+  "per_viewport": {
+    "m360": {
+      "pages": 89,
+      "max_overflow_px": 0,
+      "max_overflow_page": null,
+      "min_body_font_px": 17,
+      "min_touch_height_px": 44,
+      "min_touch_height_page": "/",
+      "min_touch_height_info": "a.brand \"파크골프링크 홈\"",
+      "min_touch_width_px": 44,
+      "total_touch_targets": 1931,
+      "console_errors": 0,
+      "page_errors": 0,
+      "http_ge_400": 0,
+      "request_failed": 0,
+      "splash_elements": 0,
+      "fullscreen_overlays": 0,
+      "h1_not_visible": 0,
+      "forbidden_word_hits": 0,
+      "robots_violations": 0,
+      "back_button_violations": 0,
+      "scroll_restoration_not_manual": 0,
+      "tech_token_hits": 0,
+      "tech_token_pages": [],
+      "unknown_korean_total": 275,
+      "unknown_korean_page_count": 80,
+      "footer_link_violations": 0,
+      "footer_mail_violations": 0,
+      "per_page": {
+        "/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 92,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 43
+        },
+        "/about.html": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 12,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 3
+        },
+        "/contact.html": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 12,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 1
+        },
+        "/privacy.html": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 12,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 0
+        },
+        "/terms.html": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 12,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 1
+        },
+        "/region/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 29,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 0
+        },
+        "/region/seoul/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 23,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 3
+        },
+        "/region/gyeonggi/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 26,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 6
+        },
+        "/region/incheon/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 21,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 0
+        },
+        "/region/gangwon/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 24,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 8
+        },
+        "/region/chungbuk/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 20,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 0
+        },
+        "/region/chungnam/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 22,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 4
+        },
+        "/region/daejeon/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 22,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 0
+        },
+        "/region/sejong/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 20,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 0
+        },
+        "/region/jeonbuk/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 22,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 4
+        },
+        "/region/jeonnam/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 21,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 1
+        },
+        "/region/gwangju/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 20,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 0
+        },
+        "/region/gyeongbuk/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 24,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 1
+        },
+        "/region/gyeongnam/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 23,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 1
+        },
+        "/region/daegu/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 22,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 3
+        },
+        "/region/busan/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 22,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 0
+        },
+        "/region/ulsan/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 20,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 1
+        },
+        "/region/jeju/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 19,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 3
+        },
+        "/guide/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 27,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 0
+        },
+        "/guide/what-is-parkgolf/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 18,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 1
+        },
+        "/guide/beginner-essentials/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 19,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 1
+        },
+        "/guide/how-to-choose-club/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 20,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 1
+        },
+        "/guide/ball-glove-shoes/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 20,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 1
+        },
+        "/guide/basic-rules/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 19,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 1
+        },
+        "/guide/score-calculation/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 19,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 1
+        },
+        "/guide/reservation-methods/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 19,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 1
+        },
+        "/guide/find-free-courses/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 20,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 1
+        },
+        "/guide/out-of-town-guide/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 20,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 1
+        },
+        "/guide/join-club/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 19,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 1
+        },
+        "/guide/tournament-guide/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 20,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 1
+        },
+        "/guide/winter-closure/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 19,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 1
+        },
+        "/guide/screen-parkgolf/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 20,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 1
+        },
+        "/guide/etiquette-manner/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 19,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 1
+        },
+        "/guide/faq/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 19,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 1
+        },
+        "/course/seoul/seoul-worldcup-park-parkgolf/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 21,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 2
+        },
+        "/course/seoul/seoul-jamsil-parkgolf/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 21,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 2
+        },
+        "/course/incheon/incheon-songdo-parkgolf/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 24,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 2
+        },
+        "/course/busan/busan-daejeo-ecopark-parkgolf/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 21,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 2
+        },
+        "/course/busan/busan-hwamyeong-ecopark-parkgolf/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 21,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 2
+        },
+        "/course/busan/busan-samrak-ecopark-parkgolf/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 21,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 2
+        },
+        "/course/gwangju/gwangju-seungchon-parkgolf/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 21,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 2
+        },
+        "/course/daejeon/daejeon-gapcheon-1-parkgolf/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 21,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 2
+        },
+        "/course/daejeon/daejeon-gapcheon-2-parkgolf/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 21,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 2
+        },
+        "/course/sejong/sejong-geumgang-parkgolf/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 21,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 2
+        },
+        "/course/gangwon/gangwon-chuncheon-seomyeon-parkgolf/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 23,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 2
+        },
+        "/course/chungbuk/chungbuk-provincial-parkgolf/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 21,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 2
+        },
+        "/course/chungnam/chungnam-cheonan-yugwansun-parkgolf/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 23,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 2
+        },
+        "/course/jeonnam/jeonnam-naju-nampyeong-parkgolf/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 24,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 2
+        },
+        "/course/gyeongbuk/gyeongbuk-pohang-gokgang-parkgolf/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 22,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 2
+        },
+        "/course/gyeongbuk/gyeongbuk-gyeongju-1-parkgolf/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 21,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 2
+        },
+        "/course/gyeongnam/gyeongnam-changwon-daesan-parkgolf/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 21,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 2
+        },
+        "/course/gyeonggi/yangpyeong/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 21,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 2
+        },
+        "/course/gyeongbuk/gumi-dongnak/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 22,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 2
+        },
+        "/course/daegu/daegu-bullo-parkgolf/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 21,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 6
+        },
+        "/course/ulsan/ulsan-grand-park-parkgolf/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 21,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 5
+        },
+        "/course/seoul/seoul-seonam-water-reclamation-parkgolf/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 21,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 4
+        },
+        "/course/seoul/seoul-jungrangcheon-1-parkgolf/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 21,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 7
+        },
+        "/course/gyeonggi/gyeonggi-yongin-giheung-lake-parkgolf/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 21,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 2
+        },
+        "/course/gyeonggi/gyeonggi-paju-simhaksan-parkgolf/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 22,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 4
+        },
+        "/course/incheon/incheon-cheongna-parkgolf/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 23,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 2
+        },
+        "/course/daegu/daegu-gangbyeon-parkgolf/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 22,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 5
+        },
+        "/course/gangwon/gangwon-gangneung-parkgolf/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 21,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 7
+        },
+        "/course/chungnam/chungnam-asan-yisunsin-parkgolf/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 21,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 8
+        },
+        "/course/chungnam/chungnam-seosan-parkgolf/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 21,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 4
+        },
+        "/course/jeonbuk/jeonbuk-iksan-mokcheon-parkgolf/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 21,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 6
+        },
+        "/course/jeonbuk/jeonbuk-gunsan-susong-parkgolf/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 21,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 7
+        },
+        "/course/jeonnam/jeonnam-suncheon-oeseo-parkgolf/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 21,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 4
+        },
+        "/course/gyeongbuk/gyeongbuk-gumi-parkgolf/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 21,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 4
+        },
+        "/course/gyeongnam/gyeongnam-jinju-songbaek-parkgolf/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 21,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 4
+        },
+        "/course/gyeongnam/gyeongnam-gimhae-hallim-sulmoe-parkgolf/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 21,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 2
+        },
+        "/course/jeju/jeju-aradong-parkgolf/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 21,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 8
+        },
+        "/course/gangwon/gangwon-namdaecheon-parkgolf/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 21,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 8
+        },
+        "/course/gangwon/gangwon-sancheoneo-parkgolf/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 21,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 8
+        },
+        "/course/gyeonggi/gyeonggi-seongjeo-parkgolf/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 22,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 6
+        },
+        "/course/gyeonggi/gyeonggi-seongnam-parkgolf/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 21,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 7
+        },
+        "/course/gyeonggi/gyeonggi-dangjeong-parkgolf/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 21,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 5
+        },
+        "/course/seoul/seoul-dongjak-parkgolf/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 22,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 2
+        },
+        "/course/gyeonggi/gyeonggi-siheung-huimang-park-parkgolf/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 21,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 2
+        },
+        "/course/gangwon/gangwon-donghae-mureung-parkgolf/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 22,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 2
+        },
+        "/course/daejeon/daejeon-yudeungcheon-parkgolf/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 23,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 2
+        },
+        "/course/jeonbuk/jeonbuk-jeongeup-sintaein-parkgolf/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 21,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 2
+        },
+        "/course/gyeongbuk/gyeongbuk-gyeongju-parkgolf-2/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 21,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 2
+        },
+        "/course/gyeongnam/gyeongnam-miryang-sanoe-parkgolf/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 22,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 2
+        },
+        "/course/daegu/daegu-dalseong-jincheoncheon-parkgolf/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 23,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 2
+        }
+      },
+      "ext_source_links_total": 96,
+      "notice_banner_pages": 21
+    },
+    "m390": {
+      "pages": 89,
+      "max_overflow_px": 0,
+      "max_overflow_page": null,
+      "min_body_font_px": 17,
+      "min_touch_height_px": 44,
+      "min_touch_height_page": "/",
+      "min_touch_height_info": "a.brand \"파크골프링크 홈\"",
+      "min_touch_width_px": 44,
+      "total_touch_targets": 1931,
+      "console_errors": 0,
+      "page_errors": 0,
+      "http_ge_400": 0,
+      "request_failed": 0,
+      "splash_elements": 0,
+      "fullscreen_overlays": 0,
+      "h1_not_visible": 0,
+      "forbidden_word_hits": 0,
+      "robots_violations": 0,
+      "back_button_violations": 0,
+      "scroll_restoration_not_manual": 0,
+      "tech_token_hits": 0,
+      "tech_token_pages": [],
+      "unknown_korean_total": 275,
+      "unknown_korean_page_count": 80,
+      "footer_link_violations": 0,
+      "footer_mail_violations": 0,
+      "per_page": {
+        "/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 92,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 43
+        },
+        "/about.html": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 12,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 3
+        },
+        "/contact.html": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 12,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 1
+        },
+        "/privacy.html": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 12,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 0
+        },
+        "/terms.html": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 12,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 1
+        },
+        "/region/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 29,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 0
+        },
+        "/region/seoul/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 23,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 3
+        },
+        "/region/gyeonggi/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 26,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 6
+        },
+        "/region/incheon/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 21,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 0
+        },
+        "/region/gangwon/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 24,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 8
+        },
+        "/region/chungbuk/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 20,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 0
+        },
+        "/region/chungnam/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 22,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 4
+        },
+        "/region/daejeon/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 22,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 0
+        },
+        "/region/sejong/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 20,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 0
+        },
+        "/region/jeonbuk/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 22,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 4
+        },
+        "/region/jeonnam/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 21,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 1
+        },
+        "/region/gwangju/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 20,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 0
+        },
+        "/region/gyeongbuk/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 24,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 1
+        },
+        "/region/gyeongnam/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 23,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 1
+        },
+        "/region/daegu/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 22,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 3
+        },
+        "/region/busan/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 22,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 0
+        },
+        "/region/ulsan/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 20,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 1
+        },
+        "/region/jeju/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 19,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 3
+        },
+        "/guide/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 27,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 0
+        },
+        "/guide/what-is-parkgolf/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 18,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 1
+        },
+        "/guide/beginner-essentials/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 19,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 1
+        },
+        "/guide/how-to-choose-club/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 20,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 1
+        },
+        "/guide/ball-glove-shoes/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 20,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 1
+        },
+        "/guide/basic-rules/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 19,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 1
+        },
+        "/guide/score-calculation/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 19,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 1
+        },
+        "/guide/reservation-methods/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 19,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 1
+        },
+        "/guide/find-free-courses/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 20,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 1
+        },
+        "/guide/out-of-town-guide/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 20,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 1
+        },
+        "/guide/join-club/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 19,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 1
+        },
+        "/guide/tournament-guide/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 20,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 1
+        },
+        "/guide/winter-closure/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 19,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 1
+        },
+        "/guide/screen-parkgolf/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 20,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 1
+        },
+        "/guide/etiquette-manner/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 19,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 1
+        },
+        "/guide/faq/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 19,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 1
+        },
+        "/course/seoul/seoul-worldcup-park-parkgolf/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 21,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 2
+        },
+        "/course/seoul/seoul-jamsil-parkgolf/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 21,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 2
+        },
+        "/course/incheon/incheon-songdo-parkgolf/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 24,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 2
+        },
+        "/course/busan/busan-daejeo-ecopark-parkgolf/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 21,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 2
+        },
+        "/course/busan/busan-hwamyeong-ecopark-parkgolf/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 21,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 2
+        },
+        "/course/busan/busan-samrak-ecopark-parkgolf/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 21,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 2
+        },
+        "/course/gwangju/gwangju-seungchon-parkgolf/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 21,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 2
+        },
+        "/course/daejeon/daejeon-gapcheon-1-parkgolf/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 21,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 2
+        },
+        "/course/daejeon/daejeon-gapcheon-2-parkgolf/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 21,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 2
+        },
+        "/course/sejong/sejong-geumgang-parkgolf/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 21,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 2
+        },
+        "/course/gangwon/gangwon-chuncheon-seomyeon-parkgolf/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 23,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 2
+        },
+        "/course/chungbuk/chungbuk-provincial-parkgolf/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 21,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 2
+        },
+        "/course/chungnam/chungnam-cheonan-yugwansun-parkgolf/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 23,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 2
+        },
+        "/course/jeonnam/jeonnam-naju-nampyeong-parkgolf/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 24,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 2
+        },
+        "/course/gyeongbuk/gyeongbuk-pohang-gokgang-parkgolf/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 22,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 2
+        },
+        "/course/gyeongbuk/gyeongbuk-gyeongju-1-parkgolf/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 21,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 2
+        },
+        "/course/gyeongnam/gyeongnam-changwon-daesan-parkgolf/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 21,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 2
+        },
+        "/course/gyeonggi/yangpyeong/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 21,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 2
+        },
+        "/course/gyeongbuk/gumi-dongnak/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 22,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 2
+        },
+        "/course/daegu/daegu-bullo-parkgolf/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 21,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 6
+        },
+        "/course/ulsan/ulsan-grand-park-parkgolf/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 21,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 5
+        },
+        "/course/seoul/seoul-seonam-water-reclamation-parkgolf/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 21,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 4
+        },
+        "/course/seoul/seoul-jungrangcheon-1-parkgolf/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 21,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 7
+        },
+        "/course/gyeonggi/gyeonggi-yongin-giheung-lake-parkgolf/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 21,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 2
+        },
+        "/course/gyeonggi/gyeonggi-paju-simhaksan-parkgolf/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 22,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 4
+        },
+        "/course/incheon/incheon-cheongna-parkgolf/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 23,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 2
+        },
+        "/course/daegu/daegu-gangbyeon-parkgolf/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 22,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 5
+        },
+        "/course/gangwon/gangwon-gangneung-parkgolf/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 21,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 7
+        },
+        "/course/chungnam/chungnam-asan-yisunsin-parkgolf/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 21,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 8
+        },
+        "/course/chungnam/chungnam-seosan-parkgolf/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 21,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 4
+        },
+        "/course/jeonbuk/jeonbuk-iksan-mokcheon-parkgolf/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 21,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 6
+        },
+        "/course/jeonbuk/jeonbuk-gunsan-susong-parkgolf/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 21,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 7
+        },
+        "/course/jeonnam/jeonnam-suncheon-oeseo-parkgolf/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 21,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 4
+        },
+        "/course/gyeongbuk/gyeongbuk-gumi-parkgolf/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 21,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 4
+        },
+        "/course/gyeongnam/gyeongnam-jinju-songbaek-parkgolf/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 21,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 4
+        },
+        "/course/gyeongnam/gyeongnam-gimhae-hallim-sulmoe-parkgolf/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 21,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 2
+        },
+        "/course/jeju/jeju-aradong-parkgolf/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 21,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 8
+        },
+        "/course/gangwon/gangwon-namdaecheon-parkgolf/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 21,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 8
+        },
+        "/course/gangwon/gangwon-sancheoneo-parkgolf/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 21,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 8
+        },
+        "/course/gyeonggi/gyeonggi-seongjeo-parkgolf/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 22,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 6
+        },
+        "/course/gyeonggi/gyeonggi-seongnam-parkgolf/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 21,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 7
+        },
+        "/course/gyeonggi/gyeonggi-dangjeong-parkgolf/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 21,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 5
+        },
+        "/course/seoul/seoul-dongjak-parkgolf/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 22,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 2
+        },
+        "/course/gyeonggi/gyeonggi-siheung-huimang-park-parkgolf/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 21,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 2
+        },
+        "/course/gangwon/gangwon-donghae-mureung-parkgolf/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 22,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 2
+        },
+        "/course/daejeon/daejeon-yudeungcheon-parkgolf/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 23,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 2
+        },
+        "/course/jeonbuk/jeonbuk-jeongeup-sintaein-parkgolf/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 21,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 2
+        },
+        "/course/gyeongbuk/gyeongbuk-gyeongju-parkgolf-2/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 21,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 2
+        },
+        "/course/gyeongnam/gyeongnam-miryang-sanoe-parkgolf/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 22,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 2
+        },
+        "/course/daegu/daegu-dalseong-jincheoncheon-parkgolf/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 23,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 2
+        }
+      },
+      "ext_source_links_total": 96,
+      "notice_banner_pages": 21
+    },
+    "pc1280": {
+      "pages": 89,
+      "max_overflow_px": 0,
+      "max_overflow_page": null,
+      "min_body_font_px": 17,
+      "min_touch_height_px": 44,
+      "min_touch_height_page": "/",
+      "min_touch_height_info": "a.brand \"파크골프링크 홈\"",
+      "min_touch_width_px": 44,
+      "total_touch_targets": 1931,
+      "console_errors": 0,
+      "page_errors": 0,
+      "http_ge_400": 0,
+      "request_failed": 0,
+      "splash_elements": 0,
+      "fullscreen_overlays": 0,
+      "h1_not_visible": 0,
+      "forbidden_word_hits": 0,
+      "robots_violations": 0,
+      "back_button_violations": 0,
+      "scroll_restoration_not_manual": 0,
+      "tech_token_hits": 0,
+      "tech_token_pages": [],
+      "unknown_korean_total": 275,
+      "unknown_korean_page_count": 80,
+      "footer_link_violations": 0,
+      "footer_mail_violations": 0,
+      "per_page": {
+        "/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 92,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 43
+        },
+        "/about.html": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 12,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 3
+        },
+        "/contact.html": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 12,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 1
+        },
+        "/privacy.html": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 12,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 0
+        },
+        "/terms.html": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 12,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 1
+        },
+        "/region/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 29,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 0
+        },
+        "/region/seoul/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 23,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 3
+        },
+        "/region/gyeonggi/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 26,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 6
+        },
+        "/region/incheon/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 21,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 0
+        },
+        "/region/gangwon/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 24,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 8
+        },
+        "/region/chungbuk/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 20,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 0
+        },
+        "/region/chungnam/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 22,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 4
+        },
+        "/region/daejeon/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 22,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 0
+        },
+        "/region/sejong/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 20,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 0
+        },
+        "/region/jeonbuk/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 22,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 4
+        },
+        "/region/jeonnam/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 21,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 1
+        },
+        "/region/gwangju/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 20,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 0
+        },
+        "/region/gyeongbuk/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 24,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 1
+        },
+        "/region/gyeongnam/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 23,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 1
+        },
+        "/region/daegu/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 22,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 3
+        },
+        "/region/busan/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 22,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 0
+        },
+        "/region/ulsan/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 20,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 1
+        },
+        "/region/jeju/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 19,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 3
+        },
+        "/guide/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 27,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 0
+        },
+        "/guide/what-is-parkgolf/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 18,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 1
+        },
+        "/guide/beginner-essentials/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 19,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 1
+        },
+        "/guide/how-to-choose-club/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 20,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 1
+        },
+        "/guide/ball-glove-shoes/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 20,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 1
+        },
+        "/guide/basic-rules/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 19,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 1
+        },
+        "/guide/score-calculation/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 19,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 1
+        },
+        "/guide/reservation-methods/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 19,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 1
+        },
+        "/guide/find-free-courses/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 20,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 1
+        },
+        "/guide/out-of-town-guide/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 20,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 1
+        },
+        "/guide/join-club/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 19,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 1
+        },
+        "/guide/tournament-guide/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 20,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 1
+        },
+        "/guide/winter-closure/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 19,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 1
+        },
+        "/guide/screen-parkgolf/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 20,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 1
+        },
+        "/guide/etiquette-manner/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 19,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 1
+        },
+        "/guide/faq/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 19,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 1
+        },
+        "/course/seoul/seoul-worldcup-park-parkgolf/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 21,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 2
+        },
+        "/course/seoul/seoul-jamsil-parkgolf/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 21,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 2
+        },
+        "/course/incheon/incheon-songdo-parkgolf/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 24,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 2
+        },
+        "/course/busan/busan-daejeo-ecopark-parkgolf/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 21,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 2
+        },
+        "/course/busan/busan-hwamyeong-ecopark-parkgolf/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 21,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 2
+        },
+        "/course/busan/busan-samrak-ecopark-parkgolf/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 21,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 2
+        },
+        "/course/gwangju/gwangju-seungchon-parkgolf/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 21,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 2
+        },
+        "/course/daejeon/daejeon-gapcheon-1-parkgolf/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 21,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 2
+        },
+        "/course/daejeon/daejeon-gapcheon-2-parkgolf/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 21,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 2
+        },
+        "/course/sejong/sejong-geumgang-parkgolf/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 21,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 2
+        },
+        "/course/gangwon/gangwon-chuncheon-seomyeon-parkgolf/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 23,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 2
+        },
+        "/course/chungbuk/chungbuk-provincial-parkgolf/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 21,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 2
+        },
+        "/course/chungnam/chungnam-cheonan-yugwansun-parkgolf/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 23,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 2
+        },
+        "/course/jeonnam/jeonnam-naju-nampyeong-parkgolf/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 24,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 2
+        },
+        "/course/gyeongbuk/gyeongbuk-pohang-gokgang-parkgolf/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 22,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 2
+        },
+        "/course/gyeongbuk/gyeongbuk-gyeongju-1-parkgolf/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 21,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 2
+        },
+        "/course/gyeongnam/gyeongnam-changwon-daesan-parkgolf/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 21,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 2
+        },
+        "/course/gyeonggi/yangpyeong/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 21,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 2
+        },
+        "/course/gyeongbuk/gumi-dongnak/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 22,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 2
+        },
+        "/course/daegu/daegu-bullo-parkgolf/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 21,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 6
+        },
+        "/course/ulsan/ulsan-grand-park-parkgolf/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 21,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 5
+        },
+        "/course/seoul/seoul-seonam-water-reclamation-parkgolf/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 21,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 4
+        },
+        "/course/seoul/seoul-jungrangcheon-1-parkgolf/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 21,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 7
+        },
+        "/course/gyeonggi/gyeonggi-yongin-giheung-lake-parkgolf/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 21,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 2
+        },
+        "/course/gyeonggi/gyeonggi-paju-simhaksan-parkgolf/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 22,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 4
+        },
+        "/course/incheon/incheon-cheongna-parkgolf/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 23,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 2
+        },
+        "/course/daegu/daegu-gangbyeon-parkgolf/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 22,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 5
+        },
+        "/course/gangwon/gangwon-gangneung-parkgolf/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 21,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 7
+        },
+        "/course/chungnam/chungnam-asan-yisunsin-parkgolf/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 21,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 8
+        },
+        "/course/chungnam/chungnam-seosan-parkgolf/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 21,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 4
+        },
+        "/course/jeonbuk/jeonbuk-iksan-mokcheon-parkgolf/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 21,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 6
+        },
+        "/course/jeonbuk/jeonbuk-gunsan-susong-parkgolf/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 21,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 7
+        },
+        "/course/jeonnam/jeonnam-suncheon-oeseo-parkgolf/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 21,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 4
+        },
+        "/course/gyeongbuk/gyeongbuk-gumi-parkgolf/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 21,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 4
+        },
+        "/course/gyeongnam/gyeongnam-jinju-songbaek-parkgolf/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 21,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 4
+        },
+        "/course/gyeongnam/gyeongnam-gimhae-hallim-sulmoe-parkgolf/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 21,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 2
+        },
+        "/course/jeju/jeju-aradong-parkgolf/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 21,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 8
+        },
+        "/course/gangwon/gangwon-namdaecheon-parkgolf/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 21,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 8
+        },
+        "/course/gangwon/gangwon-sancheoneo-parkgolf/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 21,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 8
+        },
+        "/course/gyeonggi/gyeonggi-seongjeo-parkgolf/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 22,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 6
+        },
+        "/course/gyeonggi/gyeonggi-seongnam-parkgolf/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 21,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 7
+        },
+        "/course/gyeonggi/gyeonggi-dangjeong-parkgolf/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 21,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 5
+        },
+        "/course/seoul/seoul-dongjak-parkgolf/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 22,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 2
+        },
+        "/course/gyeonggi/gyeonggi-siheung-huimang-park-parkgolf/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 21,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 2
+        },
+        "/course/gangwon/gangwon-donghae-mureung-parkgolf/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 22,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 2
+        },
+        "/course/daejeon/daejeon-yudeungcheon-parkgolf/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 23,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 2
+        },
+        "/course/jeonbuk/jeonbuk-jeongeup-sintaein-parkgolf/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 21,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 2
+        },
+        "/course/gyeongbuk/gyeongbuk-gyeongju-parkgolf-2/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 21,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 2
+        },
+        "/course/gyeongnam/gyeongnam-miryang-sanoe-parkgolf/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 22,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 2
+        },
+        "/course/daegu/daegu-dalseong-jincheoncheon-parkgolf/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 23,
+          "httpStatus": 200,
+          "techTokens": {
+            "UNKNOWN": 0,
+            "UNVERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "VERIFIED_CANDIDATE": 0,
+            "null": 0
+          },
+          "unknownKorean": 2
+        }
+      },
+      "ext_source_links_total": 96,
+      "notice_banner_pages": 21
+    }
+  },
+  "per_page_failures": {},
+  "nav_tests": {
+    "back_stack_chain": [
+      "/course/gyeonggi/yangpyeong/",
+      "/region/gyeonggi/",
+      "/region/",
+      "/"
+    ],
+    "fallback_parent": "/region/",
+    "scroll_restore_guide_list": {
+      "expected_y": 400,
+      "restored_y": 400,
+      "ok": true
+    }
+  },
+  "screenshots": [
+    "/workspace/downloads/parkgolf_h4_20261231/h4-m360-home.png",
+    "/workspace/downloads/parkgolf_h4_20261231/h4-m360-region-seoul.png",
+    "/workspace/downloads/parkgolf_h4_20261231/h4-m360-new-course.png",
+    "/workspace/downloads/parkgolf_h4_20261231/h4-m360-contact.png"
+  ],
+  "summary": {
+    "max_overflow_px": {
+      "m360": 0,
+      "m390": 0,
+      "pc1280": 0
+    },
+    "max_overflow_page": {
+      "m360": null,
+      "m390": null,
+      "pc1280": null
+    },
+    "min_body_font_px": {
+      "m360": 17,
+      "m390": 17,
+      "pc1280": 17
+    },
+    "min_touch_height_px": {
+      "m360": 44,
+      "m390": 44,
+      "pc1280": 44
+    },
+    "min_touch_height_page": {
+      "m360": "/",
+      "m390": "/",
+      "pc1280": "/"
+    },
+    "min_touch_height_info": {
+      "m360": "a.brand \"파크골프링크 홈\"",
+      "m390": "a.brand \"파크골프링크 홈\"",
+      "pc1280": "a.brand \"파크골프링크 홈\""
+    },
+    "min_touch_width_px": {
+      "m360": 44,
+      "m390": 44,
+      "pc1280": 44
+    },
+    "console_errors": 0,
+    "page_errors": 0,
+    "http_ge_400": 0,
+    "request_failed": 0,
+    "splash_elements": 0,
+    "fullscreen_overlays": 0,
+    "h1_not_visible": 0,
+    "forbidden_word_hits": 0,
+    "robots_violations": 0,
+    "robots_expected": "index,follow",
+    "back_button_violations": 0,
+    "scroll_restoration_not_manual": 0,
+    "notice_banner_pages": 63,
+    "ext_source_links_total": 288,
+    "tech_token_hits": 0,
+    "unknown_korean_total": 825,
+    "unknown_korean_page_count": 240,
+    "footer_link_violations": 0,
+    "footer_mail_violations": 0,
+    "pages_tested": 89,
+    "total_checks": 267,
+    "failures": 0
+  },
+  "failures": [],
+  "notice_banner_check": {
+    "expected": 63,
+    "observed": 63,
+    "ok": true
+  },
+  "viewport_filter": "all"
+}

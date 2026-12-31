@@ -1,12 +1,12 @@
-=== parkgolflink (파크골프링크) H2 build (PG-H2-VERIFIED17-GUIDE15-20261231) ===
+=== parkgolflink (파크골프링크) H4 build (PG-H4-VERIFIED50-20261231) ===
 policy5: 5
 region17: 17 (+ index 1)
 guide15: 15 (+ index 1)
-course: 19 VERIFIED / 4 excluded (leaked 0)
-html files: 58 / sitemap urls: 58
+course: 50 VERIFIED / 4 excluded (leaked 0)
+html files: 89 / sitemap urls: 89
 robots.txt: Allow: / + Sitemap: https://parkgolflink.kr/sitemap.xml
-index,follow meta on all html: 58/58 (missing 0, noindex left 0)
+index,follow meta on all html: 89/89 (missing 0, noindex left 0)
 forbidden word hits: dist=0 project=0
-notice banners: 5 / discount badges: 6
+notice banners: 21 / discount badges: 7
 guides verified: 15/15
 build OK

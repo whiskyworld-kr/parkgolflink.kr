@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""파크골프링크 (ParkGolfLink) — H2 정적 빌더 (로컬 전용, PG-H2-VERIFIED17-GUIDE15-20261231).
+"""파크골프링크 (ParkGolfLink) — H4 정적 빌더 (로컬 전용, PG-H4-VERIFIED50-20261231).
 
 하는 일
   1. data/regions.json, data/guides.json, data/courses.json 을 읽고 검증한다.
@@ -50,7 +50,7 @@ EXPECTED_GUIDES = [
 ]
 
 ALLOWED_STATUS = {"VERIFIED", "NEED_REVIEW", "UNVERIFIED"}
-RESERVATION_LABELS = {"예약 필수", "현장 선착순", "온라인 예약", "온라인·현장 혼합", "미확인"}
+RESERVATION_LABELS = {"예약 필수", "현장 선착순", "온라인 예약", "온라인·현장 혼합", "전화 문의", "미확인"}
 NONRESIDENT_LABELS = {"가능", "제한", "제한·불가", "미확인"}
 FEE_LABELS = {"무료", "유료", "미확인"}
 SUMMARY_KEYS = ("reservation", "nonresident", "fee", "size")
@@ -606,7 +606,8 @@ def build() -> dict:
          "파크골프링크(ParkGolfLink)의 이용약관과 정보 운영 기준입니다.", "pages/terms.html", ""),
     ]
     for path, title, desc, tpl, active in policy_pages:
-        b.write_page(path, title=title, description=desc, content=render(tpl), active=active, back_parent="/")
+        page_ctx = {"VERIFIED_COUNT": str(len(verified))} if tpl == "pages/about.html" else {}
+        b.write_page(path, title=title, description=desc, content=render(tpl, **page_ctx), active=active, back_parent="/")
         counts["policy5"] += 1
 
     # ── region17 (+ index) ──
@@ -904,6 +905,7 @@ def build() -> dict:
         "courses_by_batch": {
             "verified17": len([c for c in verified if str(c.get("batch", "")).startswith("H2-verified17")]),
             "phase1_verified": len([c for c in verified if c.get("batch") == "phase1-verified"]),
+            "h4_candidate50": len([c for c in verified if str(c.get("batch", "")).startswith("H4-")]),
         },
         "sitemap_paths": b.sitemap_paths,
     }
@@ -912,7 +914,7 @@ def build() -> dict:
         json.dumps(report, ensure_ascii=False, indent=2) + "\n", encoding="utf-8"
     )
 
-    print("=== parkgolflink (파크골프링크) H2 build (PG-H2-VERIFIED17-GUIDE15-20261231) ===")
+    print("=== parkgolflink (파크골프링크) H4 build (PG-H4-VERIFIED50-20261231) ===")
     print(f"policy5: {counts['policy5']}")
     print(f"region17: {counts['region17']} (+ index {counts['region_index']})")
     print(f"guide15: {counts['guide15']} (+ index {counts['guide_index']})")

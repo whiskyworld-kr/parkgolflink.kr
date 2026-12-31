@@ -1,0 +1,12 @@
+=== parkgolflink (파크골프링크) H4 Playwright QA (PG-H4-VERIFIED50-20261231) ===
+pages x viewports: 89 x 3 = 267 checks (filter=all)
+[m360] overflow max=0px | body font min=17px | touch height min=44px | touch width min=44px | console err=0 pageerr=0 http>=400=0 | splash=0 overlays=0 | forbidden=0 robots_bad=0 | tech_tokens=0 footer_bad=0/0 | 미확인=275 (80p)
+[m390] overflow max=0px | body font min=17px | touch height min=44px | touch width min=44px | console err=0 pageerr=0 http>=400=0 | splash=0 overlays=0 | forbidden=0 robots_bad=0 | tech_tokens=0 footer_bad=0/0 | 미확인=275 (80p)
+[pc1280] overflow max=0px | body font min=17px | touch height min=44px | touch width min=44px | console err=0 pageerr=0 http>=400=0 | splash=0 overlays=0 | forbidden=0 robots_bad=0 | tech_tokens=0 footer_bad=0/0 | 미확인=275 (80p)
+nav tests: {"back_stack_chain": ["/course/gyeonggi/yangpyeong/", "/region/gyeonggi/", "/region/", "/"], "fallback_parent": "/region/", "scroll_restore_guide_list": {"expected_y": 400, "restored_y": 400, "ok": true}}
+screenshots: ['/workspace/downloads/parkgolf_h4_20261231/h4-m360-home.png', '/workspace/downloads/parkgolf_h4_20261231/h4-m360-region-seoul.png', '/workspace/downloads/parkgolf_h4_20261231/h4-m360-new-course.png', '/workspace/downloads/parkgolf_h4_20261231/h4-m360-contact.png']
+FAILURES: 0
+notice banner check: {"expected": 63, "observed": 63, "ok": true}
+ext source links total: 288
+visible tech token hits: 0 | 미확인 total: 825 on 240 page-checks
+report: /workspace/parkgolf-db/qa/qa_report_h4.json

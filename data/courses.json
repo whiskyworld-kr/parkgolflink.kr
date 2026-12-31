@@ -1,7 +1,7 @@
 {
   "version": "2026-12-31",
-  "batch": "PG-H2-VERIFIED17-GUIDE15-20261231",
-  "note": "단일 진실 원천(Single Source of Truth). build.py는 status === VERIFIED 인 레코드만 dist/course/ 와 sitemap.xml 에 출력한다. NEED_REVIEW / UNVERIFIED 레코드는 어떤 필드도 출력물에 남지 않는다. H2: verified17.json 17곳 + 기존 비겹침 검증 2곳(양평·구미 동락) = VERIFIED 19곳, 겹치는 충북 도립은 verified17을 마스터로 합침.",
+  "batch": "PG-H4-VERIFIED50-20261231",
+  "note": "단일 진실 원천(Single Source of Truth). build.py는 status === VERIFIED 인 레코드만 dist/course/ 와 sitemap.xml 에 출력한다. NEED_REVIEW / UNVERIFIED 레코드는 어떤 필드도 출력물에 남지 않는다. H4: 기존 검증 19곳 유지 + PG-H4 후보 50건 중 겹치지 않는 31곳 추가 = VERIFIED 50곳. 후보의 excluded_need_review 21건은 가져오지 않았다.",
   "allowed_status": [
     "VERIFIED",
     "NEED_REVIEW",
@@ -1663,7 +1663,11 @@
       "batch": "phase1-verified",
       "notice_banner": null,
       "checked_date": "2026-12-31",
-      "discount_badge": null
+      "discount_badge": null,
+      "holes": 81,
+      "reservation_type": "혼합(관외 사전예약 추첨·군민 현장 매표)",
+      "out_of_town_access": "가능",
+      "fee_summary": "관내 평일 65세 미만 2,000원·주말 4,000원(65세 이상/국가유공자 0원), 관외 평일 65세 미만 8,000원·주말 10,000원(65세 이상/국가유공자 평일 4,000원·주말 5,000원)"
     },
     {
       "id": "gyeongbuk-gumi-dongnak",
@@ -1786,7 +1790,13 @@
       "batch": "phase1-verified",
       "notice_banner": null,
       "checked_date": "2026-12-31",
-      "discount_badge": null
+      "discount_badge": null,
+      "holes": 36,
+      "reservation_type": "혼합(관외 사전예약·구미시민 현장 입장)",
+      "out_of_town_access": "가능",
+      "fee_summary": "무료(평일·토·일·공휴일 0원)",
+      "closed_days": "정기 휴관 해당 없음",
+      "senior_discount_badge_raw": "무료"
     },
     {
       "id": "seoul-placeholder-a",
@@ -1823,6 +1833,2662 @@
       "name": "제주 자리표시자 구장 D (검토 대기)",
       "address": null,
       "note": "실제 구장이 아닌 배제(exclusion) 검증용 자리표시자입니다."
+    },
+    {
+      "id": "daegu-bullo-parkgolf",
+      "status": "VERIFIED",
+      "batch": "H4-candidate-50",
+      "source_batch": "batch-1",
+      "region": "daegu",
+      "slug": "daegu-bullo-parkgolf",
+      "name": "불로파크골프장",
+      "summary": {
+        "reservation": {
+          "label": "온라인 예약",
+          "detail": "온라인 예약제"
+        },
+        "nonresident": {
+          "label": "미확인",
+          "detail": "관외(타지역) 이용 가능 여부 확인 필요"
+        },
+        "fee": {
+          "label": "미확인",
+          "detail": "이용요금 확인 필요"
+        },
+        "size": {
+          "label": "27홀",
+          "detail": "총 27홀"
+        }
+      },
+      "discount_badge": null,
+      "senior_discount_badge_raw": "미확인",
+      "notice_banner": null,
+      "reservation_type": "온라인",
+      "out_of_town_access": "미확인",
+      "holes": 27,
+      "fee_summary": "확인 필요",
+      "closed_days": "확인 필요",
+      "checked_date": "2026-12-31",
+      "verified_at": "2026-12-31",
+      "verified_method": "PG-H4 후보 병합 (2026-12-31 공식 출처 확인본)",
+      "official_sources": [
+        {
+          "name": "공식 안내 페이지",
+          "url": "https://council.daegu.go.kr/attach/bbs/policy/da608b3a9f2240384c2eb071772978c6.pdf",
+          "page_updated": null
+        }
+      ],
+      "sections": [
+        {
+          "id": "hours",
+          "heading": "정기 휴장일",
+          "paragraphs": [
+            "확인 필요 (공식 출처에 정기 휴장일이 명시되지 않음)"
+          ]
+        },
+        {
+          "id": "reservation",
+          "heading": "예약·관외 이용",
+          "bullets": [
+            "예약 방식 — 온라인",
+            "관외(타지역) 이용 — 미확인"
+          ]
+        },
+        {
+          "id": "fees",
+          "heading": "이용요금",
+          "paragraphs": [
+            "확인 필요 (공식 출처에 이용요금이 명시되지 않음)"
+          ]
+        },
+        {
+          "id": "facility",
+          "heading": "시설·규모",
+          "bullets": [
+            "홀 수 — 총 27홀"
+          ]
+        },
+        {
+          "id": "before-visit",
+          "heading": "방문 전 확인",
+          "paragraphs": [
+            "요금·예약·휴장일은 운영기관 사정으로 바뀔 수 있습니다. 방문 전 아래 공식 출처에서 최신 안내를 확인하세요.",
+            "일부 항목은 공식 출처에서 확인되지 않아 '확인 필요' 또는 '미확인'으로 표시했습니다."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ulsan-grand-park-parkgolf",
+      "status": "VERIFIED",
+      "batch": "H4-candidate-50",
+      "source_batch": "batch-1",
+      "region": "ulsan",
+      "slug": "ulsan-grand-park-parkgolf",
+      "name": "울산대공원 파크골프장",
+      "summary": {
+        "reservation": {
+          "label": "온라인 예약",
+          "detail": "온라인 예약제"
+        },
+        "nonresident": {
+          "label": "미확인",
+          "detail": "관외(타지역) 이용 가능 여부 확인 필요"
+        },
+        "fee": {
+          "label": "유료",
+          "detail": "성인·청소년 4,000원, 어린이 3,000원, 장비대여 1,000원"
+        },
+        "size": {
+          "label": "18홀",
+          "detail": "총 18홀"
+        }
+      },
+      "discount_badge": null,
+      "senior_discount_badge_raw": "미확인",
+      "notice_banner": null,
+      "reservation_type": "온라인",
+      "out_of_town_access": "미확인",
+      "holes": 18,
+      "fee_summary": "성인·청소년 4,000원, 어린이 3,000원, 장비대여 1,000원",
+      "closed_days": "확인 필요",
+      "checked_date": "2026-12-31",
+      "verified_at": "2026-12-31",
+      "verified_method": "PG-H4 후보 병합 (2026-12-31 공식 출처 확인본)",
+      "official_sources": [
+        {
+          "name": "공식 안내 페이지",
+          "url": "https://www.uic.or.kr/ulsanpark/institution/institution07.do",
+          "page_updated": null
+        }
+      ],
+      "sections": [
+        {
+          "id": "hours",
+          "heading": "정기 휴장일",
+          "paragraphs": [
+            "확인 필요 (공식 출처에 정기 휴장일이 명시되지 않음)"
+          ]
+        },
+        {
+          "id": "reservation",
+          "heading": "예약·관외 이용",
+          "bullets": [
+            "예약 방식 — 온라인",
+            "관외(타지역) 이용 — 미확인"
+          ]
+        },
+        {
+          "id": "fees",
+          "heading": "이용요금",
+          "paragraphs": [
+            "성인·청소년 4,000원, 어린이 3,000원, 장비대여 1,000원"
+          ]
+        },
+        {
+          "id": "facility",
+          "heading": "시설·규모",
+          "bullets": [
+            "홀 수 — 총 18홀"
+          ]
+        },
+        {
+          "id": "before-visit",
+          "heading": "방문 전 확인",
+          "paragraphs": [
+            "요금·예약·휴장일은 운영기관 사정으로 바뀔 수 있습니다. 방문 전 아래 공식 출처에서 최신 안내를 확인하세요.",
+            "일부 항목은 공식 출처에서 확인되지 않아 '확인 필요' 또는 '미확인'으로 표시했습니다."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "seoul-seonam-water-reclamation-parkgolf",
+      "status": "VERIFIED",
+      "batch": "H4-candidate-50",
+      "source_batch": "batch-1",
+      "region": "seoul",
+      "slug": "seoul-seonam-water-reclamation-parkgolf",
+      "name": "서남물재생센터 파크골프장",
+      "summary": {
+        "reservation": {
+          "label": "온라인 예약",
+          "detail": "온라인 예약제"
+        },
+        "nonresident": {
+          "label": "가능",
+          "detail": "관외(타지역) 주민 이용 가능 · 대상 제한 없음"
+        },
+        "fee": {
+          "label": "유료",
+          "detail": "18홀 기준 기본 3,000원, 지역주민 60% 할인"
+        },
+        "size": {
+          "label": "미확인",
+          "detail": "홀 수 확인 필요"
+        }
+      },
+      "discount_badge": null,
+      "senior_discount_badge_raw": "미확인",
+      "notice_banner": null,
+      "reservation_type": "온라인",
+      "out_of_town_access": "가능",
+      "holes": null,
+      "fee_summary": "18홀 기준 기본 3,000원, 지역주민 60% 할인",
+      "closed_days": "매주 월요일, 동절기 휴장(개장 4월 1일~12월 31일)",
+      "checked_date": "2026-12-31",
+      "verified_at": "2026-12-31",
+      "verified_method": "PG-H4 후보 병합 (2026-12-31 공식 출처 확인본)",
+      "official_sources": [
+        {
+          "name": "공식 안내 페이지",
+          "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S230131090246367142",
+          "page_updated": null
+        }
+      ],
+      "sections": [
+        {
+          "id": "hours",
+          "heading": "정기 휴장일",
+          "paragraphs": [
+            "매주 월요일, 동절기 휴장(개장 4월 1일~12월 31일)"
+          ]
+        },
+        {
+          "id": "reservation",
+          "heading": "예약·관외 이용",
+          "bullets": [
+            "예약 방식 — 온라인",
+            "관외(타지역) 이용 — 가능 · 대상 제한 없음"
+          ]
+        },
+        {
+          "id": "fees",
+          "heading": "이용요금",
+          "paragraphs": [
+            "18홀 기준 기본 3,000원, 지역주민 60% 할인"
+          ]
+        },
+        {
+          "id": "facility",
+          "heading": "시설·규모",
+          "bullets": [
+            "홀 수 — 확인 필요 (공식 출처에 홀 수가 명시되지 않음)"
+          ]
+        },
+        {
+          "id": "before-visit",
+          "heading": "방문 전 확인",
+          "paragraphs": [
+            "요금·예약·휴장일은 운영기관 사정으로 바뀔 수 있습니다. 방문 전 아래 공식 출처에서 최신 안내를 확인하세요.",
+            "일부 항목은 공식 출처에서 확인되지 않아 '확인 필요' 또는 '미확인'으로 표시했습니다."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "seoul-jungrangcheon-1-parkgolf",
+      "status": "VERIFIED",
+      "batch": "H4-candidate-50",
+      "source_batch": "batch-1",
+      "region": "seoul",
+      "slug": "seoul-jungrangcheon-1-parkgolf",
+      "name": "중랑천 제1파크골프장",
+      "summary": {
+        "reservation": {
+          "label": "미확인",
+          "detail": "예약 방식 확인 필요"
+        },
+        "nonresident": {
+          "label": "미확인",
+          "detail": "관외(타지역) 이용 가능 여부 확인 필요"
+        },
+        "fee": {
+          "label": "무료",
+          "detail": "무료"
+        },
+        "size": {
+          "label": "9홀",
+          "detail": "총 9홀"
+        }
+      },
+      "discount_badge": null,
+      "senior_discount_badge_raw": "무료",
+      "notice_banner": null,
+      "reservation_type": "미확인",
+      "out_of_town_access": "미확인",
+      "holes": 9,
+      "fee_summary": "무료",
+      "closed_days": "매주 월요일, 공휴일, 1월~4월 휴장",
+      "checked_date": "2026-12-31",
+      "verified_at": "2026-12-31",
+      "verified_method": "PG-H4 후보 병합 (2026-12-31 공식 출처 확인본)",
+      "official_sources": [
+        {
+          "name": "공식 안내 페이지",
+          "url": "https://sports.seoul.go.kr/main/facilities/facilities_view.do?ft_idx=1059",
+          "page_updated": null
+        }
+      ],
+      "sections": [
+        {
+          "id": "hours",
+          "heading": "정기 휴장일",
+          "paragraphs": [
+            "매주 월요일, 공휴일, 1월~4월 휴장"
+          ]
+        },
+        {
+          "id": "reservation",
+          "heading": "예약·관외 이용",
+          "bullets": [
+            "예약 방식 — 미확인",
+            "관외(타지역) 이용 — 미확인"
+          ]
+        },
+        {
+          "id": "fees",
+          "heading": "이용요금",
+          "paragraphs": [
+            "무료"
+          ]
+        },
+        {
+          "id": "facility",
+          "heading": "시설·규모",
+          "bullets": [
+            "홀 수 — 총 9홀"
+          ]
+        },
+        {
+          "id": "before-visit",
+          "heading": "방문 전 확인",
+          "paragraphs": [
+            "요금·예약·휴장일은 운영기관 사정으로 바뀔 수 있습니다. 방문 전 아래 공식 출처에서 최신 안내를 확인하세요.",
+            "일부 항목은 공식 출처에서 확인되지 않아 '확인 필요' 또는 '미확인'으로 표시했습니다."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gyeonggi-yongin-giheung-lake-parkgolf",
+      "status": "VERIFIED",
+      "batch": "H4-candidate-50",
+      "source_batch": "batch-1",
+      "region": "gyeonggi",
+      "slug": "gyeonggi-yongin-giheung-lake-parkgolf",
+      "name": "기흥호수공원 파크골프장",
+      "summary": {
+        "reservation": {
+          "label": "온라인·현장 혼합",
+          "detail": "온라인·현장 혼합 운영"
+        },
+        "nonresident": {
+          "label": "제한",
+          "detail": "관외(타지역) 이용 제한 · 용인시민 외 온라인 예약"
+        },
+        "fee": {
+          "label": "무료",
+          "detail": "무료"
+        },
+        "size": {
+          "label": "14홀",
+          "detail": "총 14홀"
+        }
+      },
+      "discount_badge": null,
+      "senior_discount_badge_raw": "무료",
+      "notice_banner": "용인시민은 현장 선착순, 용인시민 외는 온라인 예약",
+      "reservation_type": "혼합",
+      "out_of_town_access": "제한",
+      "holes": 14,
+      "fee_summary": "무료",
+      "closed_days": "매주 화요일, 설·추석 연휴, 잔디생육기간 3~4월",
+      "checked_date": "2026-12-31",
+      "verified_at": "2026-12-31",
+      "verified_method": "PG-H4 후보 병합 (2026-12-31 공식 출처 확인본)",
+      "official_sources": [
+        {
+          "name": "공식 안내 페이지",
+          "url": "https://publicsports.yongin.go.kr/publicsports/sports/selectFcltyRceptResveViewU.do?checkSearchMonthNow=false&key=4292&pageIndex=1&pageUnit=8&resveId=15452&searchFcltyFieldNm=ITEM_11&searchResveType=GNRLRESVE",
+          "page_updated": null
+        }
+      ],
+      "sections": [
+        {
+          "id": "hours",
+          "heading": "정기 휴장일",
+          "paragraphs": [
+            "매주 화요일, 설·추석 연휴, 잔디생육기간 3~4월"
+          ]
+        },
+        {
+          "id": "reservation",
+          "heading": "예약·관외 이용",
+          "bullets": [
+            "예약 방식 — 혼합",
+            "관외(타지역) 이용 — 제한 · 용인시민 외 온라인 예약"
+          ]
+        },
+        {
+          "id": "fees",
+          "heading": "이용요금",
+          "paragraphs": [
+            "무료"
+          ]
+        },
+        {
+          "id": "facility",
+          "heading": "시설·규모",
+          "bullets": [
+            "홀 수 — 총 14홀"
+          ]
+        },
+        {
+          "id": "before-visit",
+          "heading": "방문 전 확인",
+          "paragraphs": [
+            "요금·예약·휴장일은 운영기관 사정으로 바뀔 수 있습니다. 방문 전 아래 공식 출처에서 최신 안내를 확인하세요."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gyeonggi-paju-simhaksan-parkgolf",
+      "status": "VERIFIED",
+      "batch": "H4-candidate-50",
+      "source_batch": "batch-1",
+      "region": "gyeonggi",
+      "slug": "gyeonggi-paju-simhaksan-parkgolf",
+      "name": "심학산 파크골프장",
+      "summary": {
+        "reservation": {
+          "label": "온라인·현장 혼합",
+          "detail": "온라인·현장 혼합 운영"
+        },
+        "nonresident": {
+          "label": "제한",
+          "detail": "관외(타지역) 이용 제한 · 관외자 전화 예약"
+        },
+        "fee": {
+          "label": "유료",
+          "detail": "9홀 주간 평일 3,000원, 토요일·공휴일 4,000원, 장비대여 1,000원"
+        },
+        "size": {
+          "label": "미확인",
+          "detail": "홀 수 확인 필요"
+        }
+      },
+      "discount_badge": null,
+      "senior_discount_badge_raw": "미확인",
+      "notice_banner": null,
+      "reservation_type": "혼합",
+      "out_of_town_access": "제한",
+      "holes": null,
+      "fee_summary": "9홀 주간 평일 3,000원, 토요일·공휴일 4,000원, 장비대여 1,000원",
+      "closed_days": "매월 둘째·넷째 월요일, 설·추석 연휴, 동절기 휴관 2월~4월",
+      "checked_date": "2026-12-31",
+      "verified_at": "2026-12-31",
+      "verified_method": "PG-H4 후보 병합 (2026-12-31 공식 출처 확인본)",
+      "official_sources": [
+        {
+          "name": "공식 안내 페이지",
+          "url": "https://www.paju.go.kr/www/paticipation/paticipation_04/paticipation_04_04/paticipation_04_04_01.jsp",
+          "page_updated": null
+        },
+        {
+          "name": "추가 근거 자료",
+          "url": "https://www.paju.go.kr/www/paticipation/paticipation_04/paticipation_04_13/paticipation_04_13_03.jsp",
+          "page_updated": null
+        }
+      ],
+      "sections": [
+        {
+          "id": "hours",
+          "heading": "정기 휴장일",
+          "paragraphs": [
+            "매월 둘째·넷째 월요일, 설·추석 연휴, 동절기 휴관 2월~4월"
+          ]
+        },
+        {
+          "id": "reservation",
+          "heading": "예약·관외 이용",
+          "bullets": [
+            "예약 방식 — 혼합",
+            "관외(타지역) 이용 — 제한 · 관외자 전화 예약"
+          ]
+        },
+        {
+          "id": "fees",
+          "heading": "이용요금",
+          "paragraphs": [
+            "9홀 주간 평일 3,000원, 토요일·공휴일 4,000원, 장비대여 1,000원"
+          ]
+        },
+        {
+          "id": "facility",
+          "heading": "시설·규모",
+          "bullets": [
+            "홀 수 — 확인 필요 (공식 출처에 홀 수가 명시되지 않음)"
+          ]
+        },
+        {
+          "id": "before-visit",
+          "heading": "방문 전 확인",
+          "paragraphs": [
+            "요금·예약·휴장일은 운영기관 사정으로 바뀔 수 있습니다. 방문 전 아래 공식 출처에서 최신 안내를 확인하세요.",
+            "일부 항목은 공식 출처에서 확인되지 않아 '확인 필요' 또는 '미확인'으로 표시했습니다."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "incheon-cheongna-parkgolf",
+      "status": "VERIFIED",
+      "batch": "H4-candidate-50",
+      "source_batch": "batch-2",
+      "region": "incheon",
+      "slug": "incheon-cheongna-parkgolf",
+      "name": "청라파크골프장(공촌유수지 체육시설)",
+      "summary": {
+        "reservation": {
+          "label": "온라인·현장 혼합",
+          "detail": "혼합(현장 50% 선착순, 온라인 50% 인천시민 한정, 1차 온라인 100%)"
+        },
+        "nonresident": {
+          "label": "제한",
+          "detail": "관외(타지역) 이용 제한 · 온라인 예약은 인천시민 한정"
+        },
+        "fee": {
+          "label": "유료",
+          "detail": "2시간 기준 일반 2,200원, 감면대상 1,100원, 파크골프채 대여 1,100원"
+        },
+        "size": {
+          "label": "18홀",
+          "detail": "총 18홀"
+        }
+      },
+      "discount_badge": null,
+      "senior_discount_badge_raw": "미확인",
+      "notice_banner": "현장 50% 선착순 · 온라인 50%는 인천시민 한정 · 1차 온라인 100%",
+      "reservation_type": "혼합(현장 50% 선착순, 온라인 50% 인천시민 한정, 1차 온라인 100%)",
+      "out_of_town_access": "제한",
+      "holes": 18,
+      "fee_summary": "2시간 기준 일반 2,200원, 감면대상 1,100원, 파크골프채 대여 1,100원",
+      "closed_days": "매주 월요일, 1월 1일, 설날·추석 연휴 전일·당일, 4월 1일~5월 12일 천연잔디 식재 휴장",
+      "checked_date": "2026-12-31",
+      "verified_at": "2026-12-31",
+      "verified_method": "PG-H4 후보 병합 (2026-12-31 공식 출처 확인본)",
+      "official_sources": [
+        {
+          "name": "공식 안내 페이지",
+          "url": "https://www.insiseol.or.kr/life/urban/facility/gongchon_guide.jsp",
+          "page_updated": null
+        },
+        {
+          "name": "추가 근거 자료",
+          "url": "https://www.insiseol.or.kr/life/urban/facility/gongchon_facility.jsp",
+          "page_updated": null
+        },
+        {
+          "name": "추가 근거 자료",
+          "url": "https://www.insiseol.or.kr/main/bbs/bbsMsgDetail.do?bcd=faq&msg_seq=1453&pgno=2",
+          "page_updated": null
+        }
+      ],
+      "sections": [
+        {
+          "id": "hours",
+          "heading": "정기 휴장일",
+          "paragraphs": [
+            "매주 월요일, 1월 1일, 설날·추석 연휴 전일·당일, 4월 1일~5월 12일 천연잔디 식재 휴장"
+          ]
+        },
+        {
+          "id": "reservation",
+          "heading": "예약·관외 이용",
+          "bullets": [
+            "예약 방식 — 혼합(현장 50% 선착순, 온라인 50% 인천시민 한정, 1차 온라인 100%)",
+            "관외(타지역) 이용 — 제한 · 온라인 예약은 인천시민 한정"
+          ]
+        },
+        {
+          "id": "fees",
+          "heading": "이용요금",
+          "paragraphs": [
+            "2시간 기준 일반 2,200원, 감면대상 1,100원, 파크골프채 대여 1,100원"
+          ]
+        },
+        {
+          "id": "facility",
+          "heading": "시설·규모",
+          "bullets": [
+            "홀 수 — 총 18홀"
+          ]
+        },
+        {
+          "id": "before-visit",
+          "heading": "방문 전 확인",
+          "paragraphs": [
+            "요금·예약·휴장일은 운영기관 사정으로 바뀔 수 있습니다. 방문 전 아래 공식 출처에서 최신 안내를 확인하세요."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "daegu-gangbyeon-parkgolf",
+      "status": "VERIFIED",
+      "batch": "H4-candidate-50",
+      "source_batch": "batch-2",
+      "region": "daegu",
+      "slug": "daegu-gangbyeon-parkgolf",
+      "name": "강변파크골프장",
+      "summary": {
+        "reservation": {
+          "label": "현장 선착순",
+          "detail": "예약 불필요(출생연도 기준 홀짝 4부제, 신분증 지참)"
+        },
+        "nonresident": {
+          "label": "미확인",
+          "detail": "관외(타지역) 이용 가능 여부 확인 필요"
+        },
+        "fee": {
+          "label": "무료",
+          "detail": "무료"
+        },
+        "size": {
+          "label": "45홀",
+          "detail": "총 45홀"
+        }
+      },
+      "discount_badge": null,
+      "senior_discount_badge_raw": "무료",
+      "notice_banner": "출생연도 기준 홀짝 4부제 운영 · 신분증 지참 (예약 불필요)",
+      "reservation_type": "예약 불필요(출생연도 기준 홀짝 4부제, 신분증 지참)",
+      "out_of_town_access": "미확인",
+      "holes": 45,
+      "fee_summary": "무료",
+      "closed_days": "매주 월요일, 잔디보호기간 3월~4월",
+      "checked_date": "2026-12-31",
+      "verified_at": "2026-12-31",
+      "verified_method": "PG-H4 후보 병합 (2026-12-31 공식 출처 확인본)",
+      "official_sources": [
+        {
+          "name": "공식 안내 페이지",
+          "url": "https://www.eshare.go.kr/UserPortal/Upv/UprResrcGym/index.do?rsrc_no=EE19J2327014",
+          "page_updated": null
+        },
+        {
+          "name": "추가 근거 자료",
+          "url": "https://council.daegu.go.kr/attach/bbs/policy/da608b3a9f2240384c2eb071772978c6.pdf",
+          "page_updated": null
+        }
+      ],
+      "sections": [
+        {
+          "id": "hours",
+          "heading": "정기 휴장일",
+          "paragraphs": [
+            "매주 월요일, 잔디보호기간 3월~4월"
+          ]
+        },
+        {
+          "id": "reservation",
+          "heading": "예약·관외 이용",
+          "bullets": [
+            "예약 방식 — 예약 불필요(출생연도 기준 홀짝 4부제, 신분증 지참)",
+            "관외(타지역) 이용 — 미확인"
+          ]
+        },
+        {
+          "id": "fees",
+          "heading": "이용요금",
+          "paragraphs": [
+            "무료"
+          ]
+        },
+        {
+          "id": "facility",
+          "heading": "시설·규모",
+          "bullets": [
+            "홀 수 — 총 45홀"
+          ]
+        },
+        {
+          "id": "before-visit",
+          "heading": "방문 전 확인",
+          "paragraphs": [
+            "요금·예약·휴장일은 운영기관 사정으로 바뀔 수 있습니다. 방문 전 아래 공식 출처에서 최신 안내를 확인하세요.",
+            "일부 항목은 공식 출처에서 확인되지 않아 '확인 필요' 또는 '미확인'으로 표시했습니다."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gangwon-gangneung-parkgolf",
+      "status": "VERIFIED",
+      "batch": "H4-candidate-50",
+      "source_batch": "batch-3",
+      "region": "gangwon",
+      "slug": "gangwon-gangneung-parkgolf",
+      "name": "강릉파크골프장",
+      "summary": {
+        "reservation": {
+          "label": "미확인",
+          "detail": "예약 방식 확인 필요"
+        },
+        "nonresident": {
+          "label": "미확인",
+          "detail": "관외(타지역) 이용 가능 여부 확인 필요"
+        },
+        "fee": {
+          "label": "유료",
+          "detail": "연습사용 1회 1게임(1~2시간) 어른 18홀 3,000원·9홀 2,000원, 학생·군인·청소년 2,000원·1,000원, 어린이 1,500원·1,000원"
+        },
+        "size": {
+          "label": "18홀",
+          "detail": "총 18홀"
+        }
+      },
+      "discount_badge": null,
+      "senior_discount_badge_raw": "미확인",
+      "notice_banner": null,
+      "reservation_type": "미확인",
+      "out_of_town_access": "미확인",
+      "holes": 18,
+      "fee_summary": "연습사용 1회 1게임(1~2시간) 어른 18홀 3,000원·9홀 2,000원, 학생·군인·청소년 2,000원·1,000원, 어린이 1,500원·1,000원",
+      "closed_days": "확인 필요",
+      "checked_date": "2026-12-31",
+      "verified_at": "2026-12-31",
+      "verified_method": "PG-H4 후보 병합 (2026-12-31 공식 출처 확인본)",
+      "official_sources": [
+        {
+          "name": "공식 안내 페이지",
+          "url": "https://www.gn.go.kr/gaf/contents.do?key=6283",
+          "page_updated": null
+        }
+      ],
+      "sections": [
+        {
+          "id": "hours",
+          "heading": "정기 휴장일",
+          "paragraphs": [
+            "확인 필요 (공식 출처에 정기 휴장일이 명시되지 않음)"
+          ]
+        },
+        {
+          "id": "reservation",
+          "heading": "예약·관외 이용",
+          "bullets": [
+            "예약 방식 — 미확인",
+            "관외(타지역) 이용 — 미확인"
+          ]
+        },
+        {
+          "id": "fees",
+          "heading": "이용요금",
+          "paragraphs": [
+            "연습사용 1회 1게임(1~2시간) 어른 18홀 3,000원·9홀 2,000원, 학생·군인·청소년 2,000원·1,000원, 어린이 1,500원·1,000원"
+          ]
+        },
+        {
+          "id": "facility",
+          "heading": "시설·규모",
+          "bullets": [
+            "홀 수 — 총 18홀"
+          ]
+        },
+        {
+          "id": "before-visit",
+          "heading": "방문 전 확인",
+          "paragraphs": [
+            "요금·예약·휴장일은 운영기관 사정으로 바뀔 수 있습니다. 방문 전 아래 공식 출처에서 최신 안내를 확인하세요.",
+            "일부 항목은 공식 출처에서 확인되지 않아 '확인 필요' 또는 '미확인'으로 표시했습니다."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chungnam-asan-yisunsin-parkgolf",
+      "status": "VERIFIED",
+      "batch": "H4-candidate-50",
+      "source_batch": "batch-3",
+      "region": "chungnam",
+      "slug": "chungnam-asan-yisunsin-parkgolf",
+      "name": "이순신파크골프장",
+      "summary": {
+        "reservation": {
+          "label": "미확인",
+          "detail": "예약 방식 확인 필요"
+        },
+        "nonresident": {
+          "label": "미확인",
+          "detail": "관외(타지역) 이용 가능 여부 확인 필요"
+        },
+        "fee": {
+          "label": "미확인",
+          "detail": "이용요금 확인 필요"
+        },
+        "size": {
+          "label": "36홀",
+          "detail": "총 36홀"
+        }
+      },
+      "discount_badge": null,
+      "senior_discount_badge_raw": "미확인",
+      "notice_banner": null,
+      "reservation_type": "미확인",
+      "out_of_town_access": "미확인",
+      "holes": 36,
+      "fee_summary": "확인 필요",
+      "closed_days": "매주 월요일, 법정공휴일",
+      "checked_date": "2026-12-31",
+      "verified_at": "2026-12-31",
+      "verified_method": "PG-H4 후보 병합 (2026-12-31 공식 출처 확인본)",
+      "official_sources": [
+        {
+          "name": "공식 안내 페이지",
+          "url": "https://www.asan.go.kr/sports/athletic/?m_mode=view&pds_no=2023120515415683026&PageNo=1&sltOption=all&txtKeyword=%ED%8C%8C%ED%81%AC%EA%B3%A8%ED%94%84",
+          "page_updated": null
+        }
+      ],
+      "sections": [
+        {
+          "id": "hours",
+          "heading": "정기 휴장일",
+          "paragraphs": [
+            "매주 월요일, 법정공휴일"
+          ]
+        },
+        {
+          "id": "reservation",
+          "heading": "예약·관외 이용",
+          "bullets": [
+            "예약 방식 — 미확인",
+            "관외(타지역) 이용 — 미확인"
+          ]
+        },
+        {
+          "id": "fees",
+          "heading": "이용요금",
+          "paragraphs": [
+            "확인 필요 (공식 출처에 이용요금이 명시되지 않음)"
+          ]
+        },
+        {
+          "id": "facility",
+          "heading": "시설·규모",
+          "bullets": [
+            "홀 수 — 총 36홀"
+          ]
+        },
+        {
+          "id": "before-visit",
+          "heading": "방문 전 확인",
+          "paragraphs": [
+            "요금·예약·휴장일은 운영기관 사정으로 바뀔 수 있습니다. 방문 전 아래 공식 출처에서 최신 안내를 확인하세요.",
+            "일부 항목은 공식 출처에서 확인되지 않아 '확인 필요' 또는 '미확인'으로 표시했습니다."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chungnam-seosan-parkgolf",
+      "status": "VERIFIED",
+      "batch": "H4-candidate-50",
+      "source_batch": "batch-3",
+      "region": "chungnam",
+      "slug": "chungnam-seosan-parkgolf",
+      "name": "서산파크골프장",
+      "summary": {
+        "reservation": {
+          "label": "전화 문의",
+          "detail": "전화문의(공유누리 예약 없음)"
+        },
+        "nonresident": {
+          "label": "가능",
+          "detail": "관외(타지역) 주민 이용 가능"
+        },
+        "fee": {
+          "label": "무료",
+          "detail": "무료"
+        },
+        "size": {
+          "label": "미확인",
+          "detail": "홀 수 확인 필요"
+        }
+      },
+      "discount_badge": null,
+      "senior_discount_badge_raw": "무료",
+      "notice_banner": null,
+      "reservation_type": "전화문의(공유누리 예약 없음)",
+      "out_of_town_access": "가능",
+      "holes": null,
+      "fee_summary": "무료",
+      "closed_days": "확인 필요",
+      "checked_date": "2026-12-31",
+      "verified_at": "2026-12-31",
+      "verified_method": "PG-H4 후보 병합 (2026-12-31 공식 출처 확인본)",
+      "official_sources": [
+        {
+          "name": "공식 안내 페이지",
+          "url": "https://www.eshare.go.kr/UserPortal/Upv/UprResrcGym/index.do?rsrc_no=BA10A0016254",
+          "page_updated": null
+        }
+      ],
+      "sections": [
+        {
+          "id": "hours",
+          "heading": "정기 휴장일",
+          "paragraphs": [
+            "확인 필요 (공식 출처에 정기 휴장일이 명시되지 않음)"
+          ]
+        },
+        {
+          "id": "reservation",
+          "heading": "예약·관외 이용",
+          "bullets": [
+            "예약 방식 — 전화문의(공유누리 예약 없음)",
+            "관외(타지역) 이용 — 가능"
+          ]
+        },
+        {
+          "id": "fees",
+          "heading": "이용요금",
+          "paragraphs": [
+            "무료"
+          ]
+        },
+        {
+          "id": "facility",
+          "heading": "시설·규모",
+          "bullets": [
+            "홀 수 — 확인 필요 (공식 출처에 홀 수가 명시되지 않음)"
+          ]
+        },
+        {
+          "id": "before-visit",
+          "heading": "방문 전 확인",
+          "paragraphs": [
+            "요금·예약·휴장일은 운영기관 사정으로 바뀔 수 있습니다. 방문 전 아래 공식 출처에서 최신 안내를 확인하세요.",
+            "일부 항목은 공식 출처에서 확인되지 않아 '확인 필요' 또는 '미확인'으로 표시했습니다."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jeonbuk-iksan-mokcheon-parkgolf",
+      "status": "VERIFIED",
+      "batch": "H4-candidate-50",
+      "source_batch": "batch-3",
+      "region": "jeonbuk",
+      "slug": "jeonbuk-iksan-mokcheon-parkgolf",
+      "name": "목천지구 파크골프장",
+      "summary": {
+        "reservation": {
+          "label": "미확인",
+          "detail": "예약 방식 확인 필요"
+        },
+        "nonresident": {
+          "label": "가능",
+          "detail": "관외(타지역) 주민 이용 가능"
+        },
+        "fee": {
+          "label": "유료",
+          "detail": "1인 1회(4시간) 일권 익산시민 3,000원·감면 1,500원, 타지역민 6,000원·감면 2,400원 (월권·연권 별도)"
+        },
+        "size": {
+          "label": "미확인",
+          "detail": "홀 수 확인 필요"
+        }
+      },
+      "discount_badge": null,
+      "senior_discount_badge_raw": "미확인",
+      "notice_banner": null,
+      "reservation_type": "미확인",
+      "out_of_town_access": "가능",
+      "holes": null,
+      "fee_summary": "1인 1회(4시간) 일권 익산시민 3,000원·감면 1,500원, 타지역민 6,000원·감면 2,400원 (월권·연권 별도)",
+      "closed_days": "확인 필요",
+      "checked_date": "2026-12-31",
+      "verified_at": "2026-12-31",
+      "verified_method": "PG-H4 후보 병합 (2026-12-31 공식 출처 확인본)",
+      "official_sources": [
+        {
+          "name": "공식 안내 페이지",
+          "url": "https://www.iksan.go.kr/board/post/view.do?boardUid=ff80808199dd1d7d0199e15235920a20&codeUids=&menuUid=&page=28&postUid=53b35ce7da26402495c06d33d9464557",
+          "page_updated": null
+        }
+      ],
+      "sections": [
+        {
+          "id": "hours",
+          "heading": "정기 휴장일",
+          "paragraphs": [
+            "확인 필요 (공식 출처에 정기 휴장일이 명시되지 않음)"
+          ]
+        },
+        {
+          "id": "reservation",
+          "heading": "예약·관외 이용",
+          "bullets": [
+            "예약 방식 — 미확인",
+            "관외(타지역) 이용 — 가능"
+          ]
+        },
+        {
+          "id": "fees",
+          "heading": "이용요금",
+          "paragraphs": [
+            "1인 1회(4시간) 일권 익산시민 3,000원·감면 1,500원, 타지역민 6,000원·감면 2,400원 (월권·연권 별도)"
+          ]
+        },
+        {
+          "id": "facility",
+          "heading": "시설·규모",
+          "bullets": [
+            "홀 수 — 확인 필요 (공식 출처에 홀 수가 명시되지 않음)"
+          ]
+        },
+        {
+          "id": "before-visit",
+          "heading": "방문 전 확인",
+          "paragraphs": [
+            "요금·예약·휴장일은 운영기관 사정으로 바뀔 수 있습니다. 방문 전 아래 공식 출처에서 최신 안내를 확인하세요.",
+            "일부 항목은 공식 출처에서 확인되지 않아 '확인 필요' 또는 '미확인'으로 표시했습니다."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jeonbuk-gunsan-susong-parkgolf",
+      "status": "VERIFIED",
+      "batch": "H4-candidate-50",
+      "source_batch": "batch-3",
+      "region": "jeonbuk",
+      "slug": "jeonbuk-gunsan-susong-parkgolf",
+      "name": "수송체육공원 파크골프장",
+      "summary": {
+        "reservation": {
+          "label": "미확인",
+          "detail": "예약 방식 확인 필요"
+        },
+        "nonresident": {
+          "label": "미확인",
+          "detail": "관외(타지역) 이용 가능 여부 확인 필요"
+        },
+        "fee": {
+          "label": "무료",
+          "detail": "무료"
+        },
+        "size": {
+          "label": "18홀",
+          "detail": "총 18홀"
+        }
+      },
+      "discount_badge": null,
+      "senior_discount_badge_raw": "무료",
+      "notice_banner": null,
+      "reservation_type": "미확인",
+      "out_of_town_access": "미확인",
+      "holes": 18,
+      "fee_summary": "무료",
+      "closed_days": "확인 필요",
+      "checked_date": "2026-12-31",
+      "verified_at": "2026-12-31",
+      "verified_method": "PG-H4 후보 병합 (2026-12-31 공식 출처 확인본)",
+      "official_sources": [
+        {
+          "name": "공식 안내 페이지",
+          "url": "https://www.gunsan.go.kr/main/m2567",
+          "page_updated": null
+        }
+      ],
+      "sections": [
+        {
+          "id": "hours",
+          "heading": "정기 휴장일",
+          "paragraphs": [
+            "확인 필요 (공식 출처에 정기 휴장일이 명시되지 않음)"
+          ]
+        },
+        {
+          "id": "reservation",
+          "heading": "예약·관외 이용",
+          "bullets": [
+            "예약 방식 — 미확인",
+            "관외(타지역) 이용 — 미확인"
+          ]
+        },
+        {
+          "id": "fees",
+          "heading": "이용요금",
+          "paragraphs": [
+            "무료"
+          ]
+        },
+        {
+          "id": "facility",
+          "heading": "시설·규모",
+          "bullets": [
+            "홀 수 — 총 18홀"
+          ]
+        },
+        {
+          "id": "before-visit",
+          "heading": "방문 전 확인",
+          "paragraphs": [
+            "요금·예약·휴장일은 운영기관 사정으로 바뀔 수 있습니다. 방문 전 아래 공식 출처에서 최신 안내를 확인하세요.",
+            "일부 항목은 공식 출처에서 확인되지 않아 '확인 필요' 또는 '미확인'으로 표시했습니다."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jeonnam-suncheon-oeseo-parkgolf",
+      "status": "VERIFIED",
+      "batch": "H4-candidate-50",
+      "source_batch": "batch-4",
+      "region": "jeonnam",
+      "slug": "jeonnam-suncheon-oeseo-parkgolf",
+      "name": "외서 파크골프장",
+      "summary": {
+        "reservation": {
+          "label": "전화 문의",
+          "detail": "전화 예약"
+        },
+        "nonresident": {
+          "label": "가능",
+          "detail": "관외(타지역) 주민 이용 가능 · 외서만 예약 가능"
+        },
+        "fee": {
+          "label": "유료",
+          "detail": "2027-01-05 개장 후 2월까지 무료, 3월부터 유료 전환"
+        },
+        "size": {
+          "label": "미확인",
+          "detail": "홀 수 확인 필요"
+        }
+      },
+      "discount_badge": null,
+      "senior_discount_badge_raw": "미확인",
+      "notice_banner": "2027년 1월 5일 개장 · 2월까지 무료, 3월부터 유료 전환",
+      "reservation_type": "전화 예약",
+      "out_of_town_access": "가능",
+      "holes": null,
+      "fee_summary": "2027-01-05 개장 후 2월까지 무료, 3월부터 유료 전환",
+      "closed_days": "매주 월요일, 3~4월 임시 휴장 예정",
+      "checked_date": "2026-12-31",
+      "verified_at": "2026-12-31",
+      "verified_method": "PG-H4 후보 병합 (2026-12-31 공식 출처 확인본)",
+      "official_sources": [
+        {
+          "name": "공식 안내 페이지",
+          "url": "https://www.gov.kr/portal/locgovNews/4932821?&pageIndex=391&hideurl=N",
+          "page_updated": null
+        }
+      ],
+      "sections": [
+        {
+          "id": "hours",
+          "heading": "정기 휴장일",
+          "paragraphs": [
+            "매주 월요일, 3~4월 임시 휴장 예정"
+          ]
+        },
+        {
+          "id": "reservation",
+          "heading": "예약·관외 이용",
+          "bullets": [
+            "예약 방식 — 전화 예약",
+            "관외(타지역) 이용 — 가능 · 외서만 예약 가능"
+          ]
+        },
+        {
+          "id": "fees",
+          "heading": "이용요금",
+          "paragraphs": [
+            "2027-01-05 개장 후 2월까지 무료, 3월부터 유료 전환"
+          ]
+        },
+        {
+          "id": "facility",
+          "heading": "시설·규모",
+          "bullets": [
+            "홀 수 — 확인 필요 (공식 출처에 홀 수가 명시되지 않음)"
+          ]
+        },
+        {
+          "id": "before-visit",
+          "heading": "방문 전 확인",
+          "paragraphs": [
+            "요금·예약·휴장일은 운영기관 사정으로 바뀔 수 있습니다. 방문 전 아래 공식 출처에서 최신 안내를 확인하세요.",
+            "일부 항목은 공식 출처에서 확인되지 않아 '확인 필요' 또는 '미확인'으로 표시했습니다."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gyeongbuk-gumi-parkgolf",
+      "status": "VERIFIED",
+      "batch": "H4-candidate-50",
+      "source_batch": "batch-4",
+      "region": "gyeongbuk",
+      "slug": "gyeongbuk-gumi-parkgolf",
+      "name": "구미파크골프장",
+      "summary": {
+        "reservation": {
+          "label": "온라인 예약",
+          "detail": "관외자 사전 예약제(구미시 통합예약포털)"
+        },
+        "nonresident": {
+          "label": "제한",
+          "detail": "관외(타지역) 이용 제한 · 관외자 사전 예약제(구미시 통합예약포털)"
+        },
+        "fee": {
+          "label": "미확인",
+          "detail": "이용요금 확인 필요"
+        },
+        "size": {
+          "label": "63홀",
+          "detail": "총 63홀"
+        }
+      },
+      "discount_badge": null,
+      "senior_discount_badge_raw": "미확인",
+      "notice_banner": "관외자 사전 예약제(구미시 통합예약포털)",
+      "reservation_type": "관외자 사전 예약제(구미시 통합예약포털)",
+      "out_of_town_access": "제한",
+      "holes": 63,
+      "fee_summary": "확인 필요",
+      "closed_days": "확인 필요",
+      "checked_date": "2026-12-31",
+      "verified_at": "2026-12-31",
+      "verified_method": "PG-H4 후보 병합 (2026-12-31 공식 출처 확인본)",
+      "official_sources": [
+        {
+          "name": "공식 안내 페이지",
+          "url": "https://www.gumi.go.kr/life/contents.do?mid=0306000000",
+          "page_updated": null
+        }
+      ],
+      "sections": [
+        {
+          "id": "hours",
+          "heading": "정기 휴장일",
+          "paragraphs": [
+            "확인 필요 (공식 출처에 정기 휴장일이 명시되지 않음)"
+          ]
+        },
+        {
+          "id": "reservation",
+          "heading": "예약·관외 이용",
+          "bullets": [
+            "예약 방식 — 관외자 사전 예약제(구미시 통합예약포털)",
+            "관외(타지역) 이용 — 제한 · 관외자 사전 예약제(구미시 통합예약포털)"
+          ]
+        },
+        {
+          "id": "fees",
+          "heading": "이용요금",
+          "paragraphs": [
+            "확인 필요 (공식 출처에 이용요금이 명시되지 않음)"
+          ]
+        },
+        {
+          "id": "facility",
+          "heading": "시설·규모",
+          "bullets": [
+            "홀 수 — 총 63홀"
+          ]
+        },
+        {
+          "id": "before-visit",
+          "heading": "방문 전 확인",
+          "paragraphs": [
+            "요금·예약·휴장일은 운영기관 사정으로 바뀔 수 있습니다. 방문 전 아래 공식 출처에서 최신 안내를 확인하세요.",
+            "일부 항목은 공식 출처에서 확인되지 않아 '확인 필요' 또는 '미확인'으로 표시했습니다."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gyeongnam-jinju-songbaek-parkgolf",
+      "status": "VERIFIED",
+      "batch": "H4-candidate-50",
+      "source_batch": "batch-4",
+      "region": "gyeongnam",
+      "slug": "gyeongnam-jinju-songbaek-parkgolf",
+      "name": "송백지구 파크골프장",
+      "summary": {
+        "reservation": {
+          "label": "온라인 예약",
+          "detail": "진주시민 예약 없이 이용, 관외이용자 인터넷 예약"
+        },
+        "nonresident": {
+          "label": "제한",
+          "detail": "관외(타지역) 이용 제한 · 관외이용자 인터넷 예약 · 1인당 5,000원"
+        },
+        "fee": {
+          "label": "유료",
+          "detail": "진주시민 무료, 관외이용자 1인당 5,000원"
+        },
+        "size": {
+          "label": "미확인",
+          "detail": "홀 수 확인 필요"
+        }
+      },
+      "discount_badge": null,
+      "senior_discount_badge_raw": "미확인",
+      "notice_banner": "진주시민은 예약 없이 이용 · 관외이용자는 인터넷 예약(1인 5,000원)",
+      "reservation_type": "진주시민 예약 없이 이용, 관외이용자 인터넷 예약",
+      "out_of_town_access": "제한",
+      "holes": null,
+      "fee_summary": "진주시민 무료, 관외이용자 1인당 5,000원",
+      "closed_days": "확인 필요",
+      "checked_date": "2026-12-31",
+      "verified_at": "2026-12-31",
+      "verified_method": "PG-H4 후보 병합 (2026-12-31 공식 출처 확인본)",
+      "official_sources": [
+        {
+          "name": "공식 안내 페이지",
+          "url": "https://www.jinju.go.kr/yeyak/08871/10294/10295.web",
+          "page_updated": null
+        }
+      ],
+      "sections": [
+        {
+          "id": "hours",
+          "heading": "정기 휴장일",
+          "paragraphs": [
+            "확인 필요 (공식 출처에 정기 휴장일이 명시되지 않음)"
+          ]
+        },
+        {
+          "id": "reservation",
+          "heading": "예약·관외 이용",
+          "bullets": [
+            "예약 방식 — 진주시민 예약 없이 이용, 관외이용자 인터넷 예약",
+            "관외(타지역) 이용 — 제한 · 관외이용자 인터넷 예약 · 1인당 5,000원"
+          ]
+        },
+        {
+          "id": "fees",
+          "heading": "이용요금",
+          "paragraphs": [
+            "진주시민 무료, 관외이용자 1인당 5,000원"
+          ]
+        },
+        {
+          "id": "facility",
+          "heading": "시설·규모",
+          "bullets": [
+            "홀 수 — 확인 필요 (공식 출처에 홀 수가 명시되지 않음)"
+          ]
+        },
+        {
+          "id": "before-visit",
+          "heading": "방문 전 확인",
+          "paragraphs": [
+            "요금·예약·휴장일은 운영기관 사정으로 바뀔 수 있습니다. 방문 전 아래 공식 출처에서 최신 안내를 확인하세요.",
+            "일부 항목은 공식 출처에서 확인되지 않아 '확인 필요' 또는 '미확인'으로 표시했습니다."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gyeongnam-gimhae-hallim-sulmoe-parkgolf",
+      "status": "VERIFIED",
+      "batch": "H4-candidate-50",
+      "source_batch": "batch-4",
+      "region": "gyeongnam",
+      "slug": "gyeongnam-gimhae-hallim-sulmoe-parkgolf",
+      "name": "한림술뫼파크골프장",
+      "summary": {
+        "reservation": {
+          "label": "온라인 예약",
+          "detail": "김해시민 예약 없이 이용, 타시군 주민 온라인 추첨 예약"
+        },
+        "nonresident": {
+          "label": "제한",
+          "detail": "관외(타지역) 이용 제한 · 타시군 주민 온라인 추첨 예약"
+        },
+        "fee": {
+          "label": "무료",
+          "detail": "무료 개방"
+        },
+        "size": {
+          "label": "90홀",
+          "detail": "총 90홀"
+        }
+      },
+      "discount_badge": null,
+      "senior_discount_badge_raw": "무료",
+      "notice_banner": "김해시민은 예약 없이 이용 · 타시군 주민은 온라인 추첨 예약",
+      "reservation_type": "김해시민 예약 없이 이용, 타시군 주민 온라인 추첨 예약",
+      "out_of_town_access": "제한",
+      "holes": 90,
+      "fee_summary": "무료 개방",
+      "closed_days": "매주 월요일, 신정, 설 및 추석연휴, 선거일, 근로자의 날 등 법정 공휴일, 매년 4월경 잔디 생육 기간",
+      "checked_date": "2026-12-31",
+      "verified_at": "2026-12-31",
+      "verified_method": "PG-H4 후보 병합 (2026-12-31 공식 출처 확인본)",
+      "official_sources": [
+        {
+          "name": "공식 안내 페이지",
+          "url": "http://www.gimhae.go.kr/yes/05561/05633/05688.web?testYn=N&fcd=L002&idx=988&amode=view&yyyy=2026&mm=05",
+          "page_updated": null
+        }
+      ],
+      "sections": [
+        {
+          "id": "hours",
+          "heading": "정기 휴장일",
+          "paragraphs": [
+            "매주 월요일, 신정, 설 및 추석연휴, 선거일, 근로자의 날 등 법정 공휴일, 매년 4월경 잔디 생육 기간"
+          ]
+        },
+        {
+          "id": "reservation",
+          "heading": "예약·관외 이용",
+          "bullets": [
+            "예약 방식 — 김해시민 예약 없이 이용, 타시군 주민 온라인 추첨 예약",
+            "관외(타지역) 이용 — 제한 · 타시군 주민 온라인 추첨 예약"
+          ]
+        },
+        {
+          "id": "fees",
+          "heading": "이용요금",
+          "paragraphs": [
+            "무료 개방"
+          ]
+        },
+        {
+          "id": "facility",
+          "heading": "시설·규모",
+          "bullets": [
+            "홀 수 — 총 90홀"
+          ]
+        },
+        {
+          "id": "before-visit",
+          "heading": "방문 전 확인",
+          "paragraphs": [
+            "요금·예약·휴장일은 운영기관 사정으로 바뀔 수 있습니다. 방문 전 아래 공식 출처에서 최신 안내를 확인하세요."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jeju-aradong-parkgolf",
+      "status": "VERIFIED",
+      "batch": "H4-candidate-50",
+      "source_batch": "batch-5",
+      "region": "jeju",
+      "slug": "jeju-aradong-parkgolf",
+      "name": "아라동파크골프장",
+      "summary": {
+        "reservation": {
+          "label": "미확인",
+          "detail": "예약 방식 확인 필요"
+        },
+        "nonresident": {
+          "label": "미확인",
+          "detail": "관외(타지역) 이용 가능 여부 확인 필요"
+        },
+        "fee": {
+          "label": "미확인",
+          "detail": "이용요금 확인 필요"
+        },
+        "size": {
+          "label": "18홀",
+          "detail": "총 18홀"
+        }
+      },
+      "discount_badge": null,
+      "senior_discount_badge_raw": "미확인",
+      "notice_banner": null,
+      "reservation_type": "미확인",
+      "out_of_town_access": "미확인",
+      "holes": 18,
+      "fee_summary": "확인 필요",
+      "closed_days": "3월~4월",
+      "checked_date": "2026-12-31",
+      "verified_at": "2026-12-31",
+      "verified_method": "PG-H4 후보 병합 (2026-12-31 공식 출처 확인본)",
+      "official_sources": [
+        {
+          "name": "공식 안내 페이지",
+          "url": "https://psf.kr/community/notice.htm?act=download&category=13&no=1&seq=471",
+          "page_updated": null
+        }
+      ],
+      "sections": [
+        {
+          "id": "hours",
+          "heading": "정기 휴장일",
+          "paragraphs": [
+            "3월~4월"
+          ]
+        },
+        {
+          "id": "reservation",
+          "heading": "예약·관외 이용",
+          "bullets": [
+            "예약 방식 — 미확인",
+            "관외(타지역) 이용 — 미확인"
+          ]
+        },
+        {
+          "id": "fees",
+          "heading": "이용요금",
+          "paragraphs": [
+            "확인 필요 (공식 출처에 이용요금이 명시되지 않음)"
+          ]
+        },
+        {
+          "id": "facility",
+          "heading": "시설·규모",
+          "bullets": [
+            "홀 수 — 총 18홀"
+          ]
+        },
+        {
+          "id": "before-visit",
+          "heading": "방문 전 확인",
+          "paragraphs": [
+            "요금·예약·휴장일은 운영기관 사정으로 바뀔 수 있습니다. 방문 전 아래 공식 출처에서 최신 안내를 확인하세요.",
+            "일부 항목은 공식 출처에서 확인되지 않아 '확인 필요' 또는 '미확인'으로 표시했습니다."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gangwon-namdaecheon-parkgolf",
+      "status": "VERIFIED",
+      "batch": "H4-candidate-50",
+      "source_batch": "batch-5",
+      "region": "gangwon",
+      "slug": "gangwon-namdaecheon-parkgolf",
+      "name": "남대천파크골프장",
+      "summary": {
+        "reservation": {
+          "label": "미확인",
+          "detail": "예약 방식 확인 필요"
+        },
+        "nonresident": {
+          "label": "미확인",
+          "detail": "관외(타지역) 이용 가능 여부 확인 필요"
+        },
+        "fee": {
+          "label": "미확인",
+          "detail": "이용요금 확인 필요"
+        },
+        "size": {
+          "label": "54홀",
+          "detail": "총 54홀"
+        }
+      },
+      "discount_badge": null,
+      "senior_discount_badge_raw": "미확인",
+      "notice_banner": null,
+      "reservation_type": "미확인",
+      "out_of_town_access": "미확인",
+      "holes": 54,
+      "fee_summary": "확인 필요",
+      "closed_days": "확인 필요",
+      "checked_date": "2026-12-31",
+      "verified_at": "2026-12-31",
+      "verified_method": "PG-H4 후보 병합 (2026-12-31 공식 출처 확인본)",
+      "official_sources": [
+        {
+          "name": "공식 안내 페이지",
+          "url": "https://www.yangyang.go.kr/gw/portal/yyc_partinfo_facilities_parkgolf",
+          "page_updated": null
+        }
+      ],
+      "sections": [
+        {
+          "id": "hours",
+          "heading": "정기 휴장일",
+          "paragraphs": [
+            "확인 필요 (공식 출처에 정기 휴장일이 명시되지 않음)"
+          ]
+        },
+        {
+          "id": "reservation",
+          "heading": "예약·관외 이용",
+          "bullets": [
+            "예약 방식 — 미확인",
+            "관외(타지역) 이용 — 미확인"
+          ]
+        },
+        {
+          "id": "fees",
+          "heading": "이용요금",
+          "paragraphs": [
+            "확인 필요 (공식 출처에 이용요금이 명시되지 않음)"
+          ]
+        },
+        {
+          "id": "facility",
+          "heading": "시설·규모",
+          "bullets": [
+            "홀 수 — 총 54홀"
+          ]
+        },
+        {
+          "id": "before-visit",
+          "heading": "방문 전 확인",
+          "paragraphs": [
+            "요금·예약·휴장일은 운영기관 사정으로 바뀔 수 있습니다. 방문 전 아래 공식 출처에서 최신 안내를 확인하세요.",
+            "일부 항목은 공식 출처에서 확인되지 않아 '확인 필요' 또는 '미확인'으로 표시했습니다."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gangwon-sancheoneo-parkgolf",
+      "status": "VERIFIED",
+      "batch": "H4-candidate-50",
+      "source_batch": "batch-5",
+      "region": "gangwon",
+      "slug": "gangwon-sancheoneo-parkgolf",
+      "name": "산천어 파크골프장",
+      "summary": {
+        "reservation": {
+          "label": "미확인",
+          "detail": "예약 방식 확인 필요"
+        },
+        "nonresident": {
+          "label": "미확인",
+          "detail": "관외(타지역) 이용 가능 여부 확인 필요"
+        },
+        "fee": {
+          "label": "미확인",
+          "detail": "이용요금 확인 필요"
+        },
+        "size": {
+          "label": "36홀",
+          "detail": "총 36홀"
+        }
+      },
+      "discount_badge": null,
+      "senior_discount_badge_raw": "미확인",
+      "notice_banner": null,
+      "reservation_type": "미확인",
+      "out_of_town_access": "미확인",
+      "holes": 36,
+      "fee_summary": "확인 필요",
+      "closed_days": "휴장일 없음 (잔디생육기간 4월경 휴장 예정)",
+      "checked_date": "2026-12-31",
+      "verified_at": "2026-12-31",
+      "verified_method": "PG-H4 후보 병합 (2026-12-31 공식 출처 확인본)",
+      "official_sources": [
+        {
+          "name": "공식 안내 페이지",
+          "url": "https://tour.ihc.go.kr/tour/attraction/leports?contsSn=92",
+          "page_updated": null
+        }
+      ],
+      "sections": [
+        {
+          "id": "hours",
+          "heading": "정기 휴장일",
+          "paragraphs": [
+            "휴장일 없음 (잔디생육기간 4월경 휴장 예정)"
+          ]
+        },
+        {
+          "id": "reservation",
+          "heading": "예약·관외 이용",
+          "bullets": [
+            "예약 방식 — 미확인",
+            "관외(타지역) 이용 — 미확인"
+          ]
+        },
+        {
+          "id": "fees",
+          "heading": "이용요금",
+          "paragraphs": [
+            "확인 필요 (공식 출처에 이용요금이 명시되지 않음)"
+          ]
+        },
+        {
+          "id": "facility",
+          "heading": "시설·규모",
+          "bullets": [
+            "홀 수 — 총 36홀"
+          ]
+        },
+        {
+          "id": "before-visit",
+          "heading": "방문 전 확인",
+          "paragraphs": [
+            "요금·예약·휴장일은 운영기관 사정으로 바뀔 수 있습니다. 방문 전 아래 공식 출처에서 최신 안내를 확인하세요.",
+            "일부 항목은 공식 출처에서 확인되지 않아 '확인 필요' 또는 '미확인'으로 표시했습니다."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gyeonggi-seongjeo-parkgolf",
+      "status": "VERIFIED",
+      "batch": "H4-candidate-50",
+      "source_batch": "batch-5",
+      "region": "gyeonggi",
+      "slug": "gyeonggi-seongjeo-parkgolf",
+      "name": "성저파크골프장",
+      "summary": {
+        "reservation": {
+          "label": "온라인 예약",
+          "detail": "고양도시관리공사 통합예약 온라인 예약, 사용 당일 현장 사용신청"
+        },
+        "nonresident": {
+          "label": "미확인",
+          "detail": "관외(타지역) 이용 가능 여부 확인 필요"
+        },
+        "fee": {
+          "label": "미확인",
+          "detail": "이용요금 확인 필요"
+        },
+        "size": {
+          "label": "18홀",
+          "detail": "총 18홀"
+        }
+      },
+      "discount_badge": null,
+      "senior_discount_badge_raw": "미확인",
+      "notice_banner": null,
+      "reservation_type": "고양도시관리공사 통합예약 온라인 예약, 사용 당일 현장 사용신청",
+      "out_of_town_access": "미확인",
+      "holes": 18,
+      "fee_summary": "확인 필요",
+      "closed_days": "확인 필요",
+      "checked_date": "2026-12-31",
+      "verified_at": "2026-12-31",
+      "verified_method": "PG-H4 후보 병합 (2026-12-31 공식 출처 확인본)",
+      "official_sources": [
+        {
+          "name": "공식 안내 페이지",
+          "url": "https://www.gys.or.kr/subpage/index/289",
+          "page_updated": null
+        },
+        {
+          "name": "추가 근거 자료",
+          "url": "https://yeyak.gys.or.kr/fmcs/102",
+          "page_updated": null
+        }
+      ],
+      "sections": [
+        {
+          "id": "hours",
+          "heading": "정기 휴장일",
+          "paragraphs": [
+            "확인 필요 (공식 출처에 정기 휴장일이 명시되지 않음)"
+          ]
+        },
+        {
+          "id": "reservation",
+          "heading": "예약·관외 이용",
+          "bullets": [
+            "예약 방식 — 고양도시관리공사 통합예약 온라인 예약, 사용 당일 현장 사용신청",
+            "관외(타지역) 이용 — 미확인"
+          ]
+        },
+        {
+          "id": "fees",
+          "heading": "이용요금",
+          "paragraphs": [
+            "확인 필요 (공식 출처에 이용요금이 명시되지 않음)"
+          ]
+        },
+        {
+          "id": "facility",
+          "heading": "시설·규모",
+          "bullets": [
+            "홀 수 — 총 18홀"
+          ]
+        },
+        {
+          "id": "before-visit",
+          "heading": "방문 전 확인",
+          "paragraphs": [
+            "요금·예약·휴장일은 운영기관 사정으로 바뀔 수 있습니다. 방문 전 아래 공식 출처에서 최신 안내를 확인하세요.",
+            "일부 항목은 공식 출처에서 확인되지 않아 '확인 필요' 또는 '미확인'으로 표시했습니다."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gyeonggi-seongnam-parkgolf",
+      "status": "VERIFIED",
+      "batch": "H4-candidate-50",
+      "source_batch": "batch-5",
+      "region": "gyeonggi",
+      "slug": "gyeonggi-seongnam-parkgolf",
+      "name": "성남시파크골프장",
+      "summary": {
+        "reservation": {
+          "label": "미확인",
+          "detail": "예약 방식 확인 필요"
+        },
+        "nonresident": {
+          "label": "미확인",
+          "detail": "관외(타지역) 이용 가능 여부 확인 필요"
+        },
+        "fee": {
+          "label": "유료",
+          "detail": "입장 무료, 장비·골프채 대여료 2,000원"
+        },
+        "size": {
+          "label": "27홀",
+          "detail": "총 27홀"
+        }
+      },
+      "discount_badge": null,
+      "senior_discount_badge_raw": "미확인",
+      "notice_banner": null,
+      "reservation_type": "미확인",
+      "out_of_town_access": "미확인",
+      "holes": 27,
+      "fee_summary": "입장 무료, 장비·골프채 대여료 2,000원",
+      "closed_days": "A코스 1·3주 월요일, 18홀 구장 2·4주 월요일, 설·추석 연휴와 법정공휴일, A코스 3월 중순~4월 임시휴장",
+      "checked_date": "2026-12-31",
+      "verified_at": "2026-12-31",
+      "verified_method": "PG-H4 후보 병합 (2026-12-31 공식 출처 확인본)",
+      "official_sources": [
+        {
+          "name": "공식 안내 페이지",
+          "url": "https://spo.isdc.co.kr/oderFacGuide.do",
+          "page_updated": null
+        }
+      ],
+      "sections": [
+        {
+          "id": "hours",
+          "heading": "정기 휴장일",
+          "paragraphs": [
+            "A코스 1·3주 월요일, 18홀 구장 2·4주 월요일, 설·추석 연휴와 법정공휴일, A코스 3월 중순~4월 임시휴장"
+          ]
+        },
+        {
+          "id": "reservation",
+          "heading": "예약·관외 이용",
+          "bullets": [
+            "예약 방식 — 미확인",
+            "관외(타지역) 이용 — 미확인"
+          ]
+        },
+        {
+          "id": "fees",
+          "heading": "이용요금",
+          "paragraphs": [
+            "입장 무료, 장비·골프채 대여료 2,000원"
+          ]
+        },
+        {
+          "id": "facility",
+          "heading": "시설·규모",
+          "bullets": [
+            "홀 수 — 총 27홀"
+          ]
+        },
+        {
+          "id": "before-visit",
+          "heading": "방문 전 확인",
+          "paragraphs": [
+            "요금·예약·휴장일은 운영기관 사정으로 바뀔 수 있습니다. 방문 전 아래 공식 출처에서 최신 안내를 확인하세요.",
+            "일부 항목은 공식 출처에서 확인되지 않아 '확인 필요' 또는 '미확인'으로 표시했습니다."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gyeonggi-dangjeong-parkgolf",
+      "status": "VERIFIED",
+      "batch": "H4-candidate-50",
+      "source_batch": "batch-5",
+      "region": "gyeonggi",
+      "slug": "gyeonggi-dangjeong-parkgolf",
+      "name": "당정근린공원 파크골프장",
+      "summary": {
+        "reservation": {
+          "label": "온라인 예약",
+          "detail": "하남도시공사 홈페이지 사전예약"
+        },
+        "nonresident": {
+          "label": "미확인",
+          "detail": "관외(타지역) 이용 가능 여부 확인 필요"
+        },
+        "fee": {
+          "label": "무료",
+          "detail": "무료 시범 운영 (2026년 12월 31일까지)"
+        },
+        "size": {
+          "label": "18홀",
+          "detail": "총 18홀"
+        }
+      },
+      "discount_badge": null,
+      "senior_discount_badge_raw": "무료",
+      "notice_banner": "2026년 12월 31일까지 무료 시범 운영",
+      "reservation_type": "하남도시공사 홈페이지 사전예약",
+      "out_of_town_access": "미확인",
+      "holes": 18,
+      "fee_summary": "무료 시범 운영 (2026년 12월 31일까지)",
+      "closed_days": "확인 필요",
+      "checked_date": "2026-12-31",
+      "verified_at": "2026-12-31",
+      "verified_method": "PG-H4 후보 병합 (2026-12-31 공식 출처 확인본)",
+      "official_sources": [
+        {
+          "name": "공식 안내 페이지",
+          "url": "https://www.hanam.go.kr/cleanh/cleanhBbsNttWebView.do?key=8364&nttNo=3615",
+          "page_updated": null
+        }
+      ],
+      "sections": [
+        {
+          "id": "hours",
+          "heading": "정기 휴장일",
+          "paragraphs": [
+            "확인 필요 (공식 출처에 정기 휴장일이 명시되지 않음)"
+          ]
+        },
+        {
+          "id": "reservation",
+          "heading": "예약·관외 이용",
+          "bullets": [
+            "예약 방식 — 하남도시공사 홈페이지 사전예약",
+            "관외(타지역) 이용 — 미확인"
+          ]
+        },
+        {
+          "id": "fees",
+          "heading": "이용요금",
+          "paragraphs": [
+            "무료 시범 운영 (2026년 12월 31일까지)"
+          ]
+        },
+        {
+          "id": "facility",
+          "heading": "시설·규모",
+          "bullets": [
+            "홀 수 — 총 18홀"
+          ]
+        },
+        {
+          "id": "before-visit",
+          "heading": "방문 전 확인",
+          "paragraphs": [
+            "요금·예약·휴장일은 운영기관 사정으로 바뀔 수 있습니다. 방문 전 아래 공식 출처에서 최신 안내를 확인하세요.",
+            "일부 항목은 공식 출처에서 확인되지 않아 '확인 필요' 또는 '미확인'으로 표시했습니다."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "seoul-dongjak-parkgolf",
+      "status": "VERIFIED",
+      "batch": "H4-candidate-50",
+      "source_batch": "batch-6-extra",
+      "region": "seoul",
+      "slug": "seoul-dongjak-parkgolf",
+      "name": "동작파크골프장",
+      "summary": {
+        "reservation": {
+          "label": "온라인 예약",
+          "detail": "온라인 예약제"
+        },
+        "nonresident": {
+          "label": "제한",
+          "detail": "관외(타지역) 이용 제한 · 이용 1주 전 월~화는 동작구민 3명 이상 팀 우선, 수요일 09:00부터 누구나 예약 가능"
+        },
+        "fee": {
+          "label": "유료",
+          "detail": "개인당 4,000원, 동작구민 50% 할인 2,000원, 기타 할인 없음"
+        },
+        "size": {
+          "label": "9홀",
+          "detail": "총 9홀"
+        }
+      },
+      "discount_badge": null,
+      "senior_discount_badge_raw": "미확인",
+      "notice_banner": "이용 1주 전 월~화는 동작구민 3명 이상 팀 우선, 수요일 09:00부터 누구나 예약 가능",
+      "reservation_type": "온라인",
+      "out_of_town_access": "제한",
+      "holes": 9,
+      "fee_summary": "개인당 4,000원, 동작구민 50% 할인 2,000원, 기타 할인 없음",
+      "closed_days": "매주 월요일, 설·추석 명절 휴장 (운영 수~일요일, 화요일 일반 회차 미운영)",
+      "checked_date": "2026-12-31",
+      "verified_at": "2026-12-31",
+      "verified_method": "PG-H4 후보 병합 (2026-12-31 공식 출처 확인본)",
+      "official_sources": [
+        {
+          "name": "공식 안내 페이지",
+          "url": "https://sports.idongjak.or.kr/home/882",
+          "page_updated": null
+        },
+        {
+          "name": "추가 근거 자료",
+          "url": "https://idongjak.or.kr/html/facility/facility01_09_01.php",
+          "page_updated": null
+        }
+      ],
+      "sections": [
+        {
+          "id": "hours",
+          "heading": "정기 휴장일",
+          "paragraphs": [
+            "매주 월요일, 설·추석 명절 휴장 (운영 수~일요일, 화요일 일반 회차 미운영)"
+          ]
+        },
+        {
+          "id": "reservation",
+          "heading": "예약·관외 이용",
+          "bullets": [
+            "예약 방식 — 온라인",
+            "관외(타지역) 이용 — 제한 · 이용 1주 전 월~화는 동작구민 3명 이상 팀 우선, 수요일 09:00부터 누구나 예약 가능"
+          ]
+        },
+        {
+          "id": "fees",
+          "heading": "이용요금",
+          "paragraphs": [
+            "개인당 4,000원, 동작구민 50% 할인 2,000원, 기타 할인 없음"
+          ]
+        },
+        {
+          "id": "facility",
+          "heading": "시설·규모",
+          "bullets": [
+            "홀 수 — 총 9홀"
+          ]
+        },
+        {
+          "id": "before-visit",
+          "heading": "방문 전 확인",
+          "paragraphs": [
+            "요금·예약·휴장일은 운영기관 사정으로 바뀔 수 있습니다. 방문 전 아래 공식 출처에서 최신 안내를 확인하세요."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gyeonggi-siheung-huimang-park-parkgolf",
+      "status": "VERIFIED",
+      "batch": "H4-candidate-50",
+      "source_batch": "batch-6-extra",
+      "region": "gyeonggi",
+      "slug": "gyeonggi-siheung-huimang-park-parkgolf",
+      "name": "시흥 희망공원 파크골프장",
+      "summary": {
+        "reservation": {
+          "label": "온라인·현장 혼합",
+          "detail": "온라인·현장 혼합 운영"
+        },
+        "nonresident": {
+          "label": "가능",
+          "detail": "관외(타지역) 주민 이용 가능"
+        },
+        "fee": {
+          "label": "유료",
+          "detail": "성인 평일 관내 3,000원/관외 4,500원, 주말 관내 4,000원/관외 6,000원"
+        },
+        "size": {
+          "label": "18홀",
+          "detail": "총 18홀"
+        }
+      },
+      "discount_badge": null,
+      "senior_discount_badge_raw": "미확인",
+      "notice_banner": "통합예약 서비스 회원가입자만 접수 가능 · 각 부별 선착순 80명 입장",
+      "reservation_type": "혼합",
+      "out_of_town_access": "가능",
+      "holes": 18,
+      "fee_summary": "성인 평일 관내 3,000원/관외 4,500원, 주말 관내 4,000원/관외 6,000원",
+      "closed_days": "매주 월요일 휴관",
+      "checked_date": "2026-12-31",
+      "verified_at": "2026-12-31",
+      "verified_method": "PG-H4 후보 병합 (2026-12-31 공식 출처 확인본)",
+      "official_sources": [
+        {
+          "name": "공식 안내 페이지",
+          "url": "https://www.shsi.or.kr/PageLink.do?link=forward%3A%2FPageContent.do&menuNo=030000&subMenuNo=031900&thirdMenuNo=031904",
+          "page_updated": null
+        }
+      ],
+      "sections": [
+        {
+          "id": "hours",
+          "heading": "정기 휴장일",
+          "paragraphs": [
+            "매주 월요일 휴관"
+          ]
+        },
+        {
+          "id": "reservation",
+          "heading": "예약·관외 이용",
+          "bullets": [
+            "예약 방식 — 혼합",
+            "관외(타지역) 이용 — 가능"
+          ]
+        },
+        {
+          "id": "fees",
+          "heading": "이용요금",
+          "paragraphs": [
+            "성인 평일 관내 3,000원/관외 4,500원, 주말 관내 4,000원/관외 6,000원"
+          ]
+        },
+        {
+          "id": "facility",
+          "heading": "시설·규모",
+          "bullets": [
+            "홀 수 — 총 18홀"
+          ]
+        },
+        {
+          "id": "before-visit",
+          "heading": "방문 전 확인",
+          "paragraphs": [
+            "요금·예약·휴장일은 운영기관 사정으로 바뀔 수 있습니다. 방문 전 아래 공식 출처에서 최신 안내를 확인하세요."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gangwon-donghae-mureung-parkgolf",
+      "status": "VERIFIED",
+      "batch": "H4-candidate-50",
+      "source_batch": "batch-6-extra",
+      "region": "gangwon",
+      "slug": "gangwon-donghae-mureung-parkgolf",
+      "name": "동해무릉파크골프장",
+      "summary": {
+        "reservation": {
+          "label": "온라인 예약",
+          "detail": "온라인 예약제"
+        },
+        "nonresident": {
+          "label": "제한",
+          "detail": "관외(타지역) 이용 제한 · 외부 이용자는 사전에 관리자와 협의 후 이용"
+        },
+        "fee": {
+          "label": "유료",
+          "detail": "개인 18홀 1회 2시간 기준 동해시민 4,000원/타 지역주민 8,000원, 단체 1인 시민 3,000원/타 지역 4,000원, 장애인·국가유공자 50% 감면"
+        },
+        "size": {
+          "label": "36홀",
+          "detail": "총 36홀"
+        }
+      },
+      "discount_badge": null,
+      "senior_discount_badge_raw": "미확인",
+      "notice_banner": "외부 이용자는 사전에 관리자와 협의 후 이용",
+      "reservation_type": "온라인",
+      "out_of_town_access": "제한",
+      "holes": 36,
+      "fee_summary": "개인 18홀 1회 2시간 기준 동해시민 4,000원/타 지역주민 8,000원, 단체 1인 시민 3,000원/타 지역 4,000원, 장애인·국가유공자 50% 감면",
+      "closed_days": "매주 월요일 휴관, 1월 1일~3월 31일 잔디휴식제 휴장",
+      "checked_date": "2026-12-31",
+      "verified_at": "2026-12-31",
+      "verified_method": "PG-H4 후보 병합 (2026-12-31 공식 출처 확인본)",
+      "official_sources": [
+        {
+          "name": "공식 안내 페이지",
+          "url": "https://www.dhsisul.org/pages/sub.htm?mv_data=aWR4PTEzJnR5cGU9aGVhbHRo&nav_code=new1701855774",
+          "page_updated": null
+        },
+        {
+          "name": "추가 근거 자료",
+          "url": "https://www.eshare.go.kr/UserPortal/Upv/UprResrcGym/index.do?rsrc_no=FI11T0730048",
+          "page_updated": null
+        }
+      ],
+      "sections": [
+        {
+          "id": "hours",
+          "heading": "정기 휴장일",
+          "paragraphs": [
+            "매주 월요일 휴관, 1월 1일~3월 31일 잔디휴식제 휴장"
+          ]
+        },
+        {
+          "id": "reservation",
+          "heading": "예약·관외 이용",
+          "bullets": [
+            "예약 방식 — 온라인",
+            "관외(타지역) 이용 — 제한 · 외부 이용자는 사전에 관리자와 협의 후 이용"
+          ]
+        },
+        {
+          "id": "fees",
+          "heading": "이용요금",
+          "paragraphs": [
+            "개인 18홀 1회 2시간 기준 동해시민 4,000원/타 지역주민 8,000원, 단체 1인 시민 3,000원/타 지역 4,000원, 장애인·국가유공자 50% 감면"
+          ]
+        },
+        {
+          "id": "facility",
+          "heading": "시설·규모",
+          "bullets": [
+            "홀 수 — 총 36홀"
+          ]
+        },
+        {
+          "id": "before-visit",
+          "heading": "방문 전 확인",
+          "paragraphs": [
+            "요금·예약·휴장일은 운영기관 사정으로 바뀔 수 있습니다. 방문 전 아래 공식 출처에서 최신 안내를 확인하세요."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "daejeon-yudeungcheon-parkgolf",
+      "status": "VERIFIED",
+      "batch": "H4-candidate-50",
+      "source_batch": "batch-6-extra",
+      "region": "daejeon",
+      "slug": "daejeon-yudeungcheon-parkgolf",
+      "name": "유등천 파크골프장",
+      "summary": {
+        "reservation": {
+          "label": "온라인·현장 혼합",
+          "detail": "온라인·현장 혼합 운영"
+        },
+        "nonresident": {
+          "label": "제한",
+          "detail": "관외(타지역) 이용 제한 · 관외자는 이용일 4주 전~2일 전 사전예약(일 40명, 2부제)"
+        },
+        "fee": {
+          "label": "무료",
+          "detail": "무료"
+        },
+        "size": {
+          "label": "18홀",
+          "detail": "총 18홀"
+        }
+      },
+      "discount_badge": null,
+      "senior_discount_badge_raw": "무료",
+      "notice_banner": "대전시민은 선착순 입장 · 관외자는 이용일 4주 전~2일 전 사전예약(일 40명, 2부제)",
+      "reservation_type": "혼합",
+      "out_of_town_access": "제한",
+      "holes": 18,
+      "fee_summary": "무료",
+      "closed_days": "매주 월요일, 3~4월 잔디생육기, 우천·강설 시 휴장",
+      "checked_date": "2026-12-31",
+      "verified_at": "2026-12-31",
+      "verified_method": "PG-H4 후보 병합 (2026-12-31 공식 출처 확인본)",
+      "official_sources": [
+        {
+          "name": "공식 안내 페이지",
+          "url": "https://www.djsiseol.or.kr/portal/sub020716_02.asp",
+          "page_updated": null
+        },
+        {
+          "name": "추가 근거 자료",
+          "url": "https://www.djsiseol.or.kr/res/www/245",
+          "page_updated": null
+        },
+        {
+          "name": "추가 근거 자료",
+          "url": "https://www.daejeon.go.kr/its/ItsdjNormalboardView.do?boardGubun=itsdj01&boardSeq=3573&menuSeq=",
+          "page_updated": null
+        }
+      ],
+      "sections": [
+        {
+          "id": "hours",
+          "heading": "정기 휴장일",
+          "paragraphs": [
+            "매주 월요일, 3~4월 잔디생육기, 우천·강설 시 휴장"
+          ]
+        },
+        {
+          "id": "reservation",
+          "heading": "예약·관외 이용",
+          "bullets": [
+            "예약 방식 — 혼합",
+            "관외(타지역) 이용 — 제한 · 관외자는 이용일 4주 전~2일 전 사전예약(일 40명, 2부제)"
+          ]
+        },
+        {
+          "id": "fees",
+          "heading": "이용요금",
+          "paragraphs": [
+            "무료"
+          ]
+        },
+        {
+          "id": "facility",
+          "heading": "시설·규모",
+          "bullets": [
+            "홀 수 — 총 18홀"
+          ]
+        },
+        {
+          "id": "before-visit",
+          "heading": "방문 전 확인",
+          "paragraphs": [
+            "요금·예약·휴장일은 운영기관 사정으로 바뀔 수 있습니다. 방문 전 아래 공식 출처에서 최신 안내를 확인하세요."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jeonbuk-jeongeup-sintaein-parkgolf",
+      "status": "VERIFIED",
+      "batch": "H4-candidate-50",
+      "source_batch": "batch-6-extra",
+      "region": "jeonbuk",
+      "slug": "jeonbuk-jeongeup-sintaein-parkgolf",
+      "name": "정읍 신태인파크골프장",
+      "summary": {
+        "reservation": {
+          "label": "온라인·현장 혼합",
+          "detail": "온라인·현장 혼합 운영"
+        },
+        "nonresident": {
+          "label": "제한",
+          "detail": "관외(타지역) 이용 제한 · 관외 이용자만 이용 예정 1일 전까지 예약"
+        },
+        "fee": {
+          "label": "유료",
+          "detail": "18홀 기준 정읍시민 1회 3,000원/월 20,000원/연 80,000원, 타지역민 1회 10,000원(정읍사랑상품권 3,000원 환급 가능)"
+        },
+        "size": {
+          "label": "36홀",
+          "detail": "총 36홀"
+        }
+      },
+      "discount_badge": null,
+      "senior_discount_badge_raw": "미확인",
+      "notice_banner": "정읍시민은 예약 없이 이용 · 관외 이용자만 이용 예정 1일 전까지 예약",
+      "reservation_type": "혼합",
+      "out_of_town_access": "제한",
+      "holes": 36,
+      "fee_summary": "18홀 기준 정읍시민 1회 3,000원/월 20,000원/연 80,000원, 타지역민 1회 10,000원(정읍사랑상품권 3,000원 환급 가능)",
+      "closed_days": "매주 월요일, 추석 휴관, 폭염·호우 등 재난 시 일시정지·휴장",
+      "checked_date": "2026-12-31",
+      "verified_at": "2026-12-31",
+      "verified_method": "PG-H4 후보 병합 (2026-12-31 공식 출처 확인본)",
+      "official_sources": [
+        {
+          "name": "공식 안내 페이지",
+          "url": "https://spt.jeongeup.go.kr/fmcs/13",
+          "page_updated": null
+        }
+      ],
+      "sections": [
+        {
+          "id": "hours",
+          "heading": "정기 휴장일",
+          "paragraphs": [
+            "매주 월요일, 추석 휴관, 폭염·호우 등 재난 시 일시정지·휴장"
+          ]
+        },
+        {
+          "id": "reservation",
+          "heading": "예약·관외 이용",
+          "bullets": [
+            "예약 방식 — 혼합",
+            "관외(타지역) 이용 — 제한 · 관외 이용자만 이용 예정 1일 전까지 예약"
+          ]
+        },
+        {
+          "id": "fees",
+          "heading": "이용요금",
+          "paragraphs": [
+            "18홀 기준 정읍시민 1회 3,000원/월 20,000원/연 80,000원, 타지역민 1회 10,000원(정읍사랑상품권 3,000원 환급 가능)"
+          ]
+        },
+        {
+          "id": "facility",
+          "heading": "시설·규모",
+          "bullets": [
+            "홀 수 — 총 36홀"
+          ]
+        },
+        {
+          "id": "before-visit",
+          "heading": "방문 전 확인",
+          "paragraphs": [
+            "요금·예약·휴장일은 운영기관 사정으로 바뀔 수 있습니다. 방문 전 아래 공식 출처에서 최신 안내를 확인하세요."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gyeongbuk-gyeongju-parkgolf-2",
+      "status": "VERIFIED",
+      "batch": "H4-candidate-50",
+      "source_batch": "batch-6-extra",
+      "region": "gyeongbuk",
+      "slug": "gyeongbuk-gyeongju-parkgolf-2",
+      "name": "경주파크골프장 2구장",
+      "summary": {
+        "reservation": {
+          "label": "온라인·현장 혼합",
+          "detail": "온라인·현장 혼합 운영"
+        },
+        "nonresident": {
+          "label": "제한",
+          "detail": "관외(타지역) 이용 제한 · 경주시민 외는 인터넷 예약 후 현장 카드결제"
+        },
+        "fee": {
+          "label": "유료",
+          "detail": "1인 1회 4시간 18홀 기준 경주시민 일일 6,000원/연간 120,000원, 경주시민 외 10,000원, 국가유공자·장애인·65세 이상 등 50% 감면"
+        },
+        "size": {
+          "label": "18홀",
+          "detail": "총 18홀"
+        }
+      },
+      "discount_badge": "65세 이상 등 50% 감면",
+      "senior_discount_badge_raw": "50%할인",
+      "notice_banner": "연회원·일일 이용 고객은 현장 선착순 · 경주시민 외는 인터넷 예약 후 현장 카드결제",
+      "reservation_type": "혼합",
+      "out_of_town_access": "제한",
+      "holes": 18,
+      "fee_summary": "1인 1회 4시간 18홀 기준 경주시민 일일 6,000원/연간 120,000원, 경주시민 외 10,000원, 국가유공자·장애인·65세 이상 등 50% 감면",
+      "closed_days": "매주 월요일, 설·추석 당일, 3~4월 잔디보호기간, 시설관리상 지장 있는 경우 휴장",
+      "checked_date": "2026-12-31",
+      "verified_at": "2026-12-31",
+      "verified_method": "PG-H4 후보 병합 (2026-12-31 공식 출처 확인본)",
+      "official_sources": [
+        {
+          "name": "공식 안내 페이지",
+          "url": "https://www.gyeongju.go.kr/reserve/exp_facilities/facility_view.jsp?mem_id=B0000042&item_id=E0000010",
+          "page_updated": null
+        }
+      ],
+      "sections": [
+        {
+          "id": "hours",
+          "heading": "정기 휴장일",
+          "paragraphs": [
+            "매주 월요일, 설·추석 당일, 3~4월 잔디보호기간, 시설관리상 지장 있는 경우 휴장"
+          ]
+        },
+        {
+          "id": "reservation",
+          "heading": "예약·관외 이용",
+          "bullets": [
+            "예약 방식 — 혼합",
+            "관외(타지역) 이용 — 제한 · 경주시민 외는 인터넷 예약 후 현장 카드결제"
+          ]
+        },
+        {
+          "id": "fees",
+          "heading": "이용요금",
+          "paragraphs": [
+            "1인 1회 4시간 18홀 기준 경주시민 일일 6,000원/연간 120,000원, 경주시민 외 10,000원, 국가유공자·장애인·65세 이상 등 50% 감면"
+          ],
+          "bullets": [
+            "할인 — 65세 이상 등 50% 감면"
+          ]
+        },
+        {
+          "id": "facility",
+          "heading": "시설·규모",
+          "bullets": [
+            "홀 수 — 총 18홀"
+          ]
+        },
+        {
+          "id": "before-visit",
+          "heading": "방문 전 확인",
+          "paragraphs": [
+            "요금·예약·휴장일은 운영기관 사정으로 바뀔 수 있습니다. 방문 전 아래 공식 출처에서 최신 안내를 확인하세요."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gyeongnam-miryang-sanoe-parkgolf",
+      "status": "VERIFIED",
+      "batch": "H4-candidate-50",
+      "source_batch": "batch-6-extra",
+      "region": "gyeongnam",
+      "slug": "gyeongnam-miryang-sanoe-parkgolf",
+      "name": "밀양 산외파크골프장",
+      "summary": {
+        "reservation": {
+          "label": "온라인 예약",
+          "detail": "온라인 예약제"
+        },
+        "nonresident": {
+          "label": "제한",
+          "detail": "관외(타지역) 이용 제한 · 타지역 이용자는 일 60명 이내 사전예약(전월 넷째주 금요일 09:00부터, 당일예약 불가)"
+        },
+        "fee": {
+          "label": "유료",
+          "detail": "1인 1회 3시간 내 연회원 50,000원, 비회원 1,000원, 타지역이용자 5,000원"
+        },
+        "size": {
+          "label": "9홀",
+          "detail": "총 9홀"
+        }
+      },
+      "discount_badge": null,
+      "senior_discount_badge_raw": "미확인",
+      "notice_banner": "타지역 이용자는 일 60명 이내 사전예약(전월 넷째주 금요일 09:00부터, 당일예약 불가)",
+      "reservation_type": "온라인",
+      "out_of_town_access": "제한",
+      "holes": 9,
+      "fee_summary": "1인 1회 3시간 내 연회원 50,000원, 비회원 1,000원, 타지역이용자 5,000원",
+      "closed_days": "매주 월요일, 설연휴 2일, 추석연휴 2일 휴장 (명절 휴무는 여건에 따라 조정·단축 가능)",
+      "checked_date": "2026-12-31",
+      "verified_at": "2026-12-31",
+      "verified_method": "PG-H4 후보 병합 (2026-12-31 공식 출처 확인본)",
+      "official_sources": [
+        {
+          "name": "공식 안내 페이지",
+          "url": "https://yeyak.miryang.go.kr/yeyak/00001/00044/00253.web",
+          "page_updated": null
+        },
+        {
+          "name": "추가 근거 자료",
+          "url": "https://myfmc.or.kr/sub/02_23_02.php",
+          "page_updated": null
+        }
+      ],
+      "sections": [
+        {
+          "id": "hours",
+          "heading": "정기 휴장일",
+          "paragraphs": [
+            "매주 월요일, 설연휴 2일, 추석연휴 2일 휴장 (명절 휴무는 여건에 따라 조정·단축 가능)"
+          ]
+        },
+        {
+          "id": "reservation",
+          "heading": "예약·관외 이용",
+          "bullets": [
+            "예약 방식 — 온라인",
+            "관외(타지역) 이용 — 제한 · 타지역 이용자는 일 60명 이내 사전예약(전월 넷째주 금요일 09:00부터, 당일예약 불가)"
+          ]
+        },
+        {
+          "id": "fees",
+          "heading": "이용요금",
+          "paragraphs": [
+            "1인 1회 3시간 내 연회원 50,000원, 비회원 1,000원, 타지역이용자 5,000원"
+          ]
+        },
+        {
+          "id": "facility",
+          "heading": "시설·규모",
+          "bullets": [
+            "홀 수 — 총 9홀"
+          ]
+        },
+        {
+          "id": "before-visit",
+          "heading": "방문 전 확인",
+          "paragraphs": [
+            "요금·예약·휴장일은 운영기관 사정으로 바뀔 수 있습니다. 방문 전 아래 공식 출처에서 최신 안내를 확인하세요."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "daegu-dalseong-jincheoncheon-parkgolf",
+      "status": "VERIFIED",
+      "batch": "H4-candidate-50",
+      "source_batch": "batch-6-extra",
+      "region": "daegu",
+      "slug": "daegu-dalseong-jincheoncheon-parkgolf",
+      "name": "대구 달성 진천천 파크골프장",
+      "summary": {
+        "reservation": {
+          "label": "현장 선착순",
+          "detail": "현장 선착순 입장"
+        },
+        "nonresident": {
+          "label": "제한",
+          "detail": "관외(타지역) 이용 제한 · 달성군민 외 출생연도 끝자리 기준 홀짝제"
+        },
+        "fee": {
+          "label": "무료",
+          "detail": "무료"
+        },
+        "size": {
+          "label": "18홀",
+          "detail": "총 18홀"
+        }
+      },
+      "discount_badge": null,
+      "senior_discount_badge_raw": "무료",
+      "notice_banner": "달성군민 외 출생연도 끝자리 기준 홀짝제 운영",
+      "reservation_type": "선착순",
+      "out_of_town_access": "제한",
+      "holes": 18,
+      "fee_summary": "무료",
+      "closed_days": "매주 월요일 휴장 (2026년 7월 13일부터 구장별 분산 휴무제, 화원 진천천은 월요일), 우천·강설 시 탄력운영",
+      "checked_date": "2026-12-31",
+      "verified_at": "2026-12-31",
+      "verified_method": "PG-H4 후보 병합 (2026-12-31 공식 출처 확인본)",
+      "official_sources": [
+        {
+          "name": "공식 안내 페이지",
+          "url": "https://parkgolf.dssiseol.or.kr/index.do?menu_id=00007496",
+          "page_updated": null
+        },
+        {
+          "name": "추가 근거 자료",
+          "url": "https://parkgolf.dssiseol.or.kr/index.do?menu_id=00007503",
+          "page_updated": null
+        },
+        {
+          "name": "추가 근거 자료",
+          "url": "https://www.dssiseol.or.kr/pages/sisul/page.html?mc=1391",
+          "page_updated": null
+        }
+      ],
+      "sections": [
+        {
+          "id": "hours",
+          "heading": "정기 휴장일",
+          "paragraphs": [
+            "매주 월요일 휴장 (2026년 7월 13일부터 구장별 분산 휴무제, 화원 진천천은 월요일), 우천·강설 시 탄력운영"
+          ]
+        },
+        {
+          "id": "reservation",
+          "heading": "예약·관외 이용",
+          "bullets": [
+            "예약 방식 — 선착순",
+            "관외(타지역) 이용 — 제한 · 달성군민 외 출생연도 끝자리 기준 홀짝제"
+          ]
+        },
+        {
+          "id": "fees",
+          "heading": "이용요금",
+          "paragraphs": [
+            "무료"
+          ]
+        },
+        {
+          "id": "facility",
+          "heading": "시설·규모",
+          "bullets": [
+            "홀 수 — 총 18홀"
+          ]
+        },
+        {
+          "id": "before-visit",
+          "heading": "방문 전 확인",
+          "paragraphs": [
+            "요금·예약·휴장일은 운영기관 사정으로 바뀔 수 있습니다. 방문 전 아래 공식 출처에서 최신 안내를 확인하세요."
+          ]
+        }
+      ]
     }
   ]
 }
