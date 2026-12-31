@@ -1,0 +1,715 @@
+{
+  "origin": "https://parkgolflink.kr",
+  "tested_at": "2026-12-31T08:24:29Z",
+  "results": {
+    "m360": {
+      "/": {
+        "overflow": 0,
+        "font": 17,
+        "minTouch": 44,
+        "tok": {
+          "UNKNOWN": 0,
+          "UNVERIFIED": 0,
+          "NEED_REVIEW": 0,
+          "VERIFIED_CANDIDATE": 0,
+          "null": 0
+        },
+        "footerLinks": 4,
+        "footerMail": 1,
+        "robots": "index,follow",
+        "title": "파크골프링크 — 지역별 파크골프장 4칸 요약",
+        "status": 200,
+        "errors": 0
+      },
+      "/region/seoul/": {
+        "overflow": 0,
+        "font": 17,
+        "minTouch": 44,
+        "tok": {
+          "UNKNOWN": 0,
+          "UNVERIFIED": 0,
+          "NEED_REVIEW": 0,
+          "VERIFIED_CANDIDATE": 0,
+          "null": 0
+        },
+        "footerLinks": 4,
+        "footerMail": 1,
+        "robots": "index,follow",
+        "title": "서울특별시 파크골프장 — 지역별 구장 정보 | 파크골프링크",
+        "status": 200,
+        "errors": 0
+      },
+      "/region/gyeonggi/": {
+        "overflow": 0,
+        "font": 17,
+        "minTouch": 44,
+        "tok": {
+          "UNKNOWN": 0,
+          "UNVERIFIED": 0,
+          "NEED_REVIEW": 0,
+          "VERIFIED_CANDIDATE": 0,
+          "null": 0
+        },
+        "footerLinks": 4,
+        "footerMail": 1,
+        "robots": "index,follow",
+        "title": "경기도 파크골프장 — 지역별 구장 정보 | 파크골프링크",
+        "status": 200,
+        "errors": 0
+      },
+      "/contact.html": {
+        "overflow": 0,
+        "font": 17,
+        "minTouch": 44,
+        "tok": {
+          "UNKNOWN": 0,
+          "UNVERIFIED": 0,
+          "NEED_REVIEW": 0,
+          "VERIFIED_CANDIDATE": 0,
+          "null": 0
+        },
+        "footerLinks": 4,
+        "footerMail": 1,
+        "robots": "index,follow",
+        "title": "문의 — 파크골프링크",
+        "status": 200,
+        "errors": 0
+      },
+      "/terms.html": {
+        "overflow": 0,
+        "font": 17,
+        "minTouch": 44,
+        "tok": {
+          "UNKNOWN": 0,
+          "UNVERIFIED": 0,
+          "NEED_REVIEW": 0,
+          "VERIFIED_CANDIDATE": 0,
+          "null": 0
+        },
+        "footerLinks": 4,
+        "footerMail": 1,
+        "robots": "index,follow",
+        "title": "이용약관·운영기준 — 파크골프링크",
+        "status": 200,
+        "errors": 0
+      },
+      "/about.html": {
+        "overflow": 0,
+        "font": 17,
+        "minTouch": 44,
+        "tok": {
+          "UNKNOWN": 0,
+          "UNVERIFIED": 0,
+          "NEED_REVIEW": 0,
+          "VERIFIED_CANDIDATE": 0,
+          "null": 0
+        },
+        "footerLinks": 4,
+        "footerMail": 1,
+        "robots": "index,follow",
+        "title": "소개 — 파크골프링크",
+        "status": 200,
+        "errors": 0
+      },
+      "/privacy.html": {
+        "overflow": 0,
+        "font": 17,
+        "minTouch": 44,
+        "tok": {
+          "UNKNOWN": 0,
+          "UNVERIFIED": 0,
+          "NEED_REVIEW": 0,
+          "VERIFIED_CANDIDATE": 0,
+          "null": 0
+        },
+        "footerLinks": 4,
+        "footerMail": 1,
+        "robots": "index,follow",
+        "title": "개인정보처리방침 — 파크골프링크",
+        "status": 200,
+        "errors": 0
+      },
+      "/course/seoul/seoul-dongjak-parkgolf/": {
+        "overflow": 0,
+        "font": 17,
+        "minTouch": 44,
+        "tok": {
+          "UNKNOWN": 0,
+          "UNVERIFIED": 0,
+          "NEED_REVIEW": 0,
+          "VERIFIED_CANDIDATE": 0,
+          "null": 0
+        },
+        "footerLinks": 4,
+        "footerMail": 1,
+        "robots": "index,follow",
+        "title": "동작파크골프장 — 예약·이용료·홀 수 4칸 요약 | 파크골프링크",
+        "status": 200,
+        "errors": 0
+      },
+      "/course/gangwon/gangwon-sancheoneo-parkgolf/": {
+        "overflow": 0,
+        "font": 17,
+        "minTouch": 44,
+        "tok": {
+          "UNKNOWN": 0,
+          "UNVERIFIED": 0,
+          "NEED_REVIEW": 0,
+          "VERIFIED_CANDIDATE": 0,
+          "null": 0
+        },
+        "footerLinks": 4,
+        "footerMail": 1,
+        "robots": "index,follow",
+        "title": "산천어 파크골프장 — 예약·이용료·홀 수 4칸 요약 | 파크골프링크",
+        "status": 200,
+        "errors": 0
+      },
+      "/course/gangwon/gangwon-namdaecheon-parkgolf/": {
+        "overflow": 0,
+        "font": 17,
+        "minTouch": 44,
+        "tok": {
+          "UNKNOWN": 0,
+          "UNVERIFIED": 0,
+          "NEED_REVIEW": 0,
+          "VERIFIED_CANDIDATE": 0,
+          "null": 0
+        },
+        "footerLinks": 4,
+        "footerMail": 1,
+        "robots": "index,follow",
+        "title": "남대천파크골프장 — 예약·이용료·홀 수 4칸 요약 | 파크골프링크",
+        "status": 200,
+        "errors": 0
+      },
+      "/course/gyeonggi/gyeonggi-dangjeong-parkgolf/": {
+        "overflow": 0,
+        "font": 17,
+        "minTouch": 44,
+        "tok": {
+          "UNKNOWN": 0,
+          "UNVERIFIED": 0,
+          "NEED_REVIEW": 0,
+          "VERIFIED_CANDIDATE": 0,
+          "null": 0
+        },
+        "footerLinks": 4,
+        "footerMail": 1,
+        "robots": "index,follow",
+        "title": "당정근린공원 파크골프장 — 예약·이용료·홀 수 4칸 요약 | 파크골프링크",
+        "status": 200,
+        "errors": 0
+      },
+      "/course/gyeongbuk/gyeongbuk-gumi-parkgolf/": {
+        "overflow": 0,
+        "font": 17,
+        "minTouch": 44,
+        "tok": {
+          "UNKNOWN": 0,
+          "UNVERIFIED": 0,
+          "NEED_REVIEW": 0,
+          "VERIFIED_CANDIDATE": 0,
+          "null": 0
+        },
+        "footerLinks": 4,
+        "footerMail": 1,
+        "robots": "index,follow",
+        "title": "구미파크골프장 — 예약·이용료·홀 수 4칸 요약 | 파크골프링크",
+        "status": 200,
+        "errors": 0
+      },
+      "/course/daegu/daegu-dalseong-jincheoncheon-parkgolf/": {
+        "overflow": 0,
+        "font": 17,
+        "minTouch": 44,
+        "tok": {
+          "UNKNOWN": 0,
+          "UNVERIFIED": 0,
+          "NEED_REVIEW": 0,
+          "VERIFIED_CANDIDATE": 0,
+          "null": 0
+        },
+        "footerLinks": 4,
+        "footerMail": 1,
+        "robots": "index,follow",
+        "title": "대구 달성 진천천 파크골프장 — 예약·이용료·홀 수 4칸 요약 | 파크골프링크",
+        "status": 200,
+        "errors": 0
+      }
+    },
+    "m390": {
+      "/": {
+        "overflow": 0,
+        "font": 17,
+        "minTouch": 44,
+        "tok": {
+          "UNKNOWN": 0,
+          "UNVERIFIED": 0,
+          "NEED_REVIEW": 0,
+          "VERIFIED_CANDIDATE": 0,
+          "null": 0
+        },
+        "footerLinks": 4,
+        "footerMail": 1,
+        "robots": "index,follow",
+        "title": "파크골프링크 — 지역별 파크골프장 4칸 요약",
+        "status": 200,
+        "errors": 0
+      },
+      "/region/seoul/": {
+        "overflow": 0,
+        "font": 17,
+        "minTouch": 44,
+        "tok": {
+          "UNKNOWN": 0,
+          "UNVERIFIED": 0,
+          "NEED_REVIEW": 0,
+          "VERIFIED_CANDIDATE": 0,
+          "null": 0
+        },
+        "footerLinks": 4,
+        "footerMail": 1,
+        "robots": "index,follow",
+        "title": "서울특별시 파크골프장 — 지역별 구장 정보 | 파크골프링크",
+        "status": 200,
+        "errors": 0
+      },
+      "/region/gyeonggi/": {
+        "overflow": 0,
+        "font": 17,
+        "minTouch": 44,
+        "tok": {
+          "UNKNOWN": 0,
+          "UNVERIFIED": 0,
+          "NEED_REVIEW": 0,
+          "VERIFIED_CANDIDATE": 0,
+          "null": 0
+        },
+        "footerLinks": 4,
+        "footerMail": 1,
+        "robots": "index,follow",
+        "title": "경기도 파크골프장 — 지역별 구장 정보 | 파크골프링크",
+        "status": 200,
+        "errors": 0
+      },
+      "/contact.html": {
+        "overflow": 0,
+        "font": 17,
+        "minTouch": 44,
+        "tok": {
+          "UNKNOWN": 0,
+          "UNVERIFIED": 0,
+          "NEED_REVIEW": 0,
+          "VERIFIED_CANDIDATE": 0,
+          "null": 0
+        },
+        "footerLinks": 4,
+        "footerMail": 1,
+        "robots": "index,follow",
+        "title": "문의 — 파크골프링크",
+        "status": 200,
+        "errors": 0
+      },
+      "/terms.html": {
+        "overflow": 0,
+        "font": 17,
+        "minTouch": 44,
+        "tok": {
+          "UNKNOWN": 0,
+          "UNVERIFIED": 0,
+          "NEED_REVIEW": 0,
+          "VERIFIED_CANDIDATE": 0,
+          "null": 0
+        },
+        "footerLinks": 4,
+        "footerMail": 1,
+        "robots": "index,follow",
+        "title": "이용약관·운영기준 — 파크골프링크",
+        "status": 200,
+        "errors": 0
+      },
+      "/about.html": {
+        "overflow": 0,
+        "font": 17,
+        "minTouch": 44,
+        "tok": {
+          "UNKNOWN": 0,
+          "UNVERIFIED": 0,
+          "NEED_REVIEW": 0,
+          "VERIFIED_CANDIDATE": 0,
+          "null": 0
+        },
+        "footerLinks": 4,
+        "footerMail": 1,
+        "robots": "index,follow",
+        "title": "소개 — 파크골프링크",
+        "status": 200,
+        "errors": 0
+      },
+      "/privacy.html": {
+        "overflow": 0,
+        "font": 17,
+        "minTouch": 44,
+        "tok": {
+          "UNKNOWN": 0,
+          "UNVERIFIED": 0,
+          "NEED_REVIEW": 0,
+          "VERIFIED_CANDIDATE": 0,
+          "null": 0
+        },
+        "footerLinks": 4,
+        "footerMail": 1,
+        "robots": "index,follow",
+        "title": "개인정보처리방침 — 파크골프링크",
+        "status": 200,
+        "errors": 0
+      },
+      "/course/seoul/seoul-dongjak-parkgolf/": {
+        "overflow": 0,
+        "font": 17,
+        "minTouch": 44,
+        "tok": {
+          "UNKNOWN": 0,
+          "UNVERIFIED": 0,
+          "NEED_REVIEW": 0,
+          "VERIFIED_CANDIDATE": 0,
+          "null": 0
+        },
+        "footerLinks": 4,
+        "footerMail": 1,
+        "robots": "index,follow",
+        "title": "동작파크골프장 — 예약·이용료·홀 수 4칸 요약 | 파크골프링크",
+        "status": 200,
+        "errors": 0
+      },
+      "/course/gangwon/gangwon-sancheoneo-parkgolf/": {
+        "overflow": 0,
+        "font": 17,
+        "minTouch": 44,
+        "tok": {
+          "UNKNOWN": 0,
+          "UNVERIFIED": 0,
+          "NEED_REVIEW": 0,
+          "VERIFIED_CANDIDATE": 0,
+          "null": 0
+        },
+        "footerLinks": 4,
+        "footerMail": 1,
+        "robots": "index,follow",
+        "title": "산천어 파크골프장 — 예약·이용료·홀 수 4칸 요약 | 파크골프링크",
+        "status": 200,
+        "errors": 0
+      },
+      "/course/gangwon/gangwon-namdaecheon-parkgolf/": {
+        "overflow": 0,
+        "font": 17,
+        "minTouch": 44,
+        "tok": {
+          "UNKNOWN": 0,
+          "UNVERIFIED": 0,
+          "NEED_REVIEW": 0,
+          "VERIFIED_CANDIDATE": 0,
+          "null": 0
+        },
+        "footerLinks": 4,
+        "footerMail": 1,
+        "robots": "index,follow",
+        "title": "남대천파크골프장 — 예약·이용료·홀 수 4칸 요약 | 파크골프링크",
+        "status": 200,
+        "errors": 0
+      },
+      "/course/gyeonggi/gyeonggi-dangjeong-parkgolf/": {
+        "overflow": 0,
+        "font": 17,
+        "minTouch": 44,
+        "tok": {
+          "UNKNOWN": 0,
+          "UNVERIFIED": 0,
+          "NEED_REVIEW": 0,
+          "VERIFIED_CANDIDATE": 0,
+          "null": 0
+        },
+        "footerLinks": 4,
+        "footerMail": 1,
+        "robots": "index,follow",
+        "title": "당정근린공원 파크골프장 — 예약·이용료·홀 수 4칸 요약 | 파크골프링크",
+        "status": 200,
+        "errors": 0
+      },
+      "/course/gyeongbuk/gyeongbuk-gumi-parkgolf/": {
+        "overflow": 0,
+        "font": 17,
+        "minTouch": 44,
+        "tok": {
+          "UNKNOWN": 0,
+          "UNVERIFIED": 0,
+          "NEED_REVIEW": 0,
+          "VERIFIED_CANDIDATE": 0,
+          "null": 0
+        },
+        "footerLinks": 4,
+        "footerMail": 1,
+        "robots": "index,follow",
+        "title": "구미파크골프장 — 예약·이용료·홀 수 4칸 요약 | 파크골프링크",
+        "status": 200,
+        "errors": 0
+      },
+      "/course/daegu/daegu-dalseong-jincheoncheon-parkgolf/": {
+        "overflow": 0,
+        "font": 17,
+        "minTouch": 44,
+        "tok": {
+          "UNKNOWN": 0,
+          "UNVERIFIED": 0,
+          "NEED_REVIEW": 0,
+          "VERIFIED_CANDIDATE": 0,
+          "null": 0
+        },
+        "footerLinks": 4,
+        "footerMail": 1,
+        "robots": "index,follow",
+        "title": "대구 달성 진천천 파크골프장 — 예약·이용료·홀 수 4칸 요약 | 파크골프링크",
+        "status": 200,
+        "errors": 0
+      }
+    },
+    "pc1280": {
+      "/": {
+        "overflow": 0,
+        "font": 17,
+        "minTouch": 44,
+        "tok": {
+          "UNKNOWN": 0,
+          "UNVERIFIED": 0,
+          "NEED_REVIEW": 0,
+          "VERIFIED_CANDIDATE": 0,
+          "null": 0
+        },
+        "footerLinks": 4,
+        "footerMail": 1,
+        "robots": "index,follow",
+        "title": "파크골프링크 — 지역별 파크골프장 4칸 요약",
+        "status": 200,
+        "errors": 0
+      },
+      "/region/seoul/": {
+        "overflow": 0,
+        "font": 17,
+        "minTouch": 44,
+        "tok": {
+          "UNKNOWN": 0,
+          "UNVERIFIED": 0,
+          "NEED_REVIEW": 0,
+          "VERIFIED_CANDIDATE": 0,
+          "null": 0
+        },
+        "footerLinks": 4,
+        "footerMail": 1,
+        "robots": "index,follow",
+        "title": "서울특별시 파크골프장 — 지역별 구장 정보 | 파크골프링크",
+        "status": 200,
+        "errors": 0
+      },
+      "/region/gyeonggi/": {
+        "overflow": 0,
+        "font": 17,
+        "minTouch": 44,
+        "tok": {
+          "UNKNOWN": 0,
+          "UNVERIFIED": 0,
+          "NEED_REVIEW": 0,
+          "VERIFIED_CANDIDATE": 0,
+          "null": 0
+        },
+        "footerLinks": 4,
+        "footerMail": 1,
+        "robots": "index,follow",
+        "title": "경기도 파크골프장 — 지역별 구장 정보 | 파크골프링크",
+        "status": 200,
+        "errors": 0
+      },
+      "/contact.html": {
+        "overflow": 0,
+        "font": 17,
+        "minTouch": 44,
+        "tok": {
+          "UNKNOWN": 0,
+          "UNVERIFIED": 0,
+          "NEED_REVIEW": 0,
+          "VERIFIED_CANDIDATE": 0,
+          "null": 0
+        },
+        "footerLinks": 4,
+        "footerMail": 1,
+        "robots": "index,follow",
+        "title": "문의 — 파크골프링크",
+        "status": 200,
+        "errors": 0
+      },
+      "/terms.html": {
+        "overflow": 0,
+        "font": 17,
+        "minTouch": 44,
+        "tok": {
+          "UNKNOWN": 0,
+          "UNVERIFIED": 0,
+          "NEED_REVIEW": 0,
+          "VERIFIED_CANDIDATE": 0,
+          "null": 0
+        },
+        "footerLinks": 4,
+        "footerMail": 1,
+        "robots": "index,follow",
+        "title": "이용약관·운영기준 — 파크골프링크",
+        "status": 200,
+        "errors": 0
+      },
+      "/about.html": {
+        "overflow": 0,
+        "font": 17,
+        "minTouch": 44,
+        "tok": {
+          "UNKNOWN": 0,
+          "UNVERIFIED": 0,
+          "NEED_REVIEW": 0,
+          "VERIFIED_CANDIDATE": 0,
+          "null": 0
+        },
+        "footerLinks": 4,
+        "footerMail": 1,
+        "robots": "index,follow",
+        "title": "소개 — 파크골프링크",
+        "status": 200,
+        "errors": 0
+      },
+      "/privacy.html": {
+        "overflow": 0,
+        "font": 17,
+        "minTouch": 44,
+        "tok": {
+          "UNKNOWN": 0,
+          "UNVERIFIED": 0,
+          "NEED_REVIEW": 0,
+          "VERIFIED_CANDIDATE": 0,
+          "null": 0
+        },
+        "footerLinks": 4,
+        "footerMail": 1,
+        "robots": "index,follow",
+        "title": "개인정보처리방침 — 파크골프링크",
+        "status": 200,
+        "errors": 0
+      },
+      "/course/seoul/seoul-dongjak-parkgolf/": {
+        "overflow": 0,
+        "font": 17,
+        "minTouch": 44,
+        "tok": {
+          "UNKNOWN": 0,
+          "UNVERIFIED": 0,
+          "NEED_REVIEW": 0,
+          "VERIFIED_CANDIDATE": 0,
+          "null": 0
+        },
+        "footerLinks": 4,
+        "footerMail": 1,
+        "robots": "index,follow",
+        "title": "동작파크골프장 — 예약·이용료·홀 수 4칸 요약 | 파크골프링크",
+        "status": 200,
+        "errors": 0
+      },
+      "/course/gangwon/gangwon-sancheoneo-parkgolf/": {
+        "overflow": 0,
+        "font": 17,
+        "minTouch": 44,
+        "tok": {
+          "UNKNOWN": 0,
+          "UNVERIFIED": 0,
+          "NEED_REVIEW": 0,
+          "VERIFIED_CANDIDATE": 0,
+          "null": 0
+        },
+        "footerLinks": 4,
+        "footerMail": 1,
+        "robots": "index,follow",
+        "title": "산천어 파크골프장 — 예약·이용료·홀 수 4칸 요약 | 파크골프링크",
+        "status": 200,
+        "errors": 0
+      },
+      "/course/gangwon/gangwon-namdaecheon-parkgolf/": {
+        "overflow": 0,
+        "font": 17,
+        "minTouch": 44,
+        "tok": {
+          "UNKNOWN": 0,
+          "UNVERIFIED": 0,
+          "NEED_REVIEW": 0,
+          "VERIFIED_CANDIDATE": 0,
+          "null": 0
+        },
+        "footerLinks": 4,
+        "footerMail": 1,
+        "robots": "index,follow",
+        "title": "남대천파크골프장 — 예약·이용료·홀 수 4칸 요약 | 파크골프링크",
+        "status": 200,
+        "errors": 0
+      },
+      "/course/gyeonggi/gyeonggi-dangjeong-parkgolf/": {
+        "overflow": 0,
+        "font": 17,
+        "minTouch": 44,
+        "tok": {
+          "UNKNOWN": 0,
+          "UNVERIFIED": 0,
+          "NEED_REVIEW": 0,
+          "VERIFIED_CANDIDATE": 0,
+          "null": 0
+        },
+        "footerLinks": 4,
+        "footerMail": 1,
+        "robots": "index,follow",
+        "title": "당정근린공원 파크골프장 — 예약·이용료·홀 수 4칸 요약 | 파크골프링크",
+        "status": 200,
+        "errors": 0
+      },
+      "/course/gyeongbuk/gyeongbuk-gumi-parkgolf/": {
+        "overflow": 0,
+        "font": 17,
+        "minTouch": 44,
+        "tok": {
+          "UNKNOWN": 0,
+          "UNVERIFIED": 0,
+          "NEED_REVIEW": 0,
+          "VERIFIED_CANDIDATE": 0,
+          "null": 0
+        },
+        "footerLinks": 4,
+        "footerMail": 1,
+        "robots": "index,follow",
+        "title": "구미파크골프장 — 예약·이용료·홀 수 4칸 요약 | 파크골프링크",
+        "status": 200,
+        "errors": 0
+      },
+      "/course/daegu/daegu-dalseong-jincheoncheon-parkgolf/": {
+        "overflow": 0,
+        "font": 17,
+        "minTouch": 44,
+        "tok": {
+          "UNKNOWN": 0,
+          "UNVERIFIED": 0,
+          "NEED_REVIEW": 0,
+          "VERIFIED_CANDIDATE": 0,
+          "null": 0
+        },
+        "footerLinks": 4,
+        "footerMail": 1,
+        "robots": "index,follow",
+        "title": "대구 달성 진천천 파크골프장 — 예약·이용료·홀 수 4칸 요약 | 파크골프링크",
+        "status": 200,
+        "errors": 0
+      }
+    }
+  },
+  "failures": 0
+}

@@ -233,6 +233,16 @@ python3 scripts/qa_playwright.py
 - `/workspace/downloads/parkgolf_h4_20261231/h4-m360-new-course.png` — H4 신규 구장 상세: 강원 화천 산천어 파크골프장 (확인 못 한 칸 `미확인` 표시)
 - `/workspace/downloads/parkgolf_h4_20261231/h4-m360-contact.png` — 보강된 문의 페이지 (문의 이메일·유형·처리 기준 시간)
 
+### 라이브 검증 (2026-12-31, H4, `https://parkgolflink.kr/`)
+
+- 배포: `main` `cc637a8` · `gh-pages` `942f990`(dist subtree split) · GitHub Pages build `status: built`(commit `942f990`)
+- `sitemap.xml` HTTP 200 · URL **89개 전수**: HTTP 200 **89/89**, `<meta name="robots" content="index,follow">` **89/89**, `noindex` **0**, 금지어(1음절) **0**
+- `google86024c57f47f9ef7.html` HTTP 200 · `/` Naver 메타 태그(`cf4bddd1b76cc050431feb8ba6c700106ee00766`) 유지 · `robots.txt` HTTP 200(`Allow: /` + `Sitemap: https://parkgolflink.kr/sitemap.xml`) · `CNAME` = `parkgolflink.kr` · 주요 에셋 200
+- 보이는 글자 전수 스캔(89 URL): `UNKNOWN` **0** · `UNVERIFIED` **0** · `NEED_REVIEW` **0** · `VERIFIED_CANDIDATE` **0** · `null` **0**
+- 의도된 한글 표기: `미확인` **275건 / 80 URL**(구장 상세 50곳 177건, 홈 43건, 지역 11곳 35건, 가이드 15편 15건, 소개 3건, 문의 1건, 약관 1건) · `확인 필요` **90건 / 20 URL**(확인 못 한 항목이 있는 신규 구장 20곳의 상세 페이지)
+- 라이브 Playwright 스팟 검사: 대표 13경로(홈·서울/경기 지역·문의·약관·소개·개인정보·신규 구장 6곳) × 3뷰포트 = **39건, 0건 실패** (overflow 0px · 17px · 44px · 기술토큰 0 · 푸터 링크 4 + 문의 이메일 1 · console error 0)
+- 상세: `qa/live_verify_h4_20261231.json`, `qa/live_playwright_spot_h4_20261231.json`, 스캔 리포트 `/workspace/downloads/parkgolf_h4_20261231/live_scan_report_h4_20261231.md`
+
 ## Phase 2로 넘어가기 전 체크리스트
 
 - [x] GitHub Pages 연결: `whiskyworld-kr/parkgolflink.kr` (public, 저장소 이름에 점 포함) · `gh-pages` 브랜치 루트 · CNAME `parkgolflink.kr`
