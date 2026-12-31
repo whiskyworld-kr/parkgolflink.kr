@@ -1,0 +1,291 @@
+{
+  "generated_at": "2027-01-01T07:12:12+0900",
+  "cb": "1798755132",
+  "main_sha": "7ec2081",
+  "gh_pages_sha": "3f6d24d",
+  "prev_gh_pages": "38460a2",
+  "fails": [],
+  "sitemap": {
+    "http": 200,
+    "urls": 93
+  },
+  "all_urls": {
+    "ok200": 93,
+    "index_follow": 93,
+    "noindex": 0,
+    "banned": 0,
+    "mihwakin": 0,
+    "check_need_total": 39,
+    "phone_check": 39,
+    "tech_tokens": 0,
+    "geomdung": 0,
+    "policy_same_as_dist": 4,
+    "policy_bad": [],
+    "non_policy_same_as_dist": 89,
+    "non_policy_bad": [],
+    "non_policy_same_as_prev": 89,
+    "non_policy_changed_since_prev": [],
+    "bad": []
+  },
+  "policy": {
+    "/about.html": {
+      "h1": "파크골프링크 소개",
+      "old_hits_raw": {},
+      "old_hits_visible": {},
+      "new_visible": {
+        "잘못된 정보가 있으면 알려 주세요": 1,
+        "운영기관 안내를 확인한 뒤 바로 고치겠습니다": 1,
+        "계속 다듬어 가겠습니다": 1
+      },
+      "new_raw": {
+        ">문의하기</a>": 2
+      },
+      "new_missing": [],
+      "legal_visible": {
+        "파크골프링크가 하지 않는 일": 1,
+        "실제 예약과 이용은 각 구장의 운영기관 안내에 따라 주세요": 1
+      },
+      "legal_raw": {},
+      "legal_missing": [],
+      "common_visible": {
+        "© 2026 파크골프링크": 1,
+        "독립 정보 사이트입니다": 1,
+        "gentlemcw@gmail.com": 1
+      },
+      "common_raw": {
+        ">문의하기</a>": 2,
+        "class=\"footer-mail\" href=\"mailto:gentlemcw@gmail.com\"": 1
+      },
+      "common_missing": [],
+      "mailto_count": 1,
+      "email_btn": false,
+      "email_text": true,
+      "ok": true
+    },
+    "/contact.html": {
+      "h1": "문의하기",
+      "old_hits_raw": {},
+      "old_hits_visible": {},
+      "new_visible": {
+        "확인하고 고치겠습니다": 1,
+        "받은 순서대로 확인하고 답장드립니다": 1,
+        "타지역 주민 이용 여부": 1,
+        "운영기관 안내 페이지 주소": 1,
+        "답장을 드리는 데에만 사용합니다": 1
+      },
+      "new_raw": {},
+      "new_missing": [],
+      "legal_visible": {
+        "gentlemcw@gmail.com": 1,
+        "이메일 보내기": 1,
+        "[파크골프링크 문의]": 1,
+        "예약과 이용 문의는 해당 구장의 운영기관에 직접 문의해 주세요": 1
+      },
+      "legal_raw": {
+        "mailto:gentlemcw@gmail.com": 3,
+        "mailto:gentlemcw@gmail.com?subject=%5B파크골프링크%20문의%5D": 1
+      },
+      "legal_missing": [],
+      "common_visible": {
+        "© 2026 파크골프링크": 1,
+        "독립 정보 사이트입니다": 1,
+        "gentlemcw@gmail.com": 2
+      },
+      "common_raw": {
+        ">문의하기</a>": 1,
+        "class=\"footer-mail\" href=\"mailto:gentlemcw@gmail.com\"": 1
+      },
+      "common_missing": [],
+      "mailto_count": 3,
+      "email_btn": true,
+      "email_text": true,
+      "ok": true
+    },
+    "/privacy.html": {
+      "h1": "개인정보처리방침",
+      "old_hits_raw": {},
+      "old_hits_visible": {},
+      "new_visible": {
+        "현재 파크골프링크에는": 1,
+        "뒤로 가기를 눌렀을 때 보던 자리로 돌아갈 수 있도록": 1,
+        "모으는 항목과 이유, 보관 기간": 1,
+        "시행일 2026-12-31": 1,
+        "제3자에게 제공하지 않습니다": 1
+      },
+      "new_raw": {
+        ">문의하기</a>": 3
+      },
+      "new_missing": [],
+      "legal_visible": {
+        "제3자에게 제공하지 않습니다": 1,
+        "광고·통계 도구: 사용하지 않음": 1,
+        "쿠키: 사용하지 않음": 1,
+        "시행일 2026-12-31": 1
+      },
+      "legal_raw": {},
+      "legal_missing": [],
+      "common_visible": {
+        "© 2026 파크골프링크": 1,
+        "독립 정보 사이트입니다": 1,
+        "gentlemcw@gmail.com": 1
+      },
+      "common_raw": {
+        ">문의하기</a>": 3,
+        "class=\"footer-mail\" href=\"mailto:gentlemcw@gmail.com\"": 1
+      },
+      "common_missing": [],
+      "mailto_count": 1,
+      "email_btn": false,
+      "email_text": true,
+      "ok": true
+    },
+    "/terms.html": {
+      "h1": "이용약관·운영기준",
+      "old_hits_raw": {},
+      "old_hits_visible": {},
+      "new_visible": {
+        "위치와 지역": 1,
+        "사실과 다르면 바로 고치겠습니다": 1,
+        "파크골프링크는 정보의 정확성을 유지하기 위해": 1,
+        "시행일 2026-12-31": 1,
+        "책임을 지지 않습니다": 1
+      },
+      "new_raw": {
+        ">문의하기</a>": 2
+      },
+      "new_missing": [],
+      "legal_visible": {
+        "책임을 지지 않습니다": 1,
+        "운영기관 안내가 우선합니다": 1,
+        "시행일: 2026-12-31": 1,
+        "구장 예약이나 요금 결제를 대신하지 않습니다": 1
+      },
+      "legal_raw": {},
+      "legal_missing": [],
+      "common_visible": {
+        "© 2026 파크골프링크": 1,
+        "독립 정보 사이트입니다": 1,
+        "gentlemcw@gmail.com": 1
+      },
+      "common_raw": {
+        ">문의하기</a>": 2,
+        "class=\"footer-mail\" href=\"mailto:gentlemcw@gmail.com\"": 1
+      },
+      "common_missing": [],
+      "mailto_count": 1,
+      "email_btn": false,
+      "email_text": true,
+      "ok": true
+    }
+  },
+  "fixed": {
+    "robots.txt": {
+      "http": 200,
+      "same": true,
+      "same_prev": true,
+      "sha256": "d91b490ca7254910f2767b7655869d763fa40b0eee84c3b814578ec87a732a0e"
+    },
+    "sitemap.xml": {
+      "http": 200,
+      "same": true,
+      "same_prev": true,
+      "sha256": "c5e7befddf6bcae18968ae7de27361a6f383c87fba3c3e40229ed343c9b2c7e4"
+    },
+    "google86024c57f47f9ef7.html": {
+      "http": 200,
+      "same": true,
+      "same_prev": true,
+      "sha256": "0deb59a05d8e421b9a4f2b987d4d86b52d4a708c01aaed0866a479ae63718648"
+    },
+    "CNAME": {
+      "http": 200,
+      "same": true,
+      "same_prev": true,
+      "sha256": "16cf886ca414cd5a7fd35cba2b43c2a43245bc4598710e120f10c61aa5f4ee0f"
+    },
+    ".nojekyll": {
+      "http": 200,
+      "same": true,
+      "same_prev": true,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  "playwright": {
+    "console_errors": [],
+    "page_errors": [],
+    "http_ge_400": [],
+    "shots": {
+      "policy-about-m360.png": "/workspace/downloads/parkgolf_policy_20270101/policy-about-m360.png",
+      "policy-contact-m360.png": "/workspace/downloads/parkgolf_policy_20270101/policy-contact-m360.png"
+    },
+    "pages": {
+      "/about.html": {
+        "status": 200,
+        "metrics": {
+          "overflowPx": 0,
+          "h1Visible": true,
+          "h1": "파크골프링크 소개",
+          "chips": [],
+          "emailText": true,
+          "btn": null,
+          "mailLinks": [
+            {
+              "text": "gentlemcw@gmail.com",
+              "href": "mailto:gentlemcw@gmail.com",
+              "top": 1975,
+              "bottom": 2019,
+              "height": 44,
+              "aboveFold": false
+            }
+          ],
+          "bodyFont": 17
+        }
+      },
+      "/contact.html": {
+        "status": 200,
+        "metrics": {
+          "overflowPx": 0,
+          "h1Visible": true,
+          "h1": "문의하기",
+          "chips": [],
+          "emailText": true,
+          "btn": {
+            "text": "이메일 보내기",
+            "top": 523,
+            "bottom": 573,
+            "height": 50,
+            "aboveFold": true
+          },
+          "mailLinks": [
+            {
+              "text": "gentlemcw@gmail.com",
+              "href": "mailto:gentlemcw@gmail.com",
+              "top": 467,
+              "bottom": 511,
+              "height": 44,
+              "aboveFold": true
+            },
+            {
+              "text": "이메일 보내기",
+              "href": "mailto:gentlemcw@gmail.com?subject=%5B파크골프링크%20문의%5D",
+              "top": 523,
+              "bottom": 573,
+              "height": 50,
+              "aboveFold": true
+            },
+            {
+              "text": "gentlemcw@gmail.com",
+              "href": "mailto:gentlemcw@gmail.com",
+              "top": 1786,
+              "bottom": 1830,
+              "height": 44,
+              "aboveFold": false
+            }
+          ],
+          "bodyFont": 17
+        }
+      }
+    }
+  },
+  "pass": true
+}
