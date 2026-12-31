@@ -1,0 +1,100 @@
+{
+  "generated_at": "2027-01-01T05:15:22+0900",
+  "cb": "1798748122",
+  "fails": [],
+  "sitemap": {
+    "http": 200,
+    "urls": 93
+  },
+  "all_urls": {
+    "ok200": 93,
+    "new": 93,
+    "old": 0,
+    "bad": []
+  },
+  "spots": {
+    "/": {
+      "http": 200,
+      "footer_links": [
+        "소개",
+        "문의하기",
+        "개인정보처리방침",
+        "이용약관·운영기준"
+      ],
+      "new": 1,
+      "old": 0,
+      "mailto": 1
+    },
+    "/guide/": {
+      "http": 200,
+      "footer_links": [
+        "소개",
+        "문의하기",
+        "개인정보처리방침",
+        "이용약관·운영기준"
+      ],
+      "new": 1,
+      "old": 0,
+      "mailto": 1
+    },
+    "/contact.html": {
+      "http": 200,
+      "footer_links": [
+        "소개",
+        "문의하기",
+        "개인정보처리방침",
+        "이용약관·운영기준"
+      ],
+      "new": 1,
+      "old": 0,
+      "mailto": 1
+    },
+    "/course/gyeonggi/gyeonggi-dangjeong-parkgolf/": {
+      "http": 200,
+      "footer_links": [
+        "소개",
+        "문의하기",
+        "개인정보처리방침",
+        "이용약관·운영기준"
+      ],
+      "new": 1,
+      "old": 0,
+      "mailto": 1,
+      "hwatokto": 3,
+      "hwatokto_visible_text": true
+    }
+  },
+  "fixed": {
+    "robots.txt": {
+      "http": 200,
+      "local_sha256": "d91b490ca7254910f2767b7655869d763fa40b0eee84c3b814578ec87a732a0e",
+      "live_sha256": "d91b490ca7254910f2767b7655869d763fa40b0eee84c3b814578ec87a732a0e",
+      "same": true
+    },
+    "sitemap.xml": {
+      "http": 200,
+      "local_sha256": "c5e7befddf6bcae18968ae7de27361a6f383c87fba3c3e40229ed343c9b2c7e4",
+      "live_sha256": "c5e7befddf6bcae18968ae7de27361a6f383c87fba3c3e40229ed343c9b2c7e4",
+      "same": true
+    },
+    "google86024c57f47f9ef7.html": {
+      "http": 200,
+      "local_sha256": "0deb59a05d8e421b9a4f2b987d4d86b52d4a708c01aaed0866a479ae63718648",
+      "live_sha256": "0deb59a05d8e421b9a4f2b987d4d86b52d4a708c01aaed0866a479ae63718648",
+      "same": true
+    },
+    "CNAME": {
+      "http": 200,
+      "local_sha256": "16cf886ca414cd5a7fd35cba2b43c2a43245bc4598710e120f10c61aa5f4ee0f",
+      "live_sha256": "16cf886ca414cd5a7fd35cba2b43c2a43245bc4598710e120f10c61aa5f4ee0f",
+      "same": true
+    },
+    ".nojekyll": {
+      "http": 200,
+      "local_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "live_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "same": true
+    }
+  },
+  "pass": true
+}
