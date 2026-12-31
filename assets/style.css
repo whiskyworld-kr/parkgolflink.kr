@@ -1498,6 +1498,23 @@ tbody td:first-child {
   line-height: 1.6;
 }
 
+.footer-note .footer-mail {
+  display: inline-flex;
+  align-items: center;
+  min-height: var(--tap);
+  min-width: var(--tap);
+  padding: 0 2px;
+  color: var(--ink-soft);
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  overflow-wrap: anywhere;
+}
+
+.footer-note .footer-mail:hover {
+  color: var(--ink);
+}
+
 /* ───────────────────────── Larger screens ───────────────────────── */
 @media (min-width: 760px) {
   .hero__actions .btn {
