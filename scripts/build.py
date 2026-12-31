@@ -157,6 +157,15 @@ THEMES = [
     },
 ]
 
+# PG-AI-COPYFIX-20270101 home 카피 — 홈 테마 타일 설명은 제목을 되풀이하지 않고 사람 말로 쓴다.
+# (/region/ 타일은 기존 설명을 그대로 두므로 home 렌더에만 넘긴다.)
+HOME_THEME_DESCS = {
+    "free": "돈 내지 않고 칠 수 있는 곳",
+    "non-resident": "타지역 주민도 갈 수 있는 곳",
+    "online-reservation": "집에서 미리 예약할 수 있는 곳",
+    "open-monday": "월요일에도 여는 곳",
+}
+
 THEME_DATA_NOTE = (
     "이 목록은 2026-12-31 기준 지자체·운영기관 공식 안내로 확인된 내용만 담았습니다. "
     "공식 안내가 바뀌면 실제 운영과 다를 수 있으니 방문 전 구장 페이지의 공식 출처와 전화로 확인하세요."
@@ -565,14 +574,15 @@ def finder_empty_html() -> str:
     )
 
 
-def theme_tiles_html(theme_counts: dict) -> str:
+def theme_tiles_html(theme_counts: dict, descs: dict | None = None) -> str:
     rows = []
     for t in THEMES:
         n = theme_counts.get(t["slug"], 0)
+        desc = (descs or {}).get(t["slug"], t["desc"])
         rows.append(
             f'<li><a class="theme-tile" href="/theme/{e(t["slug"])}/">'
             f'<span class="theme-tile__title">{e(t["title"])}</span>'
-            f'<span class="theme-tile__desc">{e(t["desc"])}</span>'
+            f'<span class="theme-tile__desc">{e(desc)}</span>'
             f'<span class="theme-tile__count">{n}곳</span></a></li>'
         )
     return '<ul class="theme-grid" aria-label="테마별 구장">\n' + "\n".join(rows) + "\n</ul>"
@@ -1081,7 +1091,7 @@ def build() -> dict:
             STAT_COURSES=str(len(verified)),
             STAT_REGIONS=str(len(regions)),
             STAT_GUIDES=str(len(guides)),
-            THEME_TILES=theme_tiles_html(theme_counts),
+            THEME_TILES=theme_tiles_html(theme_counts, HOME_THEME_DESCS),
             COURSE_FINDER=finder_html(len(verified)),
             VERIFIED_COURSES=course_cards_html(verified, region_by_code),
             FINDER_EMPTY=finder_empty_html(),
