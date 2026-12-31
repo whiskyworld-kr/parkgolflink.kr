@@ -1,5 +1,5 @@
 {
-  "base_url": "http://127.0.0.1:36187",
+  "base_url": "http://127.0.0.1:56819",
   "pages": [
     "/about.html",
     "/contact.html",
@@ -72,8 +72,8 @@
               "className": "footer-mail",
               "height": 44,
               "width": 147.78,
-              "top": 1946.44,
-              "bottom": 1990.44,
+              "top": 1976.19,
+              "bottom": 2020.19,
               "fontSize": 13,
               "aboveFold": false
             }
@@ -110,8 +110,8 @@
               "className": "",
               "height": 44,
               "width": 212.83,
-              "top": 497.08,
-              "bottom": 541.08,
+              "top": 468.2,
+              "bottom": 512.2,
               "fontSize": 22,
               "aboveFold": true
             },
@@ -121,8 +121,8 @@
               "className": "btn contact-card__btn",
               "height": 50,
               "width": 290,
-              "top": 553.08,
-              "bottom": 603.08,
+              "top": 524.2,
+              "bottom": 574.2,
               "fontSize": 17,
               "aboveFold": true
             },
@@ -132,8 +132,8 @@
               "className": "footer-mail",
               "height": 44,
               "width": 147.78,
-              "top": 1786.39,
-              "bottom": 1830.39,
+              "top": 1787.27,
+              "bottom": 1831.27,
               "fontSize": 13,
               "aboveFold": false
             }
@@ -228,8 +228,8 @@
               "className": "footer-mail",
               "height": 44,
               "width": 147.78,
-              "top": 1867,
-              "bottom": 1911,
+              "top": 1896.75,
+              "bottom": 1940.75,
               "fontSize": 13,
               "aboveFold": false
             }
@@ -288,8 +288,8 @@
               "className": "footer-mail",
               "height": 44,
               "width": 147.78,
-              "top": 1736.72,
-              "bottom": 1780.72,
+              "top": 1706.97,
+              "bottom": 1750.97,
               "fontSize": 13,
               "aboveFold": false
             }
@@ -326,8 +326,8 @@
               "className": "footer-mail",
               "height": 44,
               "width": 147.78,
-              "top": 1846.16,
-              "bottom": 1890.16,
+              "top": 1875.91,
+              "bottom": 1919.91,
               "fontSize": 13,
               "aboveFold": false
             }

@@ -1272,7 +1272,7 @@ def build() -> dict:
 
     policy_pages = [
         ("/about.html", "소개 — 파크골프링크",
-         "파크골프링크가 어떤 정보를 어떤 기준으로 확인해 안내하는지, 하지 않는 일과 함께 만드는 방법을 소개합니다.", "pages/about.html", "about"),
+         "파크골프링크가 어떤 정보를 어떤 기준으로 정리하는지, 하지 않는 일과 정보 수정 방법을 소개합니다.", "pages/about.html", "about"),
         ("/contact.html", "문의하기 — 파크골프링크",
          "구장 정보 수정 요청, 새 구장 제보, 문의 이메일을 안내합니다.", "pages/contact.html", ""),
         ("/privacy.html", "개인정보처리방침 — 파크골프링크",

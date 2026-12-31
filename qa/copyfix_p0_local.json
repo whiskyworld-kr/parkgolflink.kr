@@ -70,7 +70,7 @@
     "course_phone_check_not_natural": []
   },
   "playwright": {
-    "base_url": "http://127.0.0.1:60273",
+    "base_url": "http://127.0.0.1:38659",
     "viewports": {
       "m360": {
         "pages": 18,
