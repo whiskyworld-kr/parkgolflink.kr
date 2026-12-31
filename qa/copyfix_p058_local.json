@@ -8,7 +8,8 @@
     "p05_table_rows": 5,
     "p05_old_title_hits": 0,
     "p06_old_period_hits": 0,
-    "p06_free_count_badge": true,
+    "p06_free_lead_count": true,
+    "p06_free_chip_new": true,
     "p06_free_cards": 15,
     "p06_free_has_dangjeong": true,
     "p06_free_new_period": true,
@@ -18,8 +19,9 @@
     "p06_dangjeong_new_fee": true,
     "p06_dangjeong_huic_source": true,
     "p06_dangjeong_old_period": false,
-    "p07_monday_badge": true,
-    "p07_monday_heading": true,
+    "p07_monday_lead_count": true,
+    "p07_monday_chip_new": true,
+    "p07_monday_no_old_heading": true,
     "p07_monday_cards": 7,
     "p07_monday_has_aradong_card": false,
     "p07_monday_phone_note": true,
@@ -27,7 +29,11 @@
     "p07_home_data_monday": 7,
     "p07_region_data_monday": 7,
     "p07_aradong_data_monday_0": true,
-    "p07_monday_null_note": true,
+    "p07_monday_partial_note": true,
+    "theme_old_notes_hits": {},
+    "theme_lead_counts_ok": true,
+    "theme_chips_ok": true,
+    "theme_caution_once": true,
     "p08_verified_done_hits": 0,
     "p08_reservation_sources": 3,
     "p08_winter_sources": 6,
@@ -49,7 +55,7 @@
     "tech_token_hits": 0
   },
   "playwright": {
-    "base_url": "http://127.0.0.1:58867",
+    "base_url": "http://127.0.0.1:48741",
     "failures": [],
     "checks": {
       "filter_counts": {

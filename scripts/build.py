@@ -133,8 +133,7 @@ THEMES = [
         "title": "무료 파크골프장",
         "chip": "무료",
         "desc": "이용료가 무료로 공식 확인된 구장",
-        "intro": "이용료가 무료라고 공식 안내에 확인된 파크골프장을 모았습니다. 무료 여부와 이용 조건은 구장마다 다를 수 있으니 방문 전 각 구장 페이지와 공식 출처를 확인하세요.",
-        "heading": "무료로 확인된 구장",
+        "intro": "이용료가 무료인 파크골프장 {n}곳입니다. 예약 방법, 관외 이용 여부, 홀 수, 주소를 구장마다 정리했습니다.",
     },
     {
         "slug": "non-resident",
@@ -142,8 +141,7 @@ THEMES = [
         "title": "관외 이용 가능 파크골프장",
         "chip": "관외 가능",
         "desc": "관외(타지역) 주민도 이용 가능한 구장",
-        "intro": "거주 지역이 달라도 이용할 수 있다고 공식 확인된 파크골프장을 모았습니다. 관외 이용은 예약 방법과 신분증 확인 등 조건이 붙는 경우가 있습니다.",
-        "heading": "관외 이용 '가능'으로 확인된 구장",
+        "intro": "거주 지역과 상관없이 이용할 수 있는 파크골프장 {n}곳입니다. 구장마다 온라인 예약이나 신분증 확인 같은 조건이 다릅니다.",
     },
     {
         "slug": "online-reservation",
@@ -151,8 +149,7 @@ THEMES = [
         "title": "온라인 예약 가능 파크골프장",
         "chip": "온라인 예약",
         "desc": "온라인 예약·온라인 사전예약을 운영하는 구장",
-        "intro": "온라인 예약, 온라인·현장 혼합, 온라인 사전예약(추첨 포함)으로 접수한다고 공식 확인된 파크골프장을 모았습니다. 예약 전에 회원가입·관내 한정 등 조건을 확인하세요.",
-        "heading": "온라인 예약으로 확인된 구장",
+        "intro": "온라인 예약이나 온라인 사전예약(추첨 포함)으로 접수하는 파크골프장 {n}곳입니다. 회원가입, 관내 주민 한정, 시간대별 인원 제한 같은 조건이 구장마다 다릅니다.",
     },
     {
         "slug": "open-monday",
@@ -160,8 +157,7 @@ THEMES = [
         "title": "월요일 여는 파크골프장",
         "chip": "월요일 운영",
         "desc": "월요일에 정기 휴장하지 않는 구장",
-        "intro": "월요일에 문을 여는 파크골프장을 모았습니다. 공식 휴장일이 화요일·수요일이거나 정기 휴장일이 없다고 확인된 구장입니다. 공휴일·기상악화·잔디 생육기간에는 쉴 수 있습니다.",
-        "heading": "월요일 정상 운영으로 확인된 구장",
+        "intro": "월요일에 문을 여는 파크골프장 {n}곳입니다. 정기 휴장일이 화요일·수요일이거나 따로 정한 휴장일이 없는 곳입니다. 월요일이 공휴일이면 다음 날 쉬는 구장(서울 월드컵공원 등)이 있고, 겨울이나 잔디 생육기간에는 운영시간이 줄거나 쉴 수 있습니다.",
     },
 ]
 
@@ -174,17 +170,11 @@ HOME_THEME_DESCS = {
     "open-monday": "월요일에도 여는 곳",
 }
 
-THEME_DATA_NOTE = (
-    "이 목록은 2026-12-31 기준 지자체·운영기관 공식 안내로 확인된 내용만 담았습니다. "
-    "공식 안내가 바뀌면 실제 운영과 다를 수 있으니 방문 전 구장 페이지의 공식 출처와 전화로 확인하세요."
-)
-
-# PG-AI-COPYFIX-20270101 P0-7 — 월요일 운영 여부가 공지마다 엇갈려 확정하지 못한 구장.
-# 확인된 월요일 운영 목록(/theme/open-monday/)과 개수에서 빼고, 별도 '전화 확인' 안내로 보여 준다.
+# PG-AI-COPYFIX-20270101 P0-7 — 월요일 운영 여부가 공지마다 엇갈리는 구장.
+# 월요일 운영 7곳 목록과 개수에서 빼고, 별도 '방문 전 전화 확인' 안내로 보여 준다.
 MONDAY_PHONE_CHECK_NOTES = {
     "jeju-aradong-parkgolf": (
-        "제주도 파크골프장 현황표에는 주간 정기 휴장일이 없지만, 다른 공지에는 화요일 휴장으로 안내되어 "
-        "월요일 운영을 확정하지 않았습니다."
+        "제주도 파크골프장 현황표에는 주간 정기 휴장일이 없지만, 다른 공지에는 화요일 휴장으로 안내되어 있습니다."
     ),
 }
 
@@ -767,57 +757,34 @@ def note_box_html(label: str, body_html: str, tone: str = "") -> str:
 
 
 def theme_notes_html(slug: str, t_courses: list, guide_by_slug: dict, verified: list) -> str:
-    """테마 페이지 안내 상자 — 데이터 기준과 빠진 구장을 정직하게 설명한다."""
-    n = len(t_courses)
-
-    def count_where(pred) -> int:
-        return sum(1 for c in verified if pred(c))
-
+    """테마 페이지 안내 상자 — 꼭 알아야 할 사실과 예외만 한 번씩, 이용자 말로 적는다."""
     blocks: list[str] = []
     if slug == "free":
-        items = [
-            f"이용료를 '무료'로 공식 안내한 {n}곳입니다. '무료(사용료 없음)', '무료 개방'처럼 구장마다 표기는 다릅니다.",
-            "당정근린공원 파크골프장(하남)은 2027년 2월 28일까지 무료 시범 운영으로 확인되어 포함했습니다. 정식 운영은 2027년 5월 1일 예정이니 방문 전 운영기관에 문의해 주세요.",
-            "진주 송백지구(진주시민 무료·관외 5,000원), 성남시파크골프장(입장 무료·장비 대여료 별도), 순천 외서(2027년 1월 5일 개장 후 2월까지 무료·3월부터 유료 전환 예정)처럼 조건에 따라 달라지는 구장은 '유료'로 분류해 이 목록에서 뺐습니다.",
-        ]
-        body = '<ul class="note-box__list">\n' + "\n".join(f"    <li>{e(x)}</li>" for x in items) + "\n  </ul>"
-        blocks.append(note_box_html("무료 구장 기준", body, "info"))
-    elif slug == "non-resident":
-        limited = count_where(lambda c: c["summary"]["nonresident"]["label"] == "제한")
-        unknown = count_where(lambda c: c["summary"]["nonresident"]["label"] == "미확인")
-        items = [
-            f"관외(타지역) 이용이 '가능'으로 공식 확인된 {n}곳입니다.",
-            f"'제한'으로 확인된 {limited}곳(관내 주민 우선·사전예약·시간대 제한 등)과 확인되지 않은 {unknown}곳은 이 목록에서 뺐습니다.",
-            "관외 이용도 온라인 예약이나 신분증 확인이 필요한 경우가 있습니다. 각 구장 페이지의 예약 방법과 공식 출처를 함께 확인하세요.",
-        ]
-        body = '<ul class="note-box__list">\n' + "\n".join(f"    <li>{e(x)}</li>" for x in items) + "\n  </ul>"
-        blocks.append(note_box_html("관외 이용 기준", body, "info"))
-    elif slug == "online-reservation":
-        items = [
-            f"예약 방식이 '온라인 예약'·'온라인·현장 혼합'이거나 온라인 사전예약·추첨제로 운영한다고 공식 확인된 {n}곳입니다.",
-            "회원가입, 관내 주민 한정, 시간대별 인원 제한 등 조건이 구장마다 다릅니다. 예약 전에 각 구장 페이지와 공식 출처를 확인하세요.",
-            "현장 선착순·전화 예약만 운영하거나 예약 방식을 확인하지 못한 구장은 이 목록에서 뺐습니다.",
-        ]
-        body = '<ul class="note-box__list">\n' + "\n".join(f"    <li>{e(x)}</li>" for x in items) + "\n  </ul>"
-        blocks.append(note_box_html("온라인 예약 기준", body, "info"))
+        # 무료 시범 운영 기간이 정해진 구장 (당정근린공원)
+        body = (
+            "<p>당정근린공원 파크골프장(하남)은 2027년 2월 28일까지 무료 시범 운영합니다. "
+            "정식 운영은 2027년 5월 1일 예정입니다.</p>"
+        )
+        blocks.append(note_box_html("무료 시범 운영", body, "info"))
     elif slug == "open-monday":
-        # 1) 방문 전 전화 확인 — 공지가 엇갈려 확인된 목록에서 분리한 구장
+        # 1) 공지가 엇갈려 월요일 운영이 확정되지 않은 구장 — 전화 확인 안내
         phone_lis = []
         for c in verified:
             note = MONDAY_PHONE_CHECK_NOTES.get(c["slug"])
             if not note:
                 continue
             phone = (c.get("phone") or "").strip()
-            phone_txt = f" 방문 전 {phone}로 확인해 주세요." if phone else " 방문 전 운영기관에 전화로 확인해 주세요."
+            phone_txt = (
+                f" 월요일에 가려면 {phone}로 전화해 확인해 주세요."
+                if phone
+                else " 월요일에 가려면 운영기관에 전화해 확인해 주세요."
+            )
             phone_lis.append(
                 f'    <li><a class="inline-link" href="/course/{e(c["region"])}/{e(c["slug"])}/">{e(c["name"])}</a> — {e(note)}{e(phone_txt)}</li>'
             )
         if phone_lis:
-            body = (
-                '<ul class="note-box__list">\n' + "\n".join(phone_lis) + "\n  </ul>\n"
-                "  <p>공지마다 휴장일이 달라 월요일 운영을 확정할 수 없어 확인된 목록에서 뺐습니다.</p>"
-            )
-            blocks.append(note_box_html("방문 전 전화 확인 — 확인된 목록에서 제외", body, "warn"))
+            body = '<ul class="note-box__list">\n' + "\n".join(phone_lis) + "\n  </ul>"
+            blocks.append(note_box_html("방문 전 전화 확인", body, "warn"))
         # 2) 월요일 일부만 쉬는 구장 (파주 심학산·성남시)
         partial = [
             c for c in verified
@@ -825,30 +792,18 @@ def theme_notes_html(slug: str, t_courses: list, guide_by_slug: dict, verified: 
             and "월요일" in (c.get("closed_note") or "")
             and "일부" in (c.get("closed_note") or "")
         ]
-        lis = []
-        for c in partial:
-            lis.append(
-                f'    <li><a class="inline-link" href="/course/{e(c["region"])}/{e(c["slug"])}/">{e(c["name"])}</a> — {e(c["closed_note"])}</li>'
+        if partial:
+            lis = []
+            for c in partial:
+                lis.append(
+                    f'    <li><a class="inline-link" href="/course/{e(c["region"])}/{e(c["slug"])}/">{e(c["name"])}</a> — {e(c["closed_note"])}</li>'
+                )
+            cnt_txt = "두 곳" if len(partial) == 2 else f"{len(partial)}곳"
+            body = (
+                '<ul class="note-box__list">\n' + "\n".join(lis) + "\n  </ul>\n"
+                f"  <p>이 {cnt_txt}은 매주 월요일이 아니라 일부 구장이나 일부 주에만 쉽습니다.</p>"
             )
-        body = (
-            '<ul class="note-box__list">\n' + "\n".join(lis) + "\n  </ul>\n"
-            f"  <p>이 {len(partial)}곳은 '매주 월요일 휴장'이 아니라 일부 구장·일부 주만 쉬는 것으로 확인되어, 월요일 운영 여부를 단정하지 않고 이 목록에서 뺐습니다. 방문 전 전화로 확인하세요.</p>"
-        )
-        blocks.append(note_box_html("월요일 일부만 쉬는 구장 (이 목록에서 제외)", body, ""))
-        # 3) 기준 안내
-        partial_slugs = {c["slug"] for c in partial}
-        null_n = count_where(
-            lambda c: c.get("open_monday") is None
-            and c["slug"] not in partial_slugs
-            and c["slug"] not in MONDAY_PHONE_CHECK_NOTES
-        )
-        items = [
-            f"공식 휴장일이 화요일·수요일이거나 정기 휴장일이 없다고 확인된 {n}곳입니다.",
-            "월요일이 공휴일이면 다음 날 쉬는 구장(예: 서울 월드컵공원)이 있고, 공휴일·기상악화·잔디 생육기간(3~4월 등)·동절기에는 쉬거나 운영시간이 줄 수 있습니다.",
-            f"공식 자료에 정기 휴장일이 없어 월요일 운영을 확인하지 못한 구장 {null_n}곳도 이 목록에서 뺐습니다.",
-        ]
-        body = '<ul class="note-box__list">\n' + "\n".join(f"    <li>{e(x)}</li>" for x in items) + "\n  </ul>"
-        blocks.append(note_box_html("월요일 운영 기준", body, "info"))
+            blocks.append(note_box_html("월요일 일부만 쉬는 곳", body, ""))
     return "\n".join(blocks)
 
 
@@ -1344,41 +1299,40 @@ def build() -> dict:
         slug = t["slug"]
         t_courses = theme_groups[slug]
         n = len(t_courses)
+        intro = t["intro"].format(n=n)
         notes_html = theme_notes_html(slug, t_courses, guide_by_slug, verified)
+        theme_notes = f'<div class="theme-notes">\n{notes_html}\n</div>' if notes_html else ""
         theme_source_rows = [
-            ("공식 출처", f"각 구장 페이지의 공식 출처 링크 참조 ({n}곳)"),
-            ("최종 확인일", e(f"{DATA_DATE} (공식 출처 확인)")),
+            ("공식 출처", "각 구장 페이지의 공식 출처 링크"),
+            ("최종 확인일", DATA_DATE),
         ]
+        theme_label = e(f'{t["title"]} 목록')
         if t_courses:
             theme_course_block = (
-                '<section class="section" aria-labelledby="theme-courses-title">\n'
-                f'  <div class="section__head"><h2 class="section__title" id="theme-courses-title">{e(t["heading"])} {n}곳</h2></div>\n'
+                f'<section class="section" aria-label="{theme_label}">\n'
                 f"{course_cards_html(t_courses, region_by_code)}\n"
                 "</section>"
             )
         else:
             theme_course_block = (
-                '<section class="section" aria-labelledby="theme-courses-title">\n'
-                f'  <div class="section__head"><h2 class="section__title" id="theme-courses-title">{e(t["heading"])}</h2></div>\n'
-                '  <div class="empty-state"><p class="empty-state__title">아직 해당하는 구장이 없습니다</p>'
-                '<p class="empty-state__body">공식 출처로 확인되는 대로 이 페이지에 표시됩니다.</p></div>\n'
+                f'<section class="section" aria-label="{theme_label}">\n'
+                '  <div class="empty-state"><p class="empty-state__title">아직 등록된 구장이 없습니다</p>'
+                '<p class="empty-state__body">준비되는 대로 이 페이지에 올리겠습니다.</p></div>\n'
                 "</section>"
             )
         b.write_page(
             f"/theme/{slug}/",
             title=f"{t['title']} {n}곳 — 테마별 구장 | 파크골프링크",
-            description=f"{t['intro'][:60]}… 공식 출처로 확인된 {t['title']} {n}곳을 정리했습니다.",
+            description=intro,
             active="region",
             back_parent="/",
             content=render(
                 "pages/theme.html",
                 THEME_TITLE=e(t["title"]),
-                THEME_INTRO=e(t["intro"]),
-                THEME_COUNT=str(n),
-                THEME_NOTES=notes_html,
+                THEME_INTRO=e(intro),
+                CONFIRMED_LINE=e(f"{korean_date(DATA_DATE)} 확인"),
+                THEME_NOTES=theme_notes,
                 COURSE_BLOCK=theme_course_block,
-                DATA_NOTE=e(THEME_DATA_NOTE),
-                DATA_DATE=e(DATA_DATE),
                 SOURCE_SLOT=source_slot_html(theme_source_rows),
                 GUIDE_LINKS=theme_guide_links_html(guide_by_slug),
             ),

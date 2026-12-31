@@ -61,7 +61,7 @@
     "robots_txt": "User-agent: *\nAllow: /\nSitemap: https://parkgolflink.kr/sitemap.xml"
   },
   "playwright": {
-    "base_url": "http://127.0.0.1:43551",
+    "base_url": "http://127.0.0.1:40593",
     "viewports": {
       "m360": {
         "pages": 18,

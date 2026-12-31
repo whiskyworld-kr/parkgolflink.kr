@@ -66,6 +66,17 @@ def dist_scan() -> dict:
 
     free_html = docs["/theme/free/"]
     monday_html = docs["/theme/open-monday/"]
+    theme_paths = ["/theme/free/", "/theme/non-resident/", "/theme/online-reservation/", "/theme/open-monday/"]
+    theme_vis = "\n".join(vis[k] for k in theme_paths)
+    old_theme_notes = ["무료 구장 기준", "관외 이용 기준", "온라인 예약 기준", "월요일 운영 기준",
+                       "이 목록에서 뺐습니다", "이 목록에서 제외", "포함했습니다", "분류해",
+                       "데이터 기준일", "최종 확인일:", "정상 운영으로 확인된", "총 15곳", "총 7곳"]
+    lead_counts = {
+        "/theme/free/": "무료인 파크골프장 15곳입니다",
+        "/theme/non-resident/": "파크골프장 12곳입니다",
+        "/theme/online-reservation/": "파크골프장 34곳입니다",
+        "/theme/open-monday/": "문을 여는 파크골프장 7곳입니다",
+    }
 
     def course_slugs(page_html: str) -> list[str]:
         return re.findall(r'<a class="course-card" href="/course/([a-z]+)/([a-z0-9-]+)/"', page_html)
@@ -79,7 +90,8 @@ def dist_scan() -> dict:
         "p05_old_title_hits": all_vis.count("매너 10가지"),
         # P0-6
         "p06_old_period_hits": all_vis.count(OLD_DANGJEONG),
-        "p06_free_count_badge": "총 15곳" in vis["/theme/free/"],
+        "p06_free_lead_count": "무료인 파크골프장 15곳입니다" in vis["/theme/free/"],
+        "p06_free_chip_new": ("2026년 12월 31일 확인" in vis["/theme/free/"]) and ("최종 확인일: 2026-12-31" not in vis["/theme/free/"]),
         "p06_free_cards": len(course_slugs(free_html)),
         "p06_free_has_dangjeong": "gyeonggi-dangjeong-parkgolf" in free_html,
         "p06_free_new_period": "2027년 2월 28일까지 무료 시범 운영" in vis["/theme/free/"],
@@ -90,8 +102,9 @@ def dist_scan() -> dict:
         "p06_dangjeong_huic_source": HUIC_URL in docs["/course/gyeonggi/gyeonggi-dangjeong-parkgolf/"],
         "p06_dangjeong_old_period": OLD_DANGJEONG in vis["/course/gyeonggi/gyeonggi-dangjeong-parkgolf/"],
         # P0-7
-        "p07_monday_badge": "총 7곳" in vis["/theme/open-monday/"],
-        "p07_monday_heading": "월요일 정상 운영으로 확인된 구장 7곳" in vis["/theme/open-monday/"],
+        "p07_monday_lead_count": "문을 여는 파크골프장 7곳입니다" in vis["/theme/open-monday/"],
+        "p07_monday_chip_new": ("2026년 12월 31일 확인" in vis["/theme/open-monday/"]) and ("최종 확인일: 2026-12-31" not in vis["/theme/open-monday/"]),
+        "p07_monday_no_old_heading": "정상 운영으로 확인된 구장" not in vis["/theme/open-monday/"],
         "p07_monday_cards": len(course_slugs(monday_html)),
         "p07_monday_has_aradong_card": ("jeju", "jeju-aradong-parkgolf") in course_slugs(monday_html),
         "p07_monday_phone_note": ("방문 전 전화 확인" in vis["/theme/open-monday/"]) and ("아라동파크골프장" in vis["/theme/open-monday/"]) and ("064-746-1774" in vis["/theme/open-monday/"]),
@@ -99,7 +112,20 @@ def dist_scan() -> dict:
         "p07_home_data_monday": docs["/"].count('data-monday="1"'),
         "p07_region_data_monday": docs["/region/"].count('data-monday="1"'),
         "p07_aradong_data_monday_0": bool(re.search(r'href="/course/jeju/jeju-aradong-parkgolf/"[^>]*data-monday="0"', docs["/"])),
-        "p07_monday_null_note": "월요일 운영을 확인하지 못한 구장 8곳" in vis["/theme/open-monday/"],
+        "p07_monday_partial_note": (
+            ("월요일 일부만 쉬는 곳" in vis["/theme/open-monday/"])
+            and ("심학산 파크골프장" in vis["/theme/open-monday/"])
+            and ("성남시파크골프장" in vis["/theme/open-monday/"])
+            and ("일부 구장이나 일부 주에만" in vis["/theme/open-monday/"])
+        ),
+        "theme_old_notes_hits": {x: theme_vis.count(x) for x in old_theme_notes if theme_vis.count(x)},
+        "theme_lead_counts_ok": all(txt in vis[k] for k, txt in lead_counts.items()),
+        "theme_chips_ok": all(
+            ("2026년 12월 31일 확인" in vis[k]) and ("최종 확인일: 2026-12-31" not in vis[k]) for k in theme_paths
+        ),
+        "theme_caution_once": all(
+            vis[k].count("요금과 예약 방법은 바뀔 수 있습니다. 가기 전에 구장 안내를 확인해 주세요.") == 1 for k in theme_paths
+        ),
         # P0-8
         "p08_verified_done_hits": raw_all.count("검증 완료"),
         "p08_reservation_sources": docs["/guide/reservation-methods/"].count('class="source-link"'),
@@ -237,7 +263,8 @@ def main() -> int:
         failures.append(f"P0-5 불일치: title5={scan['p05_title_5']} rows={scan['p05_table_rows']} old={scan['p05_old_title_hits']}")
     p06_ok = (
         scan["p06_old_period_hits"] == 0
-        and scan["p06_free_count_badge"]
+        and scan["p06_free_lead_count"]
+        and scan["p06_free_chip_new"]
         and scan["p06_free_cards"] == 15
         and scan["p06_free_has_dangjeong"]
         and scan["p06_free_new_period"]
@@ -251,8 +278,9 @@ def main() -> int:
     if not p06_ok:
         failures.append("P0-6 불일치: " + json.dumps({k: v for k, v in scan.items() if k.startswith("p06_")}, ensure_ascii=False))
     p07_ok = (
-        scan["p07_monday_badge"]
-        and scan["p07_monday_heading"]
+        scan["p07_monday_lead_count"]
+        and scan["p07_monday_chip_new"]
+        and scan["p07_monday_no_old_heading"]
         and scan["p07_monday_cards"] == 7
         and not scan["p07_monday_has_aradong_card"]
         and scan["p07_monday_phone_note"]
@@ -260,10 +288,16 @@ def main() -> int:
         and scan["p07_home_data_monday"] == 7
         and scan["p07_region_data_monday"] == 7
         and scan["p07_aradong_data_monday_0"]
-        and scan["p07_monday_null_note"]
+        and scan["p07_monday_partial_note"]
     )
     if not p07_ok:
         failures.append("P0-7 불일치: " + json.dumps({k: v for k, v in scan.items() if k.startswith("p07_")}, ensure_ascii=False))
+    if scan["theme_old_notes_hits"]:
+        failures.append(f"테마 옛 분류 메모 남음: {scan['theme_old_notes_hits']}")
+    if not scan["theme_lead_counts_ok"] or not scan["theme_chips_ok"]:
+        failures.append(f"테마 리드/칩 불일치: lead={scan['theme_lead_counts_ok']} chips={scan['theme_chips_ok']}")
+    if not scan["theme_caution_once"]:
+        failures.append("테마 페이지 주의 문구가 1회가 아닙니다")
     if scan["p08_verified_done_hits"]:
         failures.append(f"P0-8 '검증 완료' {scan['p08_verified_done_hits']}건")
     if not (scan["p08_reservation_sources"] >= 3 and scan["p08_winter_sources"] >= 6 and scan["p08_join_sources"] >= 2):
@@ -282,8 +316,9 @@ def main() -> int:
     print("=== parkgolflink PG-AI-COPYFIX-20270101 P0-5~P0-8 local QA ===")
     print(f"html={scan['html_files']} sitemap={scan['sitemap_urls']}")
     print(f"P0-5 매너 5가지={scan['p05_title_5']} 표행={scan['p05_table_rows']} 옛제목={scan['p05_old_title_hits']}")
-    print(f"P0-6 무료 {scan['p06_free_cards']}곳·당정포함={scan['p06_free_has_dangjeong']} 새기간={scan['p06_free_new_period']} 옛기간={scan['p06_old_period_hits']} 홈data-free={scan['p06_home_data_free']} 지역index={scan['p06_region_data_free']} 당정huic={scan['p06_dangjeong_huic_source']}")
-    print(f"P0-7 월요일 {scan['p07_monday_cards']}곳·배지={scan['p07_monday_badge']} 아라동카드잔존={scan['p07_monday_has_aradong_card']} 전화안내={scan['p07_monday_phone_note']} 홈data-monday={scan['p07_home_data_monday']} 미확인8곳주석={scan['p07_monday_null_note']}")
+    print(f"P0-6 무료 {scan['p06_free_cards']}곳·당정포함={scan['p06_free_has_dangjeong']} 새기간={scan['p06_free_new_period']} 옛기간={scan['p06_old_period_hits']} 홈data-free={scan['p06_home_data_free']} 지역index={scan['p06_region_data_free']} 당정huic={scan['p06_dangjeong_huic_source']} 리드={scan['p06_free_lead_count']} 칩={scan['p06_free_chip_new']}")
+    print(f"P0-7 월요일 {scan['p07_monday_cards']}곳·리드={scan['p07_monday_lead_count']} 칩={scan['p07_monday_chip_new']} 옛소제목0={scan['p07_monday_no_old_heading']} 아라동카드잔존={scan['p07_monday_has_aradong_card']} 전화안내={scan['p07_monday_phone_note']} 홈data-monday={scan['p07_home_data_monday']} 일부휴관안내={scan['p07_monday_partial_note']}")
+    print(f"테마 4p: 옛 분류 메모={scan['theme_old_notes_hits']} 리드개수={scan['theme_lead_counts_ok']} 칩={scan['theme_chips_ok']} 주의1회={scan['theme_caution_once']}")
     print(f"P0-8 검증완료={scan['p08_verified_done_hits']} 출처수(res/winter/join)={scan['p08_reservation_sources']}/{scan['p08_winter_sources']}/{scan['p08_join_sources']} 옛표현={scan['p08_old_claims']}")
     print(f"공통 미확인={scan['mihwakin_total']} 확인필요(전화 외)={scan['check_need_excl_phone']} 금지어={scan['banned_hits']} tech={scan['tech_token_hits']}")
     print(f"필터 카운트: {pw['checks'].get('filter_counts')}")
