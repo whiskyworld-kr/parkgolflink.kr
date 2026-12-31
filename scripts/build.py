@@ -820,6 +820,8 @@ def build() -> dict:
     # ── GitHub Pages 설정 파일: CNAME / .nojekyll / robots.txt / sitemap.xml ──
     (DIST / "CNAME").write_text(SITE_DOMAIN + "\n", encoding="utf-8")
     (DIST / ".nojekyll").write_text("", encoding="utf-8")
+    if (ROOT / "google86024c57f47f9ef7.html").exists():
+        (DIST / "google86024c57f47f9ef7.html").write_text((ROOT / "google86024c57f47f9ef7.html").read_text(encoding="utf-8"), encoding="utf-8")
     (DIST / "robots.txt").write_text(ROBOTS_TXT, encoding="utf-8")
 
     sm = [
@@ -838,7 +840,7 @@ def build() -> dict:
     if leak_hits:
         raise BuildError(f"NEED_REVIEW/UNVERIFIED 레코드가 출력물에 누수됐습니다: {leak_hits[:10]}")
 
-    html_files = sorted(DIST.rglob("*.html"))
+    html_files = sorted(f for f in DIST.rglob("*.html") if not f.name.startswith("google"))
     missing_index = []
     noindex_left = []
     for p in html_files:
