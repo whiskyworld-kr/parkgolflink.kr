@@ -1,0 +1,1219 @@
+{
+  "base_url": "http://127.0.0.1:39383",
+  "viewports": [
+    {
+      "name": "m360",
+      "width": 360,
+      "height": 780
+    },
+    {
+      "name": "m390",
+      "width": 390,
+      "height": 844
+    },
+    {
+      "name": "pc1280",
+      "width": 1280,
+      "height": 800
+    }
+  ],
+  "pages_tested": 42,
+  "paths": [
+    "/",
+    "/about.html",
+    "/contact.html",
+    "/privacy.html",
+    "/terms.html",
+    "/region/",
+    "/region/seoul/",
+    "/region/gyeonggi/",
+    "/region/incheon/",
+    "/region/gangwon/",
+    "/region/chungbuk/",
+    "/region/chungnam/",
+    "/region/daejeon/",
+    "/region/sejong/",
+    "/region/jeonbuk/",
+    "/region/jeonnam/",
+    "/region/gwangju/",
+    "/region/gyeongbuk/",
+    "/region/gyeongnam/",
+    "/region/daegu/",
+    "/region/busan/",
+    "/region/ulsan/",
+    "/region/jeju/",
+    "/guide/",
+    "/guide/what-is-parkgolf/",
+    "/guide/beginner-checklist/",
+    "/guide/club-buying-guide/",
+    "/guide/ball-glove-shoes/",
+    "/guide/basic-rules/",
+    "/guide/score-calculation/",
+    "/guide/reservation-methods/",
+    "/guide/free-courses/",
+    "/guide/non-resident-access/",
+    "/guide/club-membership/",
+    "/guide/tournaments/",
+    "/guide/winter-closure/",
+    "/guide/screen-parkgolf/",
+    "/guide/etiquette/",
+    "/guide/faq/",
+    "/course/gyeonggi/yangpyeong/",
+    "/course/gyeongbuk/gumi-dongnak/",
+    "/course/chungbuk/chungbuk-provincial/"
+  ],
+  "per_viewport": {
+    "m360": {
+      "pages": 42,
+      "max_overflow_px": 0,
+      "max_overflow_page": null,
+      "min_body_font_px": 17.5,
+      "min_touch_height_px": 44,
+      "min_touch_height_page": "/",
+      "min_touch_height_info": "a.brand \"파크골프장 지역 DB 홈\"",
+      "min_touch_width_px": 44,
+      "total_touch_targets": 791,
+      "console_errors": 0,
+      "page_errors": 0,
+      "http_ge_400": 0,
+      "request_failed": 0,
+      "splash_elements": 0,
+      "fullscreen_overlays": 0,
+      "h1_not_visible": 0,
+      "forbidden_word_hits": 0,
+      "noindex_violations": 0,
+      "back_button_violations": 0,
+      "scroll_restoration_not_manual": 0,
+      "per_page": {
+        "/": {
+          "overflowPx": 0,
+          "bodyFont": 17.5,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 44,
+          "httpStatus": 200
+        },
+        "/about.html": {
+          "overflowPx": 0,
+          "bodyFont": 17.5,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 11,
+          "httpStatus": 200
+        },
+        "/contact.html": {
+          "overflowPx": 0,
+          "bodyFont": 17.5,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 11,
+          "httpStatus": 200
+        },
+        "/privacy.html": {
+          "overflowPx": 0,
+          "bodyFont": 17.5,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 11,
+          "httpStatus": 200
+        },
+        "/terms.html": {
+          "overflowPx": 0,
+          "bodyFont": 17.5,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 11,
+          "httpStatus": 200
+        },
+        "/region/": {
+          "overflowPx": 0,
+          "bodyFont": 17.5,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 28,
+          "httpStatus": 200
+        },
+        "/region/seoul/": {
+          "overflowPx": 0,
+          "bodyFont": 17.5,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 19,
+          "httpStatus": 200
+        },
+        "/region/gyeonggi/": {
+          "overflowPx": 0,
+          "bodyFont": 17.5,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 19,
+          "httpStatus": 200
+        },
+        "/region/incheon/": {
+          "overflowPx": 0,
+          "bodyFont": 17.5,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 20,
+          "httpStatus": 200
+        },
+        "/region/gangwon/": {
+          "overflowPx": 0,
+          "bodyFont": 17.5,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 20,
+          "httpStatus": 200
+        },
+        "/region/chungbuk/": {
+          "overflowPx": 0,
+          "bodyFont": 17.5,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 19,
+          "httpStatus": 200
+        },
+        "/region/chungnam/": {
+          "overflowPx": 0,
+          "bodyFont": 17.5,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 20,
+          "httpStatus": 200
+        },
+        "/region/daejeon/": {
+          "overflowPx": 0,
+          "bodyFont": 17.5,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 20,
+          "httpStatus": 200
+        },
+        "/region/sejong/": {
+          "overflowPx": 0,
+          "bodyFont": 17.5,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 20,
+          "httpStatus": 200
+        },
+        "/region/jeonbuk/": {
+          "overflowPx": 0,
+          "bodyFont": 17.5,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 20,
+          "httpStatus": 200
+        },
+        "/region/jeonnam/": {
+          "overflowPx": 0,
+          "bodyFont": 17.5,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 20,
+          "httpStatus": 200
+        },
+        "/region/gwangju/": {
+          "overflowPx": 0,
+          "bodyFont": 17.5,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 20,
+          "httpStatus": 200
+        },
+        "/region/gyeongbuk/": {
+          "overflowPx": 0,
+          "bodyFont": 17.5,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 19,
+          "httpStatus": 200
+        },
+        "/region/gyeongnam/": {
+          "overflowPx": 0,
+          "bodyFont": 17.5,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 20,
+          "httpStatus": 200
+        },
+        "/region/daegu/": {
+          "overflowPx": 0,
+          "bodyFont": 17.5,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 20,
+          "httpStatus": 200
+        },
+        "/region/busan/": {
+          "overflowPx": 0,
+          "bodyFont": 17.5,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 20,
+          "httpStatus": 200
+        },
+        "/region/ulsan/": {
+          "overflowPx": 0,
+          "bodyFont": 17.5,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 20,
+          "httpStatus": 200
+        },
+        "/region/jeju/": {
+          "overflowPx": 0,
+          "bodyFont": 17.5,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 19,
+          "httpStatus": 200
+        },
+        "/guide/": {
+          "overflowPx": 0,
+          "bodyFont": 17.5,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 26,
+          "httpStatus": 200
+        },
+        "/guide/what-is-parkgolf/": {
+          "overflowPx": 0,
+          "bodyFont": 17.5,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 16,
+          "httpStatus": 200
+        },
+        "/guide/beginner-checklist/": {
+          "overflowPx": 0,
+          "bodyFont": 17.5,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 17,
+          "httpStatus": 200
+        },
+        "/guide/club-buying-guide/": {
+          "overflowPx": 0,
+          "bodyFont": 17.5,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 17,
+          "httpStatus": 200
+        },
+        "/guide/ball-glove-shoes/": {
+          "overflowPx": 0,
+          "bodyFont": 17.5,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 17,
+          "httpStatus": 200
+        },
+        "/guide/basic-rules/": {
+          "overflowPx": 0,
+          "bodyFont": 17.5,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 17,
+          "httpStatus": 200
+        },
+        "/guide/score-calculation/": {
+          "overflowPx": 0,
+          "bodyFont": 17.5,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 17,
+          "httpStatus": 200
+        },
+        "/guide/reservation-methods/": {
+          "overflowPx": 0,
+          "bodyFont": 17.5,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 17,
+          "httpStatus": 200
+        },
+        "/guide/free-courses/": {
+          "overflowPx": 0,
+          "bodyFont": 17.5,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 17,
+          "httpStatus": 200
+        },
+        "/guide/non-resident-access/": {
+          "overflowPx": 0,
+          "bodyFont": 17.5,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 17,
+          "httpStatus": 200
+        },
+        "/guide/club-membership/": {
+          "overflowPx": 0,
+          "bodyFont": 17.5,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 17,
+          "httpStatus": 200
+        },
+        "/guide/tournaments/": {
+          "overflowPx": 0,
+          "bodyFont": 17.5,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 17,
+          "httpStatus": 200
+        },
+        "/guide/winter-closure/": {
+          "overflowPx": 0,
+          "bodyFont": 17.5,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 17,
+          "httpStatus": 200
+        },
+        "/guide/screen-parkgolf/": {
+          "overflowPx": 0,
+          "bodyFont": 17.5,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 17,
+          "httpStatus": 200
+        },
+        "/guide/etiquette/": {
+          "overflowPx": 0,
+          "bodyFont": 17.5,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 17,
+          "httpStatus": 200
+        },
+        "/guide/faq/": {
+          "overflowPx": 0,
+          "bodyFont": 17.5,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 16,
+          "httpStatus": 200
+        },
+        "/course/gyeonggi/yangpyeong/": {
+          "overflowPx": 0,
+          "bodyFont": 17.5,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 20,
+          "httpStatus": 200
+        },
+        "/course/gyeongbuk/gumi-dongnak/": {
+          "overflowPx": 0,
+          "bodyFont": 17.5,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 21,
+          "httpStatus": 200
+        },
+        "/course/chungbuk/chungbuk-provincial/": {
+          "overflowPx": 0,
+          "bodyFont": 17.5,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 20,
+          "httpStatus": 200
+        }
+      }
+    },
+    "m390": {
+      "pages": 42,
+      "max_overflow_px": 0,
+      "max_overflow_page": null,
+      "min_body_font_px": 17.5,
+      "min_touch_height_px": 44,
+      "min_touch_height_page": "/",
+      "min_touch_height_info": "a.brand \"파크골프장 지역 DB 홈\"",
+      "min_touch_width_px": 44,
+      "total_touch_targets": 791,
+      "console_errors": 0,
+      "page_errors": 0,
+      "http_ge_400": 0,
+      "request_failed": 0,
+      "splash_elements": 0,
+      "fullscreen_overlays": 0,
+      "h1_not_visible": 0,
+      "forbidden_word_hits": 0,
+      "noindex_violations": 0,
+      "back_button_violations": 0,
+      "scroll_restoration_not_manual": 0,
+      "per_page": {
+        "/": {
+          "overflowPx": 0,
+          "bodyFont": 17.5,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 44,
+          "httpStatus": 200
+        },
+        "/about.html": {
+          "overflowPx": 0,
+          "bodyFont": 17.5,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 11,
+          "httpStatus": 200
+        },
+        "/contact.html": {
+          "overflowPx": 0,
+          "bodyFont": 17.5,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 11,
+          "httpStatus": 200
+        },
+        "/privacy.html": {
+          "overflowPx": 0,
+          "bodyFont": 17.5,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 11,
+          "httpStatus": 200
+        },
+        "/terms.html": {
+          "overflowPx": 0,
+          "bodyFont": 17.5,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 11,
+          "httpStatus": 200
+        },
+        "/region/": {
+          "overflowPx": 0,
+          "bodyFont": 17.5,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 28,
+          "httpStatus": 200
+        },
+        "/region/seoul/": {
+          "overflowPx": 0,
+          "bodyFont": 17.5,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 19,
+          "httpStatus": 200
+        },
+        "/region/gyeonggi/": {
+          "overflowPx": 0,
+          "bodyFont": 17.5,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 19,
+          "httpStatus": 200
+        },
+        "/region/incheon/": {
+          "overflowPx": 0,
+          "bodyFont": 17.5,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 20,
+          "httpStatus": 200
+        },
+        "/region/gangwon/": {
+          "overflowPx": 0,
+          "bodyFont": 17.5,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 20,
+          "httpStatus": 200
+        },
+        "/region/chungbuk/": {
+          "overflowPx": 0,
+          "bodyFont": 17.5,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 19,
+          "httpStatus": 200
+        },
+        "/region/chungnam/": {
+          "overflowPx": 0,
+          "bodyFont": 17.5,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 20,
+          "httpStatus": 200
+        },
+        "/region/daejeon/": {
+          "overflowPx": 0,
+          "bodyFont": 17.5,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 20,
+          "httpStatus": 200
+        },
+        "/region/sejong/": {
+          "overflowPx": 0,
+          "bodyFont": 17.5,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 20,
+          "httpStatus": 200
+        },
+        "/region/jeonbuk/": {
+          "overflowPx": 0,
+          "bodyFont": 17.5,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 20,
+          "httpStatus": 200
+        },
+        "/region/jeonnam/": {
+          "overflowPx": 0,
+          "bodyFont": 17.5,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 20,
+          "httpStatus": 200
+        },
+        "/region/gwangju/": {
+          "overflowPx": 0,
+          "bodyFont": 17.5,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 20,
+          "httpStatus": 200
+        },
+        "/region/gyeongbuk/": {
+          "overflowPx": 0,
+          "bodyFont": 17.5,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 19,
+          "httpStatus": 200
+        },
+        "/region/gyeongnam/": {
+          "overflowPx": 0,
+          "bodyFont": 17.5,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 20,
+          "httpStatus": 200
+        },
+        "/region/daegu/": {
+          "overflowPx": 0,
+          "bodyFont": 17.5,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 20,
+          "httpStatus": 200
+        },
+        "/region/busan/": {
+          "overflowPx": 0,
+          "bodyFont": 17.5,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 20,
+          "httpStatus": 200
+        },
+        "/region/ulsan/": {
+          "overflowPx": 0,
+          "bodyFont": 17.5,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 20,
+          "httpStatus": 200
+        },
+        "/region/jeju/": {
+          "overflowPx": 0,
+          "bodyFont": 17.5,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 19,
+          "httpStatus": 200
+        },
+        "/guide/": {
+          "overflowPx": 0,
+          "bodyFont": 17.5,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 26,
+          "httpStatus": 200
+        },
+        "/guide/what-is-parkgolf/": {
+          "overflowPx": 0,
+          "bodyFont": 17.5,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 16,
+          "httpStatus": 200
+        },
+        "/guide/beginner-checklist/": {
+          "overflowPx": 0,
+          "bodyFont": 17.5,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 17,
+          "httpStatus": 200
+        },
+        "/guide/club-buying-guide/": {
+          "overflowPx": 0,
+          "bodyFont": 17.5,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 17,
+          "httpStatus": 200
+        },
+        "/guide/ball-glove-shoes/": {
+          "overflowPx": 0,
+          "bodyFont": 17.5,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 17,
+          "httpStatus": 200
+        },
+        "/guide/basic-rules/": {
+          "overflowPx": 0,
+          "bodyFont": 17.5,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 17,
+          "httpStatus": 200
+        },
+        "/guide/score-calculation/": {
+          "overflowPx": 0,
+          "bodyFont": 17.5,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 17,
+          "httpStatus": 200
+        },
+        "/guide/reservation-methods/": {
+          "overflowPx": 0,
+          "bodyFont": 17.5,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 17,
+          "httpStatus": 200
+        },
+        "/guide/free-courses/": {
+          "overflowPx": 0,
+          "bodyFont": 17.5,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 17,
+          "httpStatus": 200
+        },
+        "/guide/non-resident-access/": {
+          "overflowPx": 0,
+          "bodyFont": 17.5,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 17,
+          "httpStatus": 200
+        },
+        "/guide/club-membership/": {
+          "overflowPx": 0,
+          "bodyFont": 17.5,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 17,
+          "httpStatus": 200
+        },
+        "/guide/tournaments/": {
+          "overflowPx": 0,
+          "bodyFont": 17.5,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 17,
+          "httpStatus": 200
+        },
+        "/guide/winter-closure/": {
+          "overflowPx": 0,
+          "bodyFont": 17.5,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 17,
+          "httpStatus": 200
+        },
+        "/guide/screen-parkgolf/": {
+          "overflowPx": 0,
+          "bodyFont": 17.5,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 17,
+          "httpStatus": 200
+        },
+        "/guide/etiquette/": {
+          "overflowPx": 0,
+          "bodyFont": 17.5,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 17,
+          "httpStatus": 200
+        },
+        "/guide/faq/": {
+          "overflowPx": 0,
+          "bodyFont": 17.5,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 16,
+          "httpStatus": 200
+        },
+        "/course/gyeonggi/yangpyeong/": {
+          "overflowPx": 0,
+          "bodyFont": 17.5,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 20,
+          "httpStatus": 200
+        },
+        "/course/gyeongbuk/gumi-dongnak/": {
+          "overflowPx": 0,
+          "bodyFont": 17.5,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 21,
+          "httpStatus": 200
+        },
+        "/course/chungbuk/chungbuk-provincial/": {
+          "overflowPx": 0,
+          "bodyFont": 17.5,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 20,
+          "httpStatus": 200
+        }
+      }
+    },
+    "pc1280": {
+      "pages": 42,
+      "max_overflow_px": 0,
+      "max_overflow_page": null,
+      "min_body_font_px": 17.5,
+      "min_touch_height_px": 44,
+      "min_touch_height_page": "/",
+      "min_touch_height_info": "a.brand \"파크골프장 지역 DB 홈\"",
+      "min_touch_width_px": 44,
+      "total_touch_targets": 791,
+      "console_errors": 0,
+      "page_errors": 0,
+      "http_ge_400": 0,
+      "request_failed": 0,
+      "splash_elements": 0,
+      "fullscreen_overlays": 0,
+      "h1_not_visible": 0,
+      "forbidden_word_hits": 0,
+      "noindex_violations": 0,
+      "back_button_violations": 0,
+      "scroll_restoration_not_manual": 0,
+      "per_page": {
+        "/": {
+          "overflowPx": 0,
+          "bodyFont": 17.5,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 44,
+          "httpStatus": 200
+        },
+        "/about.html": {
+          "overflowPx": 0,
+          "bodyFont": 17.5,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 11,
+          "httpStatus": 200
+        },
+        "/contact.html": {
+          "overflowPx": 0,
+          "bodyFont": 17.5,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 11,
+          "httpStatus": 200
+        },
+        "/privacy.html": {
+          "overflowPx": 0,
+          "bodyFont": 17.5,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 11,
+          "httpStatus": 200
+        },
+        "/terms.html": {
+          "overflowPx": 0,
+          "bodyFont": 17.5,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 11,
+          "httpStatus": 200
+        },
+        "/region/": {
+          "overflowPx": 0,
+          "bodyFont": 17.5,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 28,
+          "httpStatus": 200
+        },
+        "/region/seoul/": {
+          "overflowPx": 0,
+          "bodyFont": 17.5,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 19,
+          "httpStatus": 200
+        },
+        "/region/gyeonggi/": {
+          "overflowPx": 0,
+          "bodyFont": 17.5,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 19,
+          "httpStatus": 200
+        },
+        "/region/incheon/": {
+          "overflowPx": 0,
+          "bodyFont": 17.5,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 20,
+          "httpStatus": 200
+        },
+        "/region/gangwon/": {
+          "overflowPx": 0,
+          "bodyFont": 17.5,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 20,
+          "httpStatus": 200
+        },
+        "/region/chungbuk/": {
+          "overflowPx": 0,
+          "bodyFont": 17.5,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 19,
+          "httpStatus": 200
+        },
+        "/region/chungnam/": {
+          "overflowPx": 0,
+          "bodyFont": 17.5,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 20,
+          "httpStatus": 200
+        },
+        "/region/daejeon/": {
+          "overflowPx": 0,
+          "bodyFont": 17.5,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 20,
+          "httpStatus": 200
+        },
+        "/region/sejong/": {
+          "overflowPx": 0,
+          "bodyFont": 17.5,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 20,
+          "httpStatus": 200
+        },
+        "/region/jeonbuk/": {
+          "overflowPx": 0,
+          "bodyFont": 17.5,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 20,
+          "httpStatus": 200
+        },
+        "/region/jeonnam/": {
+          "overflowPx": 0,
+          "bodyFont": 17.5,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 20,
+          "httpStatus": 200
+        },
+        "/region/gwangju/": {
+          "overflowPx": 0,
+          "bodyFont": 17.5,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 20,
+          "httpStatus": 200
+        },
+        "/region/gyeongbuk/": {
+          "overflowPx": 0,
+          "bodyFont": 17.5,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 19,
+          "httpStatus": 200
+        },
+        "/region/gyeongnam/": {
+          "overflowPx": 0,
+          "bodyFont": 17.5,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 20,
+          "httpStatus": 200
+        },
+        "/region/daegu/": {
+          "overflowPx": 0,
+          "bodyFont": 17.5,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 20,
+          "httpStatus": 200
+        },
+        "/region/busan/": {
+          "overflowPx": 0,
+          "bodyFont": 17.5,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 20,
+          "httpStatus": 200
+        },
+        "/region/ulsan/": {
+          "overflowPx": 0,
+          "bodyFont": 17.5,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 20,
+          "httpStatus": 200
+        },
+        "/region/jeju/": {
+          "overflowPx": 0,
+          "bodyFont": 17.5,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 19,
+          "httpStatus": 200
+        },
+        "/guide/": {
+          "overflowPx": 0,
+          "bodyFont": 17.5,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 26,
+          "httpStatus": 200
+        },
+        "/guide/what-is-parkgolf/": {
+          "overflowPx": 0,
+          "bodyFont": 17.5,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 16,
+          "httpStatus": 200
+        },
+        "/guide/beginner-checklist/": {
+          "overflowPx": 0,
+          "bodyFont": 17.5,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 17,
+          "httpStatus": 200
+        },
+        "/guide/club-buying-guide/": {
+          "overflowPx": 0,
+          "bodyFont": 17.5,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 17,
+          "httpStatus": 200
+        },
+        "/guide/ball-glove-shoes/": {
+          "overflowPx": 0,
+          "bodyFont": 17.5,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 17,
+          "httpStatus": 200
+        },
+        "/guide/basic-rules/": {
+          "overflowPx": 0,
+          "bodyFont": 17.5,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 17,
+          "httpStatus": 200
+        },
+        "/guide/score-calculation/": {
+          "overflowPx": 0,
+          "bodyFont": 17.5,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 17,
+          "httpStatus": 200
+        },
+        "/guide/reservation-methods/": {
+          "overflowPx": 0,
+          "bodyFont": 17.5,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 17,
+          "httpStatus": 200
+        },
+        "/guide/free-courses/": {
+          "overflowPx": 0,
+          "bodyFont": 17.5,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 17,
+          "httpStatus": 200
+        },
+        "/guide/non-resident-access/": {
+          "overflowPx": 0,
+          "bodyFont": 17.5,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 17,
+          "httpStatus": 200
+        },
+        "/guide/club-membership/": {
+          "overflowPx": 0,
+          "bodyFont": 17.5,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 17,
+          "httpStatus": 200
+        },
+        "/guide/tournaments/": {
+          "overflowPx": 0,
+          "bodyFont": 17.5,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 17,
+          "httpStatus": 200
+        },
+        "/guide/winter-closure/": {
+          "overflowPx": 0,
+          "bodyFont": 17.5,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 17,
+          "httpStatus": 200
+        },
+        "/guide/screen-parkgolf/": {
+          "overflowPx": 0,
+          "bodyFont": 17.5,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 17,
+          "httpStatus": 200
+        },
+        "/guide/etiquette/": {
+          "overflowPx": 0,
+          "bodyFont": 17.5,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 17,
+          "httpStatus": 200
+        },
+        "/guide/faq/": {
+          "overflowPx": 0,
+          "bodyFont": 17.5,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 16,
+          "httpStatus": 200
+        },
+        "/course/gyeonggi/yangpyeong/": {
+          "overflowPx": 0,
+          "bodyFont": 17.5,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 20,
+          "httpStatus": 200
+        },
+        "/course/gyeongbuk/gumi-dongnak/": {
+          "overflowPx": 0,
+          "bodyFont": 17.5,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 21,
+          "httpStatus": 200
+        },
+        "/course/chungbuk/chungbuk-provincial/": {
+          "overflowPx": 0,
+          "bodyFont": 17.5,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 20,
+          "httpStatus": 200
+        }
+      }
+    }
+  },
+  "per_page_failures": {},
+  "nav_tests": {
+    "back_stack_chain": [
+      "/course/gyeonggi/yangpyeong/",
+      "/region/gyeonggi/",
+      "/region/",
+      "/"
+    ],
+    "fallback_parent": "/region/",
+    "scroll_restore_guide_list": {
+      "expected_y": 400,
+      "restored_y": 400,
+      "ok": true
+    }
+  },
+  "screenshots": [
+    "/workspace/downloads/parkgolf_skeleton_20261231/local-m360-home.png",
+    "/workspace/downloads/parkgolf_skeleton_20261231/local-m360-region-seoul.png",
+    "/workspace/downloads/parkgolf_skeleton_20261231/local-m360-course-card.png"
+  ],
+  "summary": {
+    "max_overflow_px": {
+      "m360": 0,
+      "m390": 0,
+      "pc1280": 0
+    },
+    "max_overflow_page": {
+      "m360": null,
+      "m390": null,
+      "pc1280": null
+    },
+    "min_body_font_px": {
+      "m360": 17.5,
+      "m390": 17.5,
+      "pc1280": 17.5
+    },
+    "min_touch_height_px": {
+      "m360": 44,
+      "m390": 44,
+      "pc1280": 44
+    },
+    "min_touch_height_page": {
+      "m360": "/",
+      "m390": "/",
+      "pc1280": "/"
+    },
+    "min_touch_height_info": {
+      "m360": "a.brand \"파크골프장 지역 DB 홈\"",
+      "m390": "a.brand \"파크골프장 지역 DB 홈\"",
+      "pc1280": "a.brand \"파크골프장 지역 DB 홈\""
+    },
+    "min_touch_width_px": {
+      "m360": 44,
+      "m390": 44,
+      "pc1280": 44
+    },
+    "console_errors": 0,
+    "page_errors": 0,
+    "http_ge_400": 0,
+    "request_failed": 0,
+    "splash_elements": 0,
+    "fullscreen_overlays": 0,
+    "h1_not_visible": 0,
+    "forbidden_word_hits": 0,
+    "noindex_violations": 0,
+    "back_button_violations": 0,
+    "scroll_restoration_not_manual": 0,
+    "pages_tested": 42,
+    "total_checks": 126,
+    "failures": 0
+  },
+  "failures": []
+}

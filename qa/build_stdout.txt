@@ -1,0 +1,10 @@
+=== parkgolf-db Phase 1 build ===
+policy5: 5
+region17: 17 (+ index 1)
+guide15: 15 (+ index 1)
+course: 3 VERIFIED / 4 excluded (leaked 0)
+html files: 42 / sitemap urls: 42
+robots.txt: Disallow: /
+noindex meta on all html: OK
+forbidden word hits: dist=0 project=0
+build OK

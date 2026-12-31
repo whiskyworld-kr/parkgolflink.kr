@@ -1,0 +1,35 @@
+<nav aria-label="위치"><ol class="crumbs"><li><a href="/">홈</a></li><li><a href="/region/">지역별 구장</a></li><li><a href="/region/{{REGION_CODE}}/">{{REGION_NAME}}</a></li><li><span aria-current="page">{{COURSE_NAME}}</span></li></ol></nav>
+<div class="page-head course-hero">
+  <p class="eyebrow">{{REGION_NAME}} · 공식 출처 확인 구장</p>
+  <h1>{{COURSE_NAME}}</h1>
+  <p class="lead">{{ADDRESS}}</p>
+  <div class="meta-row">
+    <span class="meta-chip">운영기관 {{OPERATOR}}</span>
+    <span class="meta-chip">최종 확인일 {{VERIFIED_AT}}</span>
+  </div>
+</div>
+
+{{SUMMARY_CARD}}
+
+<div class="detail">
+  {{DETAIL_BODY}}
+</div>
+
+{{SOURCE_SLOT}}
+
+<section class="section" aria-labelledby="course-guide-title">
+  <div class="section__head">
+    <h2 class="section__title" id="course-guide-title">방문 전에 읽어 보세요</h2>
+  </div>
+  <ul class="related-links">
+    <li><a href="/guide/reservation-methods/">예약 방법 4가지</a></li>
+    <li><a href="/guide/non-resident-access/">관외 이용 주의점</a></li>
+    <li><a href="/guide/beginner-checklist/">초보 준비물 총정리</a></li>
+    <li><a href="/guide/etiquette/">파크골프 매너</a></li>
+  </ul>
+</section>
+
+<div class="pager">
+  <a class="is-next" href="/region/{{REGION_CODE}}/"><span class="pager__dir">같은 지역</span><span class="pager__name">{{REGION_NAME}} 구장 목록 →</span></a>
+  <a class="is-next" href="/guide/winter-closure/"><span class="pager__dir">계절 안내</span><span class="pager__name">겨울철 휴장·잔디 보호 →</span></a>
+</div>

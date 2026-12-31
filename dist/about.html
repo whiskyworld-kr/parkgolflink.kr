@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#1c6a43">
+<title>소개 — 파크골프장 지역 DB</title>
+<meta name="description" content="파크골프장 지역 DB (가칭)의 목적, Phase 1 현황, 정보를 싣는 기준을 안내합니다.">
+<link rel="canonical" href="https://parkgolf-db.example/about.html">
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+<link rel="stylesheet" href="assets/tokens.css">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<a class="skip-link" href="#main">본문 바로가기</a>
+<header class="site-header">
+  <div class="container">
+    <div class="site-header__bar">
+      <button class="back-btn" type="button" data-back data-parent="/" aria-label="이전 화면으로 돌아가기"><span class="back-btn__arrow" aria-hidden="true">←</span> 뒤로</button>
+
+      <a class="brand" href="/" aria-label="파크골프장 지역 DB 홈">
+        <svg viewBox="0 0 64 64" aria-hidden="true" focusable="false">
+          <rect width="64" height="64" rx="14" fill="#e1efe6"/>
+          <rect x="36" y="12" width="4" height="40" rx="2" fill="#0f4529"/>
+          <path d="M40 14h16l-5 8 5 8H40z" fill="#1c6a43"/>
+          <ellipse cx="24" cy="48" rx="16" ry="6" fill="#cfe3d5"/>
+          <circle cx="24" cy="42" r="7" fill="#ffffff" stroke="#1c6a43" stroke-width="3"/>
+        </svg>
+        <span class="brand__name">파크골프 지역DB</span>
+      </a>
+      <span class="phase-pill">Phase 1 · 로컬 골격</span>
+    </div>
+    <nav class="site-nav" aria-label="주요 메뉴">
+      <ul>
+        <li><a href="/">홈</a></li>
+        <li><a href="/region/">지역별 구장</a></li>
+        <li><a href="/guide/">이용 가이드</a></li>
+        <li><a href="/about.html" aria-current="page">소개</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main" class="container page" tabindex="-1">
+<nav aria-label="위치"><ol class="crumbs"><li><a href="/">홈</a></li><li><span aria-current="page">소개</span></li></ol></nav>
+<div class="page-head">
+  <p class="eyebrow">소개</p>
+  <h1>파크골프장 지역 DB (가칭) 소개</h1>
+  <p class="lead">전국 17개 시·도의 파크골프장을 지역별로 찾아보고, 예약·관외 이용·이용료·홀 수를 한눈에 비교할 수 있도록 정리하는 정보 디렉터리입니다.</p>
+</div>
+
+<div class="prose">
+  <h2>지금은 Phase 1 골격 단계입니다</h2>
+  <p>화면 구조, 주소(URL), 데이터 형식, 확인 기준을 먼저 세웠습니다. 이 단계의 페이지는 로컬에서만 확인하며 검색엔진에 노출하지 않습니다(<code>noindex, nofollow</code> · <code>robots.txt Disallow</code>).</p>
+  <ul>
+    <li>정책 페이지 5개 — 홈, 소개, 문의, 개인정보처리방침, 이용약관·운영기준</li>
+    <li>지역 페이지 17개 + 지역 목록 — 광역 시·도 단위</li>
+    <li>이용 가이드 15편 + 가이드 목록</li>
+    <li>구장 상세 페이지 — 공식 출처로 확인된 구장만 게시</li>
+  </ul>
+
+  <h2>정보를 싣는 기준</h2>
+  <ul>
+    <li><strong>공식 출처 우선</strong> — 지자체·운영기관의 공식 페이지에 적힌 내용만 근거로 삼습니다.</li>
+    <li><strong>최종 확인일 표시</strong> — 각 구장 페이지와 가이드에 언제 확인했는지(또는 아직 확인 전인지)를 적습니다.</li>
+    <li><strong>미확인은 '미확인'</strong> — 공식 출처에서 확인하지 못한 항목은 추측해 채우지 않고 '미확인'으로 표시합니다.</li>
+    <li><strong>검증된 구장만 게시</strong> — 검토 대기(NEED_REVIEW) 상태의 자료는 화면과 사이트맵에 나오지 않습니다.</li>
+  </ul>
+
+  <h2>4칸 요약 카드</h2>
+  <p>구장마다 맨 위에 같은 네 칸을 둡니다. 예약 가능 여부, 관외 이용 가능, 이용료·무료 여부, 홀 수·규모입니다. 처음 보는 분도 4칸만 보고 방문 전에 무엇을 확인해야 하는지 알 수 있게 하는 것이 목표입니다.</p>
+
+  <h2>편집 기준</h2>
+  <p>가이드 콘텐츠는 Phase 1에서 초안(DRAFT)으로 작성했습니다. 공식 규정·출처 링크는 확인 후 연결하고, 확인이 끝난 항목부터 최종 확인일을 갱신합니다.</p>
+
+  <div class="notice notice--info" role="note">
+    <span>이 사이트는 운영기관의 공식 안내가 아니라 정보 정리 사이트입니다. 방문 전에는 각 구장 페이지에 연결된 공식 출처에서 최신 안내를 확인해 주세요.</span>
+  </div>
+</div>
+
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <nav class="footer-links" aria-label="정책 및 안내">
+      <a href="/about.html">소개</a>
+      <a href="/contact.html">문의</a>
+      <a href="/privacy.html">개인정보처리방침</a>
+      <a href="/terms.html">이용약관·운영기준</a>
+    </nav>
+    <p class="footer-note">파크골프장 지역 DB (가칭) · Phase 1 로컬 골격 · 검색엔진 노출 차단(noindex, robots Disallow)</p>
+    <p class="footer-note">구장 정보는 공식 출처로 확인된 내용만 게시합니다. 방문 전 운영기관의 공식 안내를 확인하세요.</p>
+  </div>
+</footer>
+
+<script src="assets/nav.js" defer></script>
+</body>
+</html>

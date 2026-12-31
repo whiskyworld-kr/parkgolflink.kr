@@ -1,0 +1,23 @@
+{
+  "version": "2026-12-31",
+  "note": "전국 17개 시·도. 순서는 Phase 1 골격 정의(region17)를 따른다.",
+  "regions": [
+    { "code": "seoul", "name": "서울특별시", "short": "서울", "order": 1 },
+    { "code": "gyeonggi", "name": "경기도", "short": "경기", "order": 2 },
+    { "code": "incheon", "name": "인천광역시", "short": "인천", "order": 3 },
+    { "code": "gangwon", "name": "강원특별자치도", "short": "강원", "order": 4 },
+    { "code": "chungbuk", "name": "충청북도", "short": "충북", "order": 5 },
+    { "code": "chungnam", "name": "충청남도", "short": "충남", "order": 6 },
+    { "code": "daejeon", "name": "대전광역시", "short": "대전", "order": 7 },
+    { "code": "sejong", "name": "세종특별자치시", "short": "세종", "order": 8 },
+    { "code": "jeonbuk", "name": "전북특별자치도", "short": "전북", "order": 9 },
+    { "code": "jeonnam", "name": "전라남도", "short": "전남", "order": 10 },
+    { "code": "gwangju", "name": "광주광역시", "short": "광주", "order": 11 },
+    { "code": "gyeongbuk", "name": "경상북도", "short": "경북", "order": 12 },
+    { "code": "gyeongnam", "name": "경상남도", "short": "경남", "order": 13 },
+    { "code": "daegu", "name": "대구광역시", "short": "대구", "order": 14 },
+    { "code": "busan", "name": "부산광역시", "short": "부산", "order": 15 },
+    { "code": "ulsan", "name": "울산광역시", "short": "울산", "order": 16 },
+    { "code": "jeju", "name": "제주특별자치도", "short": "제주", "order": 17 }
+  ]
+}

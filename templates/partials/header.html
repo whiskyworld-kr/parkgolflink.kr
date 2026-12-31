@@ -1,0 +1,26 @@
+<header class="site-header">
+  <div class="container">
+    <div class="site-header__bar">
+      {{BACK_BUTTON}}
+      <a class="brand" href="/" aria-label="파크골프장 지역 DB 홈">
+        <svg viewBox="0 0 64 64" aria-hidden="true" focusable="false">
+          <rect width="64" height="64" rx="14" fill="#e1efe6"/>
+          <rect x="36" y="12" width="4" height="40" rx="2" fill="#0f4529"/>
+          <path d="M40 14h16l-5 8 5 8H40z" fill="#1c6a43"/>
+          <ellipse cx="24" cy="48" rx="16" ry="6" fill="#cfe3d5"/>
+          <circle cx="24" cy="42" r="7" fill="#ffffff" stroke="#1c6a43" stroke-width="3"/>
+        </svg>
+        <span class="brand__name">파크골프 지역DB</span>
+      </a>
+      <span class="phase-pill">Phase 1 · 로컬 골격</span>
+    </div>
+    <nav class="site-nav" aria-label="주요 메뉴">
+      <ul>
+        <li><a href="/"{{NAV_HOME_CURRENT}}>홈</a></li>
+        <li><a href="/region/"{{NAV_REGION_CURRENT}}>지역별 구장</a></li>
+        <li><a href="/guide/"{{NAV_GUIDE_CURRENT}}>이용 가이드</a></li>
+        <li><a href="/about.html"{{NAV_ABOUT_CURRENT}}>소개</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
