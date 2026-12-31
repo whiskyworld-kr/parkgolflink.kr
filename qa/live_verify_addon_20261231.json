@@ -1,0 +1,210 @@
+{
+  "task": "PG-H4-ADDON-20261231",
+  "origin": "https://parkgolflink.kr",
+  "verified_at": "2026-12-31T11:05:51Z",
+  "cache_buster": "1798715151",
+  "main_sha": "9dd6d133cfa20e4af08b64930eab844db0b932b0",
+  "gh_pages_sha": "72d5f3f00c98ae082f4c99d0f0acba9d4ac587e3",
+  "pages_status": "built",
+  "sitemap_status": 200,
+  "sitemap_urls": 93,
+  "sitemap_has_404": false,
+  "http_200": 93,
+  "http_bad": [],
+  "index_follow": 93,
+  "robots_bad": [],
+  "og_ok_pages": 93,
+  "og_bad": [],
+  "forbidden_total": 0,
+  "forbidden_pages": [],
+  "og_samples": {
+    "/": {
+      "url": "https://parkgolflink.kr/",
+      "status": 200,
+      "og": {
+        "og:title": "파크골프링크 — 지역별 파크골프장 4칸 요약",
+        "og:description": "전국 17개 시·도 파크골프장의 예약·관외 이용·이용료·홀 수를 공식 출처로 확인해 4칸 요약으로 정리합니다.",
+        "og:image": "https://parkgolflink.kr/assets/og-default.png",
+        "og:type": "website",
+        "og:url": "https://parkgolflink.kr/"
+      },
+      "index_follow": true
+    },
+    "/guide/basic-rules/": {
+      "url": "https://parkgolflink.kr/guide/basic-rules/",
+      "status": 200,
+      "og": {
+        "og:title": "파크골프 기본 규칙 쉽게 이해하기 (초보 필수) — 파크골프 가이드 | 파크골프링크",
+        "og:description": "파크골프의 모든 벌타는 2타로 단순하게 통일되어 있습니다.",
+        "og:image": "https://parkgolflink.kr/assets/og-default.png",
+        "og:type": "article",
+        "og:url": "https://parkgolflink.kr/guide/basic-rules/"
+      },
+      "index_follow": true
+    },
+    "/course/gyeongbuk/gyeongbuk-gyeongju-parkgolf-2/": {
+      "url": "https://parkgolflink.kr/course/gyeongbuk/gyeongbuk-gyeongju-parkgolf-2/",
+      "status": 200,
+      "og": {
+        "og:title": "경주파크골프장 2구장 — 예약·이용료·홀 수 4칸 요약 | 파크골프링크",
+        "og:description": "경주파크골프장 2구장 (경상북도) 공식 출처 확인 정보. 주소·대표전화·운영시간·주차·휴장일과 예약·관외 이용·이용료·홀 수를 정리했습니다.",
+        "og:image": "https://parkgolflink.kr/assets/og-default.png",
+        "og:type": "article",
+        "og:url": "https://parkgolflink.kr/course/gyeongbuk/gyeongbuk-gyeongju-parkgolf-2/"
+      },
+      "index_follow": true
+    }
+  },
+  "og_image": {
+    "url": "https://parkgolflink.kr/assets/og-default.png",
+    "status": 200,
+    "content_type": "image/png",
+    "bytes": 114755,
+    "size": [
+      1200,
+      630
+    ],
+    "format": "PNG"
+  },
+  "not_found": {
+    "url": "https://parkgolflink.kr/no-such-page-check/",
+    "status": 404,
+    "content_type": "text/html; charset=utf-8",
+    "korean_h1": true,
+    "robots_noindex_nofollow": true,
+    "has_home_button": true,
+    "has_region_button": true,
+    "absolute_assets": true,
+    "og_image_default": true,
+    "forbidden": 0
+  },
+  "protected": {
+    "robots_txt": {
+      "status": 200,
+      "exact": true,
+      "sha256": "d91b490ca7254910f2767b7655869d763fa40b0eee84c3b814578ec87a732a0e"
+    },
+    "google_verification": {
+      "status": 200,
+      "sha256": "0deb59a05d8e421b9a4f2b987d4d86b52d4a708c01aaed0866a479ae63718648",
+      "matches_local": true
+    },
+    "naver_meta_on_home": true,
+    "cname": {
+      "status": 200,
+      "value": "parkgolflink.kr",
+      "ok": true
+    },
+    "local_robots_sha256": "d91b490ca7254910f2767b7655869d763fa40b0eee84c3b814578ec87a732a0e",
+    "local_sitemap_sha256": "c5e7befddf6bcae18968ae7de27361a6f383c87fba3c3e40229ed343c9b2c7e4",
+    "local_google_sha256": "0deb59a05d8e421b9a4f2b987d4d86b52d4a708c01aaed0866a479ae63718648",
+    "local_cname": "parkgolflink.kr",
+    "local_nojekyll_exists": true,
+    "assets": {
+      "tokens.css": {
+        "status": 200,
+        "content_type": "text/css; charset=utf-8",
+        "bytes": 2312
+      },
+      "style.css": {
+        "status": 200,
+        "content_type": "text/css; charset=utf-8",
+        "bytes": 43190
+      },
+      "nav.js": {
+        "status": 200,
+        "content_type": "application/javascript; charset=utf-8",
+        "bytes": 3349
+      },
+      "filter.js": {
+        "status": 200,
+        "content_type": "application/javascript; charset=utf-8",
+        "bytes": 2165
+      },
+      "favicon.svg": {
+        "status": 200,
+        "content_type": "image/svg+xml",
+        "bytes": 396
+      },
+      "og-default.png": {
+        "status": 200,
+        "content_type": "image/png",
+        "bytes": 114755
+      }
+    }
+  },
+  "playwright_m360": {
+    "home": {
+      "url": "https://parkgolflink.kr/?cb=1798715151",
+      "http_status": 200,
+      "screenshot": "/workspace/downloads/parkgolf_addon_20261231/addon-m360-home.png",
+      "screenshot_bytes": 54412,
+      "console_errors": 0,
+      "page_errors": 0,
+      "http_ge_400_excluding_document": [],
+      "doc404_console_notice": [],
+      "title": "파크골프링크 — 지역별 파크골프장 4칸 요약",
+      "h1": "파크골프장, 네 칸으로 먼저 봅니다.",
+      "ogImage": "https://parkgolflink.kr/assets/og-default.png",
+      "robots": "index,follow",
+      "imgCount": 0,
+      "overflowPx": 0,
+      "bodyFont": 17
+    },
+    "course": {
+      "url": "https://parkgolflink.kr/course/gyeongbuk/gyeongbuk-gyeongju-parkgolf-2/?cb=1798715151",
+      "http_status": 200,
+      "screenshot": "/workspace/downloads/parkgolf_addon_20261231/addon-m360-course.png",
+      "screenshot_bytes": 84429,
+      "console_errors": 0,
+      "page_errors": 0,
+      "http_ge_400_excluding_document": [],
+      "doc404_console_notice": [],
+      "title": "경주파크골프장 2구장 — 예약·이용료·홀 수 4칸 요약 | 파크골프링크",
+      "h1": "경주파크골프장 2구장",
+      "ogImage": "https://parkgolflink.kr/assets/og-default.png",
+      "robots": "index,follow",
+      "imgCount": 0,
+      "overflowPx": 0,
+      "bodyFont": 17
+    },
+    "404": {
+      "url": "https://parkgolflink.kr/no-such-page-check/",
+      "http_status": 404,
+      "screenshot": "/workspace/downloads/parkgolf_addon_20261231/addon-m360-404.png",
+      "screenshot_bytes": 46891,
+      "console_errors": 0,
+      "page_errors": 0,
+      "http_ge_400_excluding_document": [],
+      "doc404_console_notice": [
+        "Failed to load resource: the server responded with a status of 404 ()"
+      ],
+      "title": "페이지를 찾을 수 없습니다 — 파크골프링크",
+      "h1": "페이지를 찾을 수 없습니다",
+      "ogImage": "https://parkgolflink.kr/assets/og-default.png",
+      "robots": "noindex,nofollow",
+      "imgCount": 0,
+      "overflowPx": 0,
+      "bodyFont": 17,
+      "buttons": [
+        {
+          "text": "홈으로 가기",
+          "href": "/",
+          "height": 56
+        },
+        {
+          "text": "구장 찾기",
+          "href": "/region/",
+          "height": 56
+        }
+      ]
+    }
+  },
+  "screenshots": [
+    "/workspace/downloads/parkgolf_addon_20261231/addon-m360-home.png",
+    "/workspace/downloads/parkgolf_addon_20261231/addon-m360-course.png",
+    "/workspace/downloads/parkgolf_addon_20261231/addon-m360-404.png"
+  ],
+  "failures": [],
+  "passed": true
+}

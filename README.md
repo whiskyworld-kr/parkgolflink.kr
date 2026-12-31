@@ -108,19 +108,27 @@ parkgolf-db/
 │  ├─ base.html              # 공통 셸 (index,follow, tokens.css, style.css, nav.js)
 │  ├─ partials/              # header · back_button · footer · summary_card · notice_banner · source_slot · source_row
 │  └─ pages/                 # home, about, contact, privacy, terms, region_index, region,
-│                            # guide_index, guide, course
+│                            # guide_index, guide, course, 404
 ├─ assets/
 │  ├─ tokens.css             # 디자인 토큰 (화이트·헤어라인 색계, 글자·간격·44px 터치 기준)
 │  ├─ style.css              # 공통 스타일 (화이트 캔버스, 2×2 4칸 요약 타일, 안내띠, 반응형 표)
 │  ├─ nav.js                 # 전역 뒤로가기 도우미 (sessionStorage 스택 + 스크롤 복원)
+│  ├─ og-default.png         # SNS 공유 기본 이미지 (1200×630, ADDON)
 │  └─ favicon.svg
 ├─ scripts/
 │  ├─ build.py               # 정적 생성기 (VERIFIED만 컴파일 + 누수·금지어 검사)
 │  ├─ merge_h4.py            # PG-H4 후보 50건 → courses.json 병합(겹침 19 유지·신규 31 추가)
 │  ├─ qa_playwright.py       # (H2) 로컬 서빙 + Playwright QA 기록
-│  └─ qa_h4.py               # (H4) Playwright QA 267건 + 보이는 글자 기술토큰·푸터 검사 + 스크린샷
+│  ├─ qa_h4.py               # (H4) Playwright QA 267건 + 보이는 글자 기술토큰·푸터 검사 + 스크린샷
+│  ├─ make_og_image.py       # (ADDON) assets/og-default.png 생성 (Pillow, 1200×630)
+│  ├─ audit_external_links.py # (ADDON) 외부 URL 전수 상태 점검 → qa/external_link_audit_20261231.json
+│  ├─ qa_addon.py            # (ADDON) 93페이지 × 2뷰포트 + 404 Playwright QA
+│  └─ verify_live_addon.py   # (ADDON) 라이브 93 URL·OG·404·고정파일 검증 + 최종 감사 JSON
 ├─ qa/
 │  ├─ build_report.json      # 빌드 결과 리포트
+│  ├─ external_link_audit_20261231.json # (ADDON) 외부 링크 84개 상태 점검
+│  ├─ qa_report_addon_20261231.json     # (ADDON) 로컬 Playwright QA 186건 + 404
+│  ├─ live_verify_addon_20261231.json   # (ADDON) 라이브 검증 결과
 │  ├─ qa_report.json         # (H2) Playwright QA 리포트
 │  ├─ qa_report_h4.json      # (H4) Playwright QA 리포트 (89×3=267건)
 │  ├─ build_stdout.txt       # 빌드 로그
@@ -266,6 +274,18 @@ python3 scripts/qa_pre_adsense.py   # PRE-ADSENSE 전체 QA (93페이지 × 3뷰
 - 의도된 한글 표기: `미확인` **275건 / 80 URL**(구장 상세 50곳 177건, 홈 43건, 지역 11곳 35건, 가이드 15편 15건, 소개 3건, 문의 1건, 약관 1건) · `확인 필요` **90건 / 20 URL**(확인 못 한 항목이 있는 신규 구장 20곳의 상세 페이지)
 - 라이브 Playwright 스팟 검사: 대표 13경로(홈·서울/경기 지역·문의·약관·소개·개인정보·신규 구장 6곳) × 3뷰포트 = **39건, 0건 실패** (overflow 0px · 17px · 44px · 기술토큰 0 · 푸터 링크 4 + 문의 이메일 1 · console error 0)
 - 상세: `qa/live_verify_h4_20261231.json`, `qa/live_playwright_spot_h4_20261231.json`, 스캔 리포트 `/workspace/downloads/parkgolf_h4_20261231/live_scan_report_h4_20261231.md`
+
+## ADDON 반영 요약 (PG-H4-ADDON-20261231, 2026-12-31) — 애드센스 신청 전 최종 위생 점검
+
+- **OG 공유 태그**: `templates/base.html` 에 `og:type` · `og:site_name` · `og:locale` · `og:title` · `og:description` · `og:url`(= canonical) · `og:image`(`https://parkgolflink.kr/assets/og-default.png`, 1200×630) · `og:image:width/height/type/alt` 와 `twitter:card=summary_large_image` 를 넣어 **sitemap 93페이지 전부**에 적용했다(구장·가이드 상세 `og:type=article`, 나머지 `website`). `404.html` 에도 같은 OG 태그가 들어간다.
+- **기본 공유 이미지 `/assets/og-default.png`**: 흰 바탕 + 깊은 포레스트(`#0f3d2e`) 브랜드, 헤더와 같은 깃발·공 마크, 큰 한글 문구(파크골프링크 · 전국 파크골프장, 네 칸으로 먼저 봅니다 · 예약 방법 / 관외 이용 / 이용료 / 홀 수 타일 · parkgolflink.kr). 외부 의존성 없이 `scripts/make_og_image.py`(Pillow + 로컬 Noto Sans CJK KR, 2배 렌더 후 LANCZOS 축소)로 생성한 **1200×630 PNG(114,755 bytes)**. `assets/` 에 두어 빌드가 `dist/assets/` 로 복사한다.
+- **한글 `404.html`**: `templates/pages/404.html` — 같은 헤더·푸터, 큰 `404` 배지 + `페이지를 찾을 수 없습니다` h1 + 짧은 안내, 높이 56px 버튼 2개 `홈으로 가기`(→ `/`) · `구장 찾기`(→ `/region/`). 어느 깊이의 없는 주소에서도 에셋이 열리도록 절대 경로(`/assets/...`)를 쓴다. **`404.html` 만 `noindex,nofollow`**, sitemap 93 URL 에는 넣지 않는다(빌드가 확인). 나머지 93페이지는 `index,follow` 유지.
+- **외부 링크 전수 감사** (`scripts/audit_external_links.py` → `qa/external_link_audit_20261231.json`): 93페이지(+404)에서 타 도메인 외부 URL **84개(62개 호스트)** 추출, 브라우저 User-Agent 로 하나씩(호스트별 간격 유지) 요청 → **HTTP 200 74개**, **연결 시간 초과 10개**(감사 환경에서 응답 없음 — 404·깨짐 아님), **404 로 확인된 외부 링크 0개**. HEAD 를 404/405 로 거부하는 서버(`law.go.kr` 익산시 조례)는 GET 200 으로 확인했고, TLS 체인이 불완전한 기관 사이트 4개(`djsiseol.or.kr` 2 · `gn.go.kr` 1 · `yeyak.gys.or.kr` 1)는 curl 로 200 확인. `http://` 리소스(이미지·스크립트·스타일시트) **0개** — 혼합 콘텐츠 없음. `http://` 앵커 링크 1개(김해 한림술뫼 공식 안내, timeout 으로 https 대체 확인 불가)는 데이터 원문 그대로 두고 기록만 했다. 끊긴 외부 URL 이 없어 URL 수정은 하지 않았다.
+  - 시간 초과 10개 호스트: `gimhae.go.kr`(2) · `busan.go.kr`(3) · `incheon.go.kr`(1) · `jinju.go.kr`(1) · `sccouncil.go.kr`(1) · `parkgolf.cauc.or.kr`(1) · `psf.kr`(1).
+- **Playwright 전수 점검** (`scripts/qa_addon.py` → `qa/qa_report_addon_20261231.json`): sitemap 93페이지 × 2뷰포트(360×780, 1280×800) = **186건 실패 0**. console error 0 · pageerror 0 · HTTP ≥400 0 · requestfailed 0 · 혼합 콘텐츠 0 · 가로 넘침 0px · body 17px · 금지어 0 · OG 누락/불일치 0. `<img>` 태그는 93페이지 모두 0개(그래픽은 인라인 SVG) → 깨진 이미지 0 · alt 누락 0. 404 로컬 점검(없는 경로 2개 × 2뷰포트): HTTP 404 · 한글 h1 · 버튼 높이 56px · `noindex,nofollow` · 에셋 200 · JS 오류 0(브라우저가 404 문서 자체에 남기는 "status of 404" 콘솔 안내만 예상대로 1건, 분리 기록).
+- **배포·라이브 검증** (`scripts/verify_live_addon.py` → `qa/live_verify_addon_20261231.json`): `main` `9dd6d13` · `gh-pages` `72d5f3f`(dist subtree split, 부모 `b426434`) · Pages build `status: built`(commit `72d5f3f`). sitemap 93 URL 전수 HTTP 200 **93/93** · `index,follow` **93/93** · OG 5종 **93/93** · 금지어 0. `/assets/og-default.png` HTTP 200 `image/png` 1200×630. `/no-such-page-check/` HTTP **404** + 한글 404.html(`noindex,nofollow`, 버튼 2개 56px, 절대 경로 에셋 200). `robots.txt`·`sitemap.xml`·`google86024c57f47f9ef7.html`(sha256 일치)·Naver 메타·`CNAME` 무변경. 라이브 Playwright 360px 3페이지(홈·구장·404): console 0 · pageerror 0 · overflow 0px.
+- **최종 감사 JSON**: `/workspace/downloads/parkgolf_addon_20261231/pg_h4_addon_audit_20261231.json`, 스크린샷: `addon-m360-home.png` · `addon-m360-course.png`(경주파크골프장 2구장) · `addon-m360-404.png`.
+- **고정 파일**: `about.html`·`contact.html`·`terms.html`·`privacy.html` 의 `<main>`·푸터 해시 무변경(바뀐 것은 `base.html` 의 OG/twitter 메타 추가뿐). `robots.txt`·`sitemap.xml`(93 URL 동일)·`google86024c57f47f9ef7.html`·Naver 메타·`dist/CNAME`·`dist/.nojekyll` 무변경. WhiskyWorld 저장소·폴더는 건드리지 않았다.
 
 ## Phase 2로 넘어가기 전 체크리스트
 
