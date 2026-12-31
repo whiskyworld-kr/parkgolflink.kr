@@ -48,6 +48,15 @@
 - 정책 페이지 정리: `contact.html` 에 문의 이메일(`gentlemcw@gmail.com`)·문의 유형·처리 기준 시간 보강, `terms.html`·`about.html`·`privacy.html` 의 내부·영문 기술 용어(`VERIFIED`·`NEED_REVIEW`·`index, follow`·`sitemap.xml`·`sessionStorage` 등)를 사용자용 한글로 치환(HTML `<meta name="robots" content="index,follow">` 태그는 유지), 푸터에 문의 이메일·독립 운영·저작권 2줄 추가.
 - 빌드: **HTML 89개 = sitemap 89개** = 정책 5 + 지역 목록 1 + 지역 17 + 가이드 목록 1 + 가이드 15 + 구장 50. `index,follow` 89/89, `noindex` 0, 금지어 0, 비공개 레코드 누수 0.
 
+## 문의·소개·약관 카피 반영 (PG-PAGES-CONTACT-ABOUT-TERMS-20261231, 2026-12-31)
+
+- 보리(뮤즈)가 확정한 시니어용 한국어 원고 `/workspace/downloads/parkgolf_policy_copy_20261231/policy_copy.json` 을 `templates/pages/about.html` · `templates/pages/contact.html` · `templates/pages/terms.html` 에 그대로 반영했다(제목·인트로·섹션·목록·문단·하단 안내 문구).
+- `contact.html`: 첫 화면 안에 `문의 이메일` 카드(큰 글자 `gentlemcw@gmail.com` + 높이 50px `이메일 보내기` mailto 버튼 + `[파크골프링크 문의]` 제목 안내)를 두고, 아래에 보내 주실 내용·답변 안내·개인정보 안내를 정리했다.
+- `about.html`: `파크골프링크 소개` — 무엇을 알려 드리는지, 정보를 확인하는 기준, 하지 않는 일, 함께 더 정확하게 만들기. `terms.html`: `이용약관·운영기준` 제1조~제6조.
+- 빌드 메타: `contact.html` 제목 `문의하기 — 파크골프링크`, 소개·문의 설명 문구 갱신. 정책 3페이지에 `{{CONTACT_EMAIL}}` 0건, `VERIFIED`·`NEED_REVIEW`·`UNVERIFIED`·`UNKNOWN`·`index,follow`·`sitemap.xml`·`robots.txt`·`null` 보이는 글자 0건, 금지어 0건.
+- QA: `scripts/qa_policy.py` — 3페이지 × 3뷰포트(360/390/1280) = 9건 실패 0(overflow 0px, body 17px, 터치 44px+, console error 0). 360 뷰포트에서 문의 이메일 버튼(50px) 첫 화면 안 노출 확인. 리포트 `qa/qa_report_policy_20261231.json`, 스크린샷 `/workspace/downloads/parkgolf_policy_copy_20261231/policy-m360-contact.png` · `policy-m360-about.png` · `policy-m360-terms.png`.
+- 전체 회귀: `scripts/qa_h4.py` 재실행 89페이지 × 3뷰포트 = 267건 실패 0(보이는 글자 기술토큰 0, 금지어 0, 터치 44px, 푸터 링크 4 + 문의 이메일 1).
+
 ### H4 지역별 VERIFIED 50곳
 
 | 지역 | 곳 | 구장 (기존/H4 신규) |

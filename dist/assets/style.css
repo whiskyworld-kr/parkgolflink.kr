@@ -1457,6 +1457,59 @@ tbody td:first-child {
   font-size: 14.5px;
 }
 
+/* 문의 페이지 — 이메일 카드 (첫 화면에 큰 글자 + 44px 이상 누르는 버튼) */
+.contact-card {
+  max-width: 760px;
+  margin-top: 18px;
+  padding: 18px 18px 16px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--bg-soft);
+}
+
+.contact-card__label {
+  margin: 0 0 2px;
+  color: var(--ink-soft);
+  font-size: 15px;
+  font-weight: 700;
+}
+
+.contact-card__email {
+  margin: 0 0 12px;
+  font-size: 22px;
+  font-weight: 700;
+  line-height: 1.35;
+  letter-spacing: -0.01em;
+  overflow-wrap: anywhere;
+}
+
+.contact-card__email a {
+  display: inline-flex;
+  align-items: center;
+  min-height: var(--tap);
+  color: var(--brand-dark);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.contact-card__btn {
+  width: 100%;
+}
+
+.contact-card__note {
+  margin: 12px 0 0;
+  color: var(--ink-muted);
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+@media (min-width: 600px) {
+  .contact-card__btn {
+    width: auto;
+    min-width: 220px;
+  }
+}
+
 /* ───────────────────────── Footer ───────────────────────── */
 .site-footer {
   margin-top: 56px;

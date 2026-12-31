@@ -1,0 +1,516 @@
+{
+  "base_url": "http://127.0.0.1:33689",
+  "pages": [
+    "/about.html",
+    "/contact.html",
+    "/terms.html"
+  ],
+  "viewports": [
+    {
+      "name": "m360",
+      "width": 360,
+      "height": 780
+    },
+    {
+      "name": "m390",
+      "width": 390,
+      "height": 844
+    },
+    {
+      "name": "pc1280",
+      "width": 1280,
+      "height": 800
+    }
+  ],
+  "per_viewport": {
+    "m360": {
+      "max_overflow_px": 0,
+      "max_overflow_page": null,
+      "min_body_font_px": 17,
+      "min_touch_height_px": 44,
+      "min_touch_height_page": "/about.html",
+      "min_touch_height_info": "button.back-btn \"이전 화면으로 돌아가기\"",
+      "min_touch_width_px": 44,
+      "min_touch_width_page": "/about.html",
+      "min_touch_width_info": "a \"홈\"",
+      "console_errors": 0,
+      "page_errors": 0,
+      "http_ge_400": 0,
+      "request_failed": 0,
+      "forbidden_word_hits": 0,
+      "contact_token_hits": 0,
+      "tech_token_hits": 0,
+      "per_page": {
+        "/about.html": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchHeightInfo": "button.back-btn \"이전 화면으로 돌아가기\"",
+          "minTouchWidth": 44,
+          "minTouchWidthInfo": "a \"홈\"",
+          "touchTargets": 12,
+          "httpStatus": 200,
+          "consoleErrors": 0,
+          "pageErrors": 0,
+          "techTokens": {
+            "VERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "UNVERIFIED": 0,
+            "UNKNOWN": 0,
+            "index,follow": 0,
+            "sitemap.xml": 0,
+            "robots.txt": 0,
+            "null": 0
+          },
+          "forbiddenCount": 0,
+          "contactTokenCount": 0,
+          "h1Text": "파크골프링크 소개",
+          "mailInfo": [
+            {
+              "href": "mailto:gentlemcw@gmail.com",
+              "text": "gentlemcw@gmail.com",
+              "className": "footer-mail",
+              "height": 44,
+              "width": 147.78,
+              "top": 1946.44,
+              "bottom": 1990.44,
+              "fontSize": 13,
+              "aboveFold": false
+            }
+          ]
+        },
+        "/contact.html": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchHeightInfo": "button.back-btn \"이전 화면으로 돌아가기\"",
+          "minTouchWidth": 44,
+          "minTouchWidthInfo": "a \"홈\"",
+          "touchTargets": 14,
+          "httpStatus": 200,
+          "consoleErrors": 0,
+          "pageErrors": 0,
+          "techTokens": {
+            "VERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "UNVERIFIED": 0,
+            "UNKNOWN": 0,
+            "index,follow": 0,
+            "sitemap.xml": 0,
+            "robots.txt": 0,
+            "null": 0
+          },
+          "forbiddenCount": 0,
+          "contactTokenCount": 0,
+          "h1Text": "문의하기",
+          "mailInfo": [
+            {
+              "href": "mailto:gentlemcw@gmail.com",
+              "text": "gentlemcw@gmail.com",
+              "className": "",
+              "height": 44,
+              "width": 212.83,
+              "top": 497.08,
+              "bottom": 541.08,
+              "fontSize": 22,
+              "aboveFold": true
+            },
+            {
+              "href": "mailto:gentlemcw@gmail.com?subject=%5B파크골프링크%20문의%5D",
+              "text": "이메일 보내기",
+              "className": "btn contact-card__btn",
+              "height": 50,
+              "width": 290,
+              "top": 553.08,
+              "bottom": 603.08,
+              "fontSize": 17,
+              "aboveFold": true
+            },
+            {
+              "href": "mailto:gentlemcw@gmail.com",
+              "text": "gentlemcw@gmail.com",
+              "className": "footer-mail",
+              "height": 44,
+              "width": 147.78,
+              "top": 1786.39,
+              "bottom": 1830.39,
+              "fontSize": 13,
+              "aboveFold": false
+            }
+          ]
+        },
+        "/terms.html": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchHeightInfo": "button.back-btn \"이전 화면으로 돌아가기\"",
+          "minTouchWidth": 44,
+          "minTouchWidthInfo": "a \"홈\"",
+          "touchTargets": 12,
+          "httpStatus": 200,
+          "consoleErrors": 0,
+          "pageErrors": 0,
+          "techTokens": {
+            "VERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "UNVERIFIED": 0,
+            "UNKNOWN": 0,
+            "index,follow": 0,
+            "sitemap.xml": 0,
+            "robots.txt": 0,
+            "null": 0
+          },
+          "forbiddenCount": 0,
+          "contactTokenCount": 0,
+          "h1Text": "이용약관·운영기준",
+          "mailInfo": [
+            {
+              "href": "mailto:gentlemcw@gmail.com",
+              "text": "gentlemcw@gmail.com",
+              "className": "footer-mail",
+              "height": 44,
+              "width": 147.78,
+              "top": 1926.45,
+              "bottom": 1970.45,
+              "fontSize": 13,
+              "aboveFold": false
+            }
+          ]
+        }
+      }
+    },
+    "m390": {
+      "max_overflow_px": 0,
+      "max_overflow_page": null,
+      "min_body_font_px": 17,
+      "min_touch_height_px": 44,
+      "min_touch_height_page": "/about.html",
+      "min_touch_height_info": "button.back-btn \"이전 화면으로 돌아가기\"",
+      "min_touch_width_px": 44,
+      "min_touch_width_page": "/about.html",
+      "min_touch_width_info": "a \"홈\"",
+      "console_errors": 0,
+      "page_errors": 0,
+      "http_ge_400": 0,
+      "request_failed": 0,
+      "forbidden_word_hits": 0,
+      "contact_token_hits": 0,
+      "tech_token_hits": 0,
+      "per_page": {
+        "/about.html": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchHeightInfo": "button.back-btn \"이전 화면으로 돌아가기\"",
+          "minTouchWidth": 44,
+          "minTouchWidthInfo": "a \"홈\"",
+          "touchTargets": 12,
+          "httpStatus": 200,
+          "consoleErrors": 0,
+          "pageErrors": 0,
+          "techTokens": {
+            "VERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "UNVERIFIED": 0,
+            "UNKNOWN": 0,
+            "index,follow": 0,
+            "sitemap.xml": 0,
+            "robots.txt": 0,
+            "null": 0
+          },
+          "forbiddenCount": 0,
+          "contactTokenCount": 0,
+          "h1Text": "파크골프링크 소개",
+          "mailInfo": [
+            {
+              "href": "mailto:gentlemcw@gmail.com",
+              "text": "gentlemcw@gmail.com",
+              "className": "footer-mail",
+              "height": 44,
+              "width": 147.78,
+              "top": 1867,
+              "bottom": 1911,
+              "fontSize": 13,
+              "aboveFold": false
+            }
+          ]
+        },
+        "/contact.html": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchHeightInfo": "button.back-btn \"이전 화면으로 돌아가기\"",
+          "minTouchWidth": 44,
+          "minTouchWidthInfo": "a \"홈\"",
+          "touchTargets": 14,
+          "httpStatus": 200,
+          "consoleErrors": 0,
+          "pageErrors": 0,
+          "techTokens": {
+            "VERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "UNVERIFIED": 0,
+            "UNKNOWN": 0,
+            "index,follow": 0,
+            "sitemap.xml": 0,
+            "robots.txt": 0,
+            "null": 0
+          },
+          "forbiddenCount": 0,
+          "contactTokenCount": 0,
+          "h1Text": "문의하기",
+          "mailInfo": [
+            {
+              "href": "mailto:gentlemcw@gmail.com",
+              "text": "gentlemcw@gmail.com",
+              "className": "",
+              "height": 44,
+              "width": 212.83,
+              "top": 468.2,
+              "bottom": 512.2,
+              "fontSize": 22,
+              "aboveFold": true
+            },
+            {
+              "href": "mailto:gentlemcw@gmail.com?subject=%5B파크골프링크%20문의%5D",
+              "text": "이메일 보내기",
+              "className": "btn contact-card__btn",
+              "height": 50,
+              "width": 320,
+              "top": 524.2,
+              "bottom": 574.2,
+              "fontSize": 17,
+              "aboveFold": true
+            },
+            {
+              "href": "mailto:gentlemcw@gmail.com",
+              "text": "gentlemcw@gmail.com",
+              "className": "footer-mail",
+              "height": 44,
+              "width": 147.78,
+              "top": 1736.72,
+              "bottom": 1780.72,
+              "fontSize": 13,
+              "aboveFold": false
+            }
+          ]
+        },
+        "/terms.html": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchHeightInfo": "button.back-btn \"이전 화면으로 돌아가기\"",
+          "minTouchWidth": 44,
+          "minTouchWidthInfo": "a \"홈\"",
+          "touchTargets": 12,
+          "httpStatus": 200,
+          "consoleErrors": 0,
+          "pageErrors": 0,
+          "techTokens": {
+            "VERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "UNVERIFIED": 0,
+            "UNKNOWN": 0,
+            "index,follow": 0,
+            "sitemap.xml": 0,
+            "robots.txt": 0,
+            "null": 0
+          },
+          "forbiddenCount": 0,
+          "contactTokenCount": 0,
+          "h1Text": "이용약관·운영기준",
+          "mailInfo": [
+            {
+              "href": "mailto:gentlemcw@gmail.com",
+              "text": "gentlemcw@gmail.com",
+              "className": "footer-mail",
+              "height": 44,
+              "width": 147.78,
+              "top": 1846.16,
+              "bottom": 1890.16,
+              "fontSize": 13,
+              "aboveFold": false
+            }
+          ]
+        }
+      }
+    },
+    "pc1280": {
+      "max_overflow_px": 0,
+      "max_overflow_page": null,
+      "min_body_font_px": 17,
+      "min_touch_height_px": 44,
+      "min_touch_height_page": "/about.html",
+      "min_touch_height_info": "button.back-btn \"이전 화면으로 돌아가기\"",
+      "min_touch_width_px": 44,
+      "min_touch_width_page": "/about.html",
+      "min_touch_width_info": "a \"홈\"",
+      "console_errors": 0,
+      "page_errors": 0,
+      "http_ge_400": 0,
+      "request_failed": 0,
+      "forbidden_word_hits": 0,
+      "contact_token_hits": 0,
+      "tech_token_hits": 0,
+      "per_page": {
+        "/about.html": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchHeightInfo": "button.back-btn \"이전 화면으로 돌아가기\"",
+          "minTouchWidth": 44,
+          "minTouchWidthInfo": "a \"홈\"",
+          "touchTargets": 12,
+          "httpStatus": 200,
+          "consoleErrors": 0,
+          "pageErrors": 0,
+          "techTokens": {
+            "VERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "UNVERIFIED": 0,
+            "UNKNOWN": 0,
+            "index,follow": 0,
+            "sitemap.xml": 0,
+            "robots.txt": 0,
+            "null": 0
+          },
+          "forbiddenCount": 0,
+          "contactTokenCount": 0,
+          "h1Text": "파크골프링크 소개",
+          "mailInfo": [
+            {
+              "href": "mailto:gentlemcw@gmail.com",
+              "text": "gentlemcw@gmail.com",
+              "className": "footer-mail",
+              "height": 44,
+              "width": 147.78,
+              "top": 1488.78,
+              "bottom": 1532.78,
+              "fontSize": 13,
+              "aboveFold": false
+            }
+          ]
+        },
+        "/contact.html": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchHeightInfo": "button.back-btn \"이전 화면으로 돌아가기\"",
+          "minTouchWidth": 44,
+          "minTouchWidthInfo": "a \"홈\"",
+          "touchTargets": 14,
+          "httpStatus": 200,
+          "consoleErrors": 0,
+          "pageErrors": 0,
+          "techTokens": {
+            "VERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "UNVERIFIED": 0,
+            "UNKNOWN": 0,
+            "index,follow": 0,
+            "sitemap.xml": 0,
+            "robots.txt": 0,
+            "null": 0
+          },
+          "forbiddenCount": 0,
+          "contactTokenCount": 0,
+          "h1Text": "문의하기",
+          "mailInfo": [
+            {
+              "href": "mailto:gentlemcw@gmail.com",
+              "text": "gentlemcw@gmail.com",
+              "className": "",
+              "height": 44,
+              "width": 212.83,
+              "top": 395.92,
+              "bottom": 439.92,
+              "fontSize": 22,
+              "aboveFold": true
+            },
+            {
+              "href": "mailto:gentlemcw@gmail.com?subject=%5B파크골프링크%20문의%5D",
+              "text": "이메일 보내기",
+              "className": "btn contact-card__btn",
+              "height": 50,
+              "width": 220,
+              "top": 451.92,
+              "bottom": 501.92,
+              "fontSize": 17,
+              "aboveFold": true
+            },
+            {
+              "href": "mailto:gentlemcw@gmail.com",
+              "text": "gentlemcw@gmail.com",
+              "className": "footer-mail",
+              "height": 44,
+              "width": 147.78,
+              "top": 1359.11,
+              "bottom": 1403.11,
+              "fontSize": 13,
+              "aboveFold": false
+            }
+          ]
+        },
+        "/terms.html": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchHeightInfo": "button.back-btn \"이전 화면으로 돌아가기\"",
+          "minTouchWidth": 44,
+          "minTouchWidthInfo": "a \"홈\"",
+          "touchTargets": 12,
+          "httpStatus": 200,
+          "consoleErrors": 0,
+          "pageErrors": 0,
+          "techTokens": {
+            "VERIFIED": 0,
+            "NEED_REVIEW": 0,
+            "UNVERIFIED": 0,
+            "UNKNOWN": 0,
+            "index,follow": 0,
+            "sitemap.xml": 0,
+            "robots.txt": 0,
+            "null": 0
+          },
+          "forbiddenCount": 0,
+          "contactTokenCount": 0,
+          "h1Text": "이용약관·운영기준",
+          "mailInfo": [
+            {
+              "href": "mailto:gentlemcw@gmail.com",
+              "text": "gentlemcw@gmail.com",
+              "className": "footer-mail",
+              "height": 44,
+              "width": 147.78,
+              "top": 1500.08,
+              "bottom": 1544.08,
+              "fontSize": 13,
+              "aboveFold": false
+            }
+          ]
+        }
+      }
+    }
+  },
+  "screenshots": [
+    "/workspace/downloads/parkgolf_policy_copy_20261231/policy-m360-contact.png",
+    "/workspace/downloads/parkgolf_policy_copy_20261231/policy-m360-about.png",
+    "/workspace/downloads/parkgolf_policy_copy_20261231/policy-m360-terms.png"
+  ],
+  "summary": {
+    "pages_tested": 3,
+    "total_checks": 9,
+    "max_overflow_px": 0,
+    "min_body_font_px": 17,
+    "min_touch_height_px": 44,
+    "min_touch_width_px": 44,
+    "console_errors": 0,
+    "page_errors": 0,
+    "http_ge_400": 0,
+    "forbidden_word_hits": 0,
+    "contact_token_hits": 0,
+    "tech_token_hits": 0,
+    "failures": 0
+  },
+  "failures": []
+}
