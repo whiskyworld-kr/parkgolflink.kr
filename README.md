@@ -5,11 +5,11 @@
 - 작업 ID: `PG-H2-VERIFIED17-GUIDE15-20261231`
 - 기준 커밋: `4efcac8` (PG-REDESIGN-V2-PARKGOLFLINK-20261231) 위에 H2 빌드
 - 데이터 기준일 / 최종 확인일: `2026-12-31`
-- 상태: **GitHub Pages 연결(비색인)**. 공개 저장소 `whiskyworld-kr/parkgolflink-kr` 의 `gh-pages` 브랜치로 배포하고 custom domain `parkgolflink.kr`(CNAME)을 연결했다. 모든 HTML `noindex,nofollow` + `robots.txt` `Disallow: /` 유지, 색인 요청(IndexNow/GSC) 없음. DNS(`parkgolflink.kr`)는 아직 미설정.
+- 상태: **GitHub Pages 배포(비색인)**. 공개 저장소 `whiskyworld-kr/parkgolflink.kr`(저장소 이름에 점 포함)의 `gh-pages` 브랜치로 배포하고 custom domain `parkgolflink.kr`(CNAME)을 연결했다. HTTPS 인증서 승인(Let's Encrypt, ~2027-03-31). 모든 HTML `noindex,nofollow` + `robots.txt` `Disallow: /` 유지, 색인 요청(IndexNow/GSC) 없음. DNS: A 185.199.108~111.153 · `www` CNAME `whiskyworld-kr.github.io`.
 
 ## ⚠️ 가드레일
 
-1. 이 저장소는 **완전히 독립된 폴더**(`/workspace/parkgolf-db/`)이며 다른 사이트 저장소·배포 폴더(특히 위스키월드 `/workspace/work_deploy_ww`, `work_ww_*`, `whiskyworld-kr`의 다른 저장소)를 건드리지 않는다. (원격은 `whiskyworld-kr/parkgolflink-kr` 하나만)
+1. 이 저장소는 **완전히 독립된 폴더**(`/workspace/parkgolf-db/`)이며 다른 사이트 저장소·배포 폴더(특히 위스키월드 `/workspace/work_deploy_ww`, `work_ww_*`, `whiskyworld-kr`의 다른 저장소)를 건드리지 않는다. (원격은 `whiskyworld-kr/parkgolflink.kr` 하나만)
 2. 모든 HTML 에 `<meta name="robots" content="noindex,nofollow">`, `dist/robots.txt` 는 `Disallow: /`. 검색엔진에 노출될 수 있는 요소가 없다.
 3. **구장 정보는 공식 출처로 확인된 `status: "VERIFIED"` 레코드만 게시**한다. `NEED_REVIEW` / `UNVERIFIED` 레코드는 어떤 필드도 출력물(`dist/`, `sitemap.xml`)에 남지 않으며, 빌드가 누수 검사를 한다.
 4. 확인되지 않은 전화번호·요금·예약 정책을 지어내지 않는다. 확인 못 한 칸은 `미확인`으로 표시한다.
@@ -212,11 +212,11 @@ python3 scripts/qa_playwright.py
 
 ## Phase 2로 넘어가기 전 체크리스트
 
-- [x] GitHub Pages 연결: `whiskyworld-kr/parkgolflink-kr` (public) · `gh-pages` 브랜치 · CNAME `parkgolflink.kr` (noindex 유지)
+- [x] GitHub Pages 연결: `whiskyworld-kr/parkgolflink.kr` (public, 저장소 이름에 점 포함) · `gh-pages` 브랜치 루트 · CNAME `parkgolflink.kr` (noindex 유지)
 - [x] `scripts/build.py` 의 `SITE_ORIGIN` 을 실제 도메인(`https://parkgolflink.kr`)으로 교체
-- [ ] DNS에서 `parkgolflink.kr` A 레코드(185.199.108~111.153) 연결 후 HTTPS 인증서 승인 확인
-- [ ] DNS/HTTPS 잠금 통과 후 대표님 확인 시에만 `noindex,nofollow`·`robots.txt` 해제
-- [ ] `noindex,nofollow` 메타와 `robots.txt Disallow: /` 해제 여부 결정 (현재는 절대 해제하지 않음)
+- [x] DNS 연결 확인: A `185.199.108~111.153` · `www` CNAME `whiskyworld-kr.github.io` · HTTPS 인증서 승인(Let's Encrypt, `parkgolflink.kr`+`www`)
+- [ ] GitHub Pages 설정에서 **Enforce HTTPS** 켜기 (통합 토큰은 Pages 설정 변경 403 → 저장소 Settings → Pages에서 1회 클릭; 현재 `https_enforced=false`)
+- [ ] DNS/HTTPS 잠금 통과 후 대표님 확인 시에만 `noindex,nofollow`·`robots.txt` 해제 (현재는 절대 해제하지 않음)
 - [ ] `verified17.json` 레코드의 주소·전화·운영시간 등 추가 항목을 공식 출처에서 확인해 보강
 - [ ] 미확인 지역(경기·대구·울산·전북·제주 등) 구장 레코드 승격
 - [ ] 문의 접수 창구(이메일·양식) 개설 후 `contact.html`·`privacy.html` 갱신
