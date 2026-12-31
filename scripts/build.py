@@ -27,9 +27,11 @@ ASSETS = ROOT / "assets"
 DIST = ROOT / "dist"
 QA_DIR = ROOT / "qa"
 
-# Phase 1 로컬 전용 자리표시자 도메인(.example 예약 TLD — 실제로 열리지 않음).
-# 배포 전에 실제 도메인으로 바꾼다. 지금은 절대 외부에 올리지 않는다.
-SITE_ORIGIN = "https://parkgolflink.example"
+# 실제 도메인 (GitHub Pages custom domain CNAME 과 같은 값).
+# canonical·sitemap URL 은 실제 도메인으로 만들지만, 색인은 아직 막아 둔다
+# (모든 HTML noindex,nofollow + robots.txt Disallow: /).
+SITE_ORIGIN = "https://parkgolflink.kr"
+SITE_DOMAIN = "parkgolflink.kr"
 
 # 금지어: 1음절 'ㅅ+ㅏ+ㄴ' (U+C2FC). 이스케이프로만 표기해 소스에도 글자가 남지 않게 한다.
 FORBIDDEN_CHAR = "\uc2fc"
@@ -812,7 +814,9 @@ def build() -> dict:
         )
         counts["course"] += 1
 
-    # ── robots.txt / sitemap.xml ──
+    # ── GitHub Pages 설정 파일: CNAME / .nojekyll / robots.txt / sitemap.xml ──
+    (DIST / "CNAME").write_text(SITE_DOMAIN + "\n", encoding="utf-8")
+    (DIST / ".nojekyll").write_text("", encoding="utf-8")
     (DIST / "robots.txt").write_text("User-agent: *\nDisallow: /\n", encoding="utf-8")
 
     sm = [
@@ -857,8 +861,14 @@ def build() -> dict:
     assert len(html_files) == 5 + 1 + 17 + 1 + 15 + len(verified), len(html_files)
     assert len(b.sitemap_paths) == len(html_files), (len(b.sitemap_paths), len(html_files))
 
+    if (DIST / "CNAME").read_text(encoding="utf-8") != SITE_DOMAIN + "\n":
+        raise BuildError("dist/CNAME 이 도메인과 다릅니다")
+    if not (DIST / ".nojekyll").exists():
+        raise BuildError("dist/.nojekyll 이 없습니다")
+
     report = {
-        "site_origin_placeholder": SITE_ORIGIN,
+        "site_origin": SITE_ORIGIN,
+        "site_domain": SITE_DOMAIN,
         "data_date": "2026-12-31",
         "counts": counts,
         "courses_total": len(courses),

@@ -1,5 +1,6 @@
 {
-  "site_origin_placeholder": "https://parkgolflink.example",
+  "site_origin": "https://parkgolflink.kr",
+  "site_domain": "parkgolflink.kr",
   "data_date": "2026-12-31",
   "counts": {
     "policy5": 5,

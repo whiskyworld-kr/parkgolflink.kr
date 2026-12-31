@@ -5,16 +5,16 @@
 - 작업 ID: `PG-H2-VERIFIED17-GUIDE15-20261231`
 - 기준 커밋: `4efcac8` (PG-REDESIGN-V2-PARKGOLFLINK-20261231) 위에 H2 빌드
 - 데이터 기준일 / 최종 확인일: `2026-12-31`
-- 상태: **로컬 전용**. 공개 배포·GitHub push·색인 요청(IndexNow/GSC) 없음. 보리(QA) 검수 전에는 공개하지 않는다.
+- 상태: **GitHub Pages 연결(비색인)**. 공개 저장소 `whiskyworld-kr/parkgolflink-kr` 의 `gh-pages` 브랜치로 배포하고 custom domain `parkgolflink.kr`(CNAME)을 연결했다. 모든 HTML `noindex,nofollow` + `robots.txt` `Disallow: /` 유지, 색인 요청(IndexNow/GSC) 없음. DNS(`parkgolflink.kr`)는 아직 미설정.
 
 ## ⚠️ 가드레일
 
-1. 이 저장소는 **완전히 독립된 폴더**(`/workspace/parkgolf-db/`)이며 다른 사이트 저장소·배포 폴더(특히 위스키월드 `/workspace/work_deploy_ww`, `work_ww_*`, `whiskyworld-kr`)를 건드리지 않는다. (원격 없음, push 없음)
+1. 이 저장소는 **완전히 독립된 폴더**(`/workspace/parkgolf-db/`)이며 다른 사이트 저장소·배포 폴더(특히 위스키월드 `/workspace/work_deploy_ww`, `work_ww_*`, `whiskyworld-kr`의 다른 저장소)를 건드리지 않는다. (원격은 `whiskyworld-kr/parkgolflink-kr` 하나만)
 2. 모든 HTML 에 `<meta name="robots" content="noindex,nofollow">`, `dist/robots.txt` 는 `Disallow: /`. 검색엔진에 노출될 수 있는 요소가 없다.
 3. **구장 정보는 공식 출처로 확인된 `status: "VERIFIED"` 레코드만 게시**한다. `NEED_REVIEW` / `UNVERIFIED` 레코드는 어떤 필드도 출력물(`dist/`, `sitemap.xml`)에 남지 않으며, 빌드가 누수 검사를 한다.
 4. 확인되지 않은 전화번호·요금·예약 정책을 지어내지 않는다. 확인 못 한 칸은 `미확인`으로 표시한다.
 5. 금지어: 1음절 `ㅅ+ㅏ+ㄴ`(U+C2FC). UI 문구·데이터·주석·산출물 어디에도 쓰지 않는다. 빌드가 프로젝트 전체를 검사한다.
-6. `SITE_ORIGIN` 은 `https://parkgolflink.example` 자리표시자 유지 (Phase 2 도메인 연결 전까지).
+6. `SITE_ORIGIN` = `https://parkgolflink.kr`, `dist/CNAME` = `parkgolflink.kr` (빌드가 매번 생성), `dist/.nojekyll` 생성. 색인은 아직 막아 둔다(noindex·robots).
 
 ## H2 반영 요약
 
@@ -212,8 +212,10 @@ python3 scripts/qa_playwright.py
 
 ## Phase 2로 넘어가기 전 체크리스트
 
-- [ ] 보리(QA) 검수 PASS 후 공개 배포 여부 결정 (지금은 로컬 커밋까지만)
-- [ ] `scripts/build.py` 의 `SITE_ORIGIN`(현재 `https://parkgolflink.example` 자리표시자)을 실제 도메인으로 교체
+- [x] GitHub Pages 연결: `whiskyworld-kr/parkgolflink-kr` (public) · `gh-pages` 브랜치 · CNAME `parkgolflink.kr` (noindex 유지)
+- [x] `scripts/build.py` 의 `SITE_ORIGIN` 을 실제 도메인(`https://parkgolflink.kr`)으로 교체
+- [ ] DNS에서 `parkgolflink.kr` A 레코드(185.199.108~111.153) 연결 후 HTTPS 인증서 승인 확인
+- [ ] DNS/HTTPS 잠금 통과 후 대표님 확인 시에만 `noindex,nofollow`·`robots.txt` 해제
 - [ ] `noindex,nofollow` 메타와 `robots.txt Disallow: /` 해제 여부 결정 (현재는 절대 해제하지 않음)
 - [ ] `verified17.json` 레코드의 주소·전화·운영시간 등 추가 항목을 공식 출처에서 확인해 보강
 - [ ] 미확인 지역(경기·대구·울산·전북·제주 등) 구장 레코드 승격
