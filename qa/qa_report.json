@@ -1,5 +1,5 @@
 {
-  "base_url": "http://127.0.0.1:60977",
+  "base_url": "http://127.0.0.1:41941",
   "viewports": [
     {
       "name": "m360",
@@ -17,7 +17,7 @@
       "height": 800
     }
   ],
-  "pages_tested": 42,
+  "pages_tested": 58,
   "paths": [
     "/",
     "/about.html",
@@ -44,27 +44,43 @@
     "/region/jeju/",
     "/guide/",
     "/guide/what-is-parkgolf/",
-    "/guide/beginner-checklist/",
-    "/guide/club-buying-guide/",
+    "/guide/beginner-essentials/",
+    "/guide/how-to-choose-club/",
     "/guide/ball-glove-shoes/",
     "/guide/basic-rules/",
     "/guide/score-calculation/",
     "/guide/reservation-methods/",
-    "/guide/free-courses/",
-    "/guide/non-resident-access/",
-    "/guide/club-membership/",
-    "/guide/tournaments/",
+    "/guide/find-free-courses/",
+    "/guide/out-of-town-guide/",
+    "/guide/join-club/",
+    "/guide/tournament-guide/",
     "/guide/winter-closure/",
     "/guide/screen-parkgolf/",
-    "/guide/etiquette/",
+    "/guide/etiquette-manner/",
     "/guide/faq/",
+    "/course/seoul/seoul-worldcup-park-parkgolf/",
+    "/course/seoul/seoul-jamsil-parkgolf/",
+    "/course/incheon/incheon-songdo-parkgolf/",
+    "/course/busan/busan-daejeo-ecopark-parkgolf/",
+    "/course/busan/busan-hwamyeong-ecopark-parkgolf/",
+    "/course/busan/busan-samrak-ecopark-parkgolf/",
+    "/course/gwangju/gwangju-seungchon-parkgolf/",
+    "/course/daejeon/daejeon-gapcheon-1-parkgolf/",
+    "/course/daejeon/daejeon-gapcheon-2-parkgolf/",
+    "/course/sejong/sejong-geumgang-parkgolf/",
+    "/course/gangwon/gangwon-chuncheon-seomyeon-parkgolf/",
+    "/course/chungbuk/chungbuk-provincial-parkgolf/",
+    "/course/chungnam/chungnam-cheonan-yugwansun-parkgolf/",
+    "/course/jeonnam/jeonnam-naju-nampyeong-parkgolf/",
+    "/course/gyeongbuk/gyeongbuk-pohang-gokgang-parkgolf/",
+    "/course/gyeongbuk/gyeongbuk-gyeongju-1-parkgolf/",
+    "/course/gyeongnam/gyeongnam-changwon-daesan-parkgolf/",
     "/course/gyeonggi/yangpyeong/",
-    "/course/gyeongbuk/gumi-dongnak/",
-    "/course/chungbuk/chungbuk-provincial/"
+    "/course/gyeongbuk/gumi-dongnak/"
   ],
   "per_viewport": {
     "m360": {
-      "pages": 42,
+      "pages": 58,
       "max_overflow_px": 0,
       "max_overflow_page": null,
       "min_body_font_px": 17,
@@ -72,7 +88,7 @@
       "min_touch_height_page": "/",
       "min_touch_height_info": "a.brand \"파크골프링크 홈\"",
       "min_touch_width_px": 44,
-      "total_touch_targets": 791,
+      "total_touch_targets": 1156,
       "console_errors": 0,
       "page_errors": 0,
       "http_ge_400": 0,
@@ -90,7 +106,7 @@
           "bodyFont": 17,
           "minTouchHeight": 44,
           "minTouchWidth": 44,
-          "touchTargets": 44,
+          "touchTargets": 60,
           "httpStatus": 200
         },
         "/about.html": {
@@ -154,7 +170,7 @@
           "bodyFont": 17,
           "minTouchHeight": 44,
           "minTouchWidth": 44,
-          "touchTargets": 20,
+          "touchTargets": 19,
           "httpStatus": 200
         },
         "/region/gangwon/": {
@@ -162,7 +178,7 @@
           "bodyFont": 17,
           "minTouchHeight": 44,
           "minTouchWidth": 44,
-          "touchTargets": 20,
+          "touchTargets": 19,
           "httpStatus": 200
         },
         "/region/chungbuk/": {
@@ -178,7 +194,7 @@
           "bodyFont": 17,
           "minTouchHeight": 44,
           "minTouchWidth": 44,
-          "touchTargets": 20,
+          "touchTargets": 19,
           "httpStatus": 200
         },
         "/region/daejeon/": {
@@ -194,7 +210,7 @@
           "bodyFont": 17,
           "minTouchHeight": 44,
           "minTouchWidth": 44,
-          "touchTargets": 20,
+          "touchTargets": 19,
           "httpStatus": 200
         },
         "/region/jeonbuk/": {
@@ -210,7 +226,7 @@
           "bodyFont": 17,
           "minTouchHeight": 44,
           "minTouchWidth": 44,
-          "touchTargets": 20,
+          "touchTargets": 19,
           "httpStatus": 200
         },
         "/region/gwangju/": {
@@ -218,7 +234,7 @@
           "bodyFont": 17,
           "minTouchHeight": 44,
           "minTouchWidth": 44,
-          "touchTargets": 20,
+          "touchTargets": 19,
           "httpStatus": 200
         },
         "/region/gyeongbuk/": {
@@ -226,7 +242,7 @@
           "bodyFont": 17,
           "minTouchHeight": 44,
           "minTouchWidth": 44,
-          "touchTargets": 19,
+          "touchTargets": 21,
           "httpStatus": 200
         },
         "/region/gyeongnam/": {
@@ -234,7 +250,7 @@
           "bodyFont": 17,
           "minTouchHeight": 44,
           "minTouchWidth": 44,
-          "touchTargets": 20,
+          "touchTargets": 19,
           "httpStatus": 200
         },
         "/region/daegu/": {
@@ -250,7 +266,7 @@
           "bodyFont": 17,
           "minTouchHeight": 44,
           "minTouchWidth": 44,
-          "touchTargets": 20,
+          "touchTargets": 21,
           "httpStatus": 200
         },
         "/region/ulsan/": {
@@ -282,23 +298,23 @@
           "bodyFont": 17,
           "minTouchHeight": 44,
           "minTouchWidth": 44,
-          "touchTargets": 16,
+          "touchTargets": 17,
           "httpStatus": 200
         },
-        "/guide/beginner-checklist/": {
+        "/guide/beginner-essentials/": {
           "overflowPx": 0,
           "bodyFont": 17,
           "minTouchHeight": 44,
           "minTouchWidth": 44,
-          "touchTargets": 17,
+          "touchTargets": 18,
           "httpStatus": 200
         },
-        "/guide/club-buying-guide/": {
+        "/guide/how-to-choose-club/": {
           "overflowPx": 0,
           "bodyFont": 17,
           "minTouchHeight": 44,
           "minTouchWidth": 44,
-          "touchTargets": 17,
+          "touchTargets": 19,
           "httpStatus": 200
         },
         "/guide/ball-glove-shoes/": {
@@ -306,7 +322,7 @@
           "bodyFont": 17,
           "minTouchHeight": 44,
           "minTouchWidth": 44,
-          "touchTargets": 17,
+          "touchTargets": 19,
           "httpStatus": 200
         },
         "/guide/basic-rules/": {
@@ -314,7 +330,7 @@
           "bodyFont": 17,
           "minTouchHeight": 44,
           "minTouchWidth": 44,
-          "touchTargets": 17,
+          "touchTargets": 18,
           "httpStatus": 200
         },
         "/guide/score-calculation/": {
@@ -322,7 +338,7 @@
           "bodyFont": 17,
           "minTouchHeight": 44,
           "minTouchWidth": 44,
-          "touchTargets": 17,
+          "touchTargets": 18,
           "httpStatus": 200
         },
         "/guide/reservation-methods/": {
@@ -330,39 +346,39 @@
           "bodyFont": 17,
           "minTouchHeight": 44,
           "minTouchWidth": 44,
-          "touchTargets": 17,
+          "touchTargets": 18,
           "httpStatus": 200
         },
-        "/guide/free-courses/": {
+        "/guide/find-free-courses/": {
           "overflowPx": 0,
           "bodyFont": 17,
           "minTouchHeight": 44,
           "minTouchWidth": 44,
-          "touchTargets": 17,
+          "touchTargets": 19,
           "httpStatus": 200
         },
-        "/guide/non-resident-access/": {
+        "/guide/out-of-town-guide/": {
           "overflowPx": 0,
           "bodyFont": 17,
           "minTouchHeight": 44,
           "minTouchWidth": 44,
-          "touchTargets": 17,
+          "touchTargets": 19,
           "httpStatus": 200
         },
-        "/guide/club-membership/": {
+        "/guide/join-club/": {
           "overflowPx": 0,
           "bodyFont": 17,
           "minTouchHeight": 44,
           "minTouchWidth": 44,
-          "touchTargets": 17,
+          "touchTargets": 18,
           "httpStatus": 200
         },
-        "/guide/tournaments/": {
+        "/guide/tournament-guide/": {
           "overflowPx": 0,
           "bodyFont": 17,
           "minTouchHeight": 44,
           "minTouchWidth": 44,
-          "touchTargets": 17,
+          "touchTargets": 19,
           "httpStatus": 200
         },
         "/guide/winter-closure/": {
@@ -370,7 +386,7 @@
           "bodyFont": 17,
           "minTouchHeight": 44,
           "minTouchWidth": 44,
-          "touchTargets": 17,
+          "touchTargets": 18,
           "httpStatus": 200
         },
         "/guide/screen-parkgolf/": {
@@ -378,15 +394,15 @@
           "bodyFont": 17,
           "minTouchHeight": 44,
           "minTouchWidth": 44,
-          "touchTargets": 17,
+          "touchTargets": 19,
           "httpStatus": 200
         },
-        "/guide/etiquette/": {
+        "/guide/etiquette-manner/": {
           "overflowPx": 0,
           "bodyFont": 17,
           "minTouchHeight": 44,
           "minTouchWidth": 44,
-          "touchTargets": 17,
+          "touchTargets": 18,
           "httpStatus": 200
         },
         "/guide/faq/": {
@@ -394,7 +410,143 @@
           "bodyFont": 17,
           "minTouchHeight": 44,
           "minTouchWidth": 44,
-          "touchTargets": 16,
+          "touchTargets": 18,
+          "httpStatus": 200
+        },
+        "/course/seoul/seoul-worldcup-park-parkgolf/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 20,
+          "httpStatus": 200
+        },
+        "/course/seoul/seoul-jamsil-parkgolf/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 20,
+          "httpStatus": 200
+        },
+        "/course/incheon/incheon-songdo-parkgolf/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 23,
+          "httpStatus": 200
+        },
+        "/course/busan/busan-daejeo-ecopark-parkgolf/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 20,
+          "httpStatus": 200
+        },
+        "/course/busan/busan-hwamyeong-ecopark-parkgolf/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 20,
+          "httpStatus": 200
+        },
+        "/course/busan/busan-samrak-ecopark-parkgolf/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 20,
+          "httpStatus": 200
+        },
+        "/course/gwangju/gwangju-seungchon-parkgolf/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 20,
+          "httpStatus": 200
+        },
+        "/course/daejeon/daejeon-gapcheon-1-parkgolf/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 20,
+          "httpStatus": 200
+        },
+        "/course/daejeon/daejeon-gapcheon-2-parkgolf/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 20,
+          "httpStatus": 200
+        },
+        "/course/sejong/sejong-geumgang-parkgolf/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 20,
+          "httpStatus": 200
+        },
+        "/course/gangwon/gangwon-chuncheon-seomyeon-parkgolf/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 22,
+          "httpStatus": 200
+        },
+        "/course/chungbuk/chungbuk-provincial-parkgolf/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 20,
+          "httpStatus": 200
+        },
+        "/course/chungnam/chungnam-cheonan-yugwansun-parkgolf/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 22,
+          "httpStatus": 200
+        },
+        "/course/jeonnam/jeonnam-naju-nampyeong-parkgolf/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 23,
+          "httpStatus": 200
+        },
+        "/course/gyeongbuk/gyeongbuk-pohang-gokgang-parkgolf/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 21,
+          "httpStatus": 200
+        },
+        "/course/gyeongbuk/gyeongbuk-gyeongju-1-parkgolf/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 20,
+          "httpStatus": 200
+        },
+        "/course/gyeongnam/gyeongnam-changwon-daesan-parkgolf/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 20,
           "httpStatus": 200
         },
         "/course/gyeonggi/yangpyeong/": {
@@ -412,19 +564,13 @@
           "minTouchWidth": 44,
           "touchTargets": 21,
           "httpStatus": 200
-        },
-        "/course/chungbuk/chungbuk-provincial/": {
-          "overflowPx": 0,
-          "bodyFont": 17,
-          "minTouchHeight": 44,
-          "minTouchWidth": 44,
-          "touchTargets": 20,
-          "httpStatus": 200
         }
-      }
+      },
+      "ext_source_links_total": 53,
+      "notice_banner_pages": 5
     },
     "m390": {
-      "pages": 42,
+      "pages": 58,
       "max_overflow_px": 0,
       "max_overflow_page": null,
       "min_body_font_px": 17,
@@ -432,7 +578,7 @@
       "min_touch_height_page": "/",
       "min_touch_height_info": "a.brand \"파크골프링크 홈\"",
       "min_touch_width_px": 44,
-      "total_touch_targets": 791,
+      "total_touch_targets": 1156,
       "console_errors": 0,
       "page_errors": 0,
       "http_ge_400": 0,
@@ -450,7 +596,7 @@
           "bodyFont": 17,
           "minTouchHeight": 44,
           "minTouchWidth": 44,
-          "touchTargets": 44,
+          "touchTargets": 60,
           "httpStatus": 200
         },
         "/about.html": {
@@ -514,7 +660,7 @@
           "bodyFont": 17,
           "minTouchHeight": 44,
           "minTouchWidth": 44,
-          "touchTargets": 20,
+          "touchTargets": 19,
           "httpStatus": 200
         },
         "/region/gangwon/": {
@@ -522,7 +668,7 @@
           "bodyFont": 17,
           "minTouchHeight": 44,
           "minTouchWidth": 44,
-          "touchTargets": 20,
+          "touchTargets": 19,
           "httpStatus": 200
         },
         "/region/chungbuk/": {
@@ -538,7 +684,7 @@
           "bodyFont": 17,
           "minTouchHeight": 44,
           "minTouchWidth": 44,
-          "touchTargets": 20,
+          "touchTargets": 19,
           "httpStatus": 200
         },
         "/region/daejeon/": {
@@ -554,7 +700,7 @@
           "bodyFont": 17,
           "minTouchHeight": 44,
           "minTouchWidth": 44,
-          "touchTargets": 20,
+          "touchTargets": 19,
           "httpStatus": 200
         },
         "/region/jeonbuk/": {
@@ -570,7 +716,7 @@
           "bodyFont": 17,
           "minTouchHeight": 44,
           "minTouchWidth": 44,
-          "touchTargets": 20,
+          "touchTargets": 19,
           "httpStatus": 200
         },
         "/region/gwangju/": {
@@ -578,7 +724,7 @@
           "bodyFont": 17,
           "minTouchHeight": 44,
           "minTouchWidth": 44,
-          "touchTargets": 20,
+          "touchTargets": 19,
           "httpStatus": 200
         },
         "/region/gyeongbuk/": {
@@ -586,7 +732,7 @@
           "bodyFont": 17,
           "minTouchHeight": 44,
           "minTouchWidth": 44,
-          "touchTargets": 19,
+          "touchTargets": 21,
           "httpStatus": 200
         },
         "/region/gyeongnam/": {
@@ -594,7 +740,7 @@
           "bodyFont": 17,
           "minTouchHeight": 44,
           "minTouchWidth": 44,
-          "touchTargets": 20,
+          "touchTargets": 19,
           "httpStatus": 200
         },
         "/region/daegu/": {
@@ -610,7 +756,7 @@
           "bodyFont": 17,
           "minTouchHeight": 44,
           "minTouchWidth": 44,
-          "touchTargets": 20,
+          "touchTargets": 21,
           "httpStatus": 200
         },
         "/region/ulsan/": {
@@ -642,23 +788,23 @@
           "bodyFont": 17,
           "minTouchHeight": 44,
           "minTouchWidth": 44,
-          "touchTargets": 16,
+          "touchTargets": 17,
           "httpStatus": 200
         },
-        "/guide/beginner-checklist/": {
+        "/guide/beginner-essentials/": {
           "overflowPx": 0,
           "bodyFont": 17,
           "minTouchHeight": 44,
           "minTouchWidth": 44,
-          "touchTargets": 17,
+          "touchTargets": 18,
           "httpStatus": 200
         },
-        "/guide/club-buying-guide/": {
+        "/guide/how-to-choose-club/": {
           "overflowPx": 0,
           "bodyFont": 17,
           "minTouchHeight": 44,
           "minTouchWidth": 44,
-          "touchTargets": 17,
+          "touchTargets": 19,
           "httpStatus": 200
         },
         "/guide/ball-glove-shoes/": {
@@ -666,7 +812,7 @@
           "bodyFont": 17,
           "minTouchHeight": 44,
           "minTouchWidth": 44,
-          "touchTargets": 17,
+          "touchTargets": 19,
           "httpStatus": 200
         },
         "/guide/basic-rules/": {
@@ -674,7 +820,7 @@
           "bodyFont": 17,
           "minTouchHeight": 44,
           "minTouchWidth": 44,
-          "touchTargets": 17,
+          "touchTargets": 18,
           "httpStatus": 200
         },
         "/guide/score-calculation/": {
@@ -682,7 +828,7 @@
           "bodyFont": 17,
           "minTouchHeight": 44,
           "minTouchWidth": 44,
-          "touchTargets": 17,
+          "touchTargets": 18,
           "httpStatus": 200
         },
         "/guide/reservation-methods/": {
@@ -690,39 +836,39 @@
           "bodyFont": 17,
           "minTouchHeight": 44,
           "minTouchWidth": 44,
-          "touchTargets": 17,
+          "touchTargets": 18,
           "httpStatus": 200
         },
-        "/guide/free-courses/": {
+        "/guide/find-free-courses/": {
           "overflowPx": 0,
           "bodyFont": 17,
           "minTouchHeight": 44,
           "minTouchWidth": 44,
-          "touchTargets": 17,
+          "touchTargets": 19,
           "httpStatus": 200
         },
-        "/guide/non-resident-access/": {
+        "/guide/out-of-town-guide/": {
           "overflowPx": 0,
           "bodyFont": 17,
           "minTouchHeight": 44,
           "minTouchWidth": 44,
-          "touchTargets": 17,
+          "touchTargets": 19,
           "httpStatus": 200
         },
-        "/guide/club-membership/": {
+        "/guide/join-club/": {
           "overflowPx": 0,
           "bodyFont": 17,
           "minTouchHeight": 44,
           "minTouchWidth": 44,
-          "touchTargets": 17,
+          "touchTargets": 18,
           "httpStatus": 200
         },
-        "/guide/tournaments/": {
+        "/guide/tournament-guide/": {
           "overflowPx": 0,
           "bodyFont": 17,
           "minTouchHeight": 44,
           "minTouchWidth": 44,
-          "touchTargets": 17,
+          "touchTargets": 19,
           "httpStatus": 200
         },
         "/guide/winter-closure/": {
@@ -730,7 +876,7 @@
           "bodyFont": 17,
           "minTouchHeight": 44,
           "minTouchWidth": 44,
-          "touchTargets": 17,
+          "touchTargets": 18,
           "httpStatus": 200
         },
         "/guide/screen-parkgolf/": {
@@ -738,15 +884,15 @@
           "bodyFont": 17,
           "minTouchHeight": 44,
           "minTouchWidth": 44,
-          "touchTargets": 17,
+          "touchTargets": 19,
           "httpStatus": 200
         },
-        "/guide/etiquette/": {
+        "/guide/etiquette-manner/": {
           "overflowPx": 0,
           "bodyFont": 17,
           "minTouchHeight": 44,
           "minTouchWidth": 44,
-          "touchTargets": 17,
+          "touchTargets": 18,
           "httpStatus": 200
         },
         "/guide/faq/": {
@@ -754,7 +900,143 @@
           "bodyFont": 17,
           "minTouchHeight": 44,
           "minTouchWidth": 44,
-          "touchTargets": 16,
+          "touchTargets": 18,
+          "httpStatus": 200
+        },
+        "/course/seoul/seoul-worldcup-park-parkgolf/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 20,
+          "httpStatus": 200
+        },
+        "/course/seoul/seoul-jamsil-parkgolf/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 20,
+          "httpStatus": 200
+        },
+        "/course/incheon/incheon-songdo-parkgolf/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 23,
+          "httpStatus": 200
+        },
+        "/course/busan/busan-daejeo-ecopark-parkgolf/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 20,
+          "httpStatus": 200
+        },
+        "/course/busan/busan-hwamyeong-ecopark-parkgolf/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 20,
+          "httpStatus": 200
+        },
+        "/course/busan/busan-samrak-ecopark-parkgolf/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 20,
+          "httpStatus": 200
+        },
+        "/course/gwangju/gwangju-seungchon-parkgolf/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 20,
+          "httpStatus": 200
+        },
+        "/course/daejeon/daejeon-gapcheon-1-parkgolf/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 20,
+          "httpStatus": 200
+        },
+        "/course/daejeon/daejeon-gapcheon-2-parkgolf/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 20,
+          "httpStatus": 200
+        },
+        "/course/sejong/sejong-geumgang-parkgolf/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 20,
+          "httpStatus": 200
+        },
+        "/course/gangwon/gangwon-chuncheon-seomyeon-parkgolf/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 22,
+          "httpStatus": 200
+        },
+        "/course/chungbuk/chungbuk-provincial-parkgolf/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 20,
+          "httpStatus": 200
+        },
+        "/course/chungnam/chungnam-cheonan-yugwansun-parkgolf/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 22,
+          "httpStatus": 200
+        },
+        "/course/jeonnam/jeonnam-naju-nampyeong-parkgolf/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 23,
+          "httpStatus": 200
+        },
+        "/course/gyeongbuk/gyeongbuk-pohang-gokgang-parkgolf/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 21,
+          "httpStatus": 200
+        },
+        "/course/gyeongbuk/gyeongbuk-gyeongju-1-parkgolf/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 20,
+          "httpStatus": 200
+        },
+        "/course/gyeongnam/gyeongnam-changwon-daesan-parkgolf/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 20,
           "httpStatus": 200
         },
         "/course/gyeonggi/yangpyeong/": {
@@ -772,19 +1054,13 @@
           "minTouchWidth": 44,
           "touchTargets": 21,
           "httpStatus": 200
-        },
-        "/course/chungbuk/chungbuk-provincial/": {
-          "overflowPx": 0,
-          "bodyFont": 17,
-          "minTouchHeight": 44,
-          "minTouchWidth": 44,
-          "touchTargets": 20,
-          "httpStatus": 200
         }
-      }
+      },
+      "ext_source_links_total": 53,
+      "notice_banner_pages": 5
     },
     "pc1280": {
-      "pages": 42,
+      "pages": 58,
       "max_overflow_px": 0,
       "max_overflow_page": null,
       "min_body_font_px": 17,
@@ -792,7 +1068,7 @@
       "min_touch_height_page": "/",
       "min_touch_height_info": "a.brand \"파크골프링크 홈\"",
       "min_touch_width_px": 44,
-      "total_touch_targets": 791,
+      "total_touch_targets": 1156,
       "console_errors": 0,
       "page_errors": 0,
       "http_ge_400": 0,
@@ -810,7 +1086,7 @@
           "bodyFont": 17,
           "minTouchHeight": 44,
           "minTouchWidth": 44,
-          "touchTargets": 44,
+          "touchTargets": 60,
           "httpStatus": 200
         },
         "/about.html": {
@@ -874,7 +1150,7 @@
           "bodyFont": 17,
           "minTouchHeight": 44,
           "minTouchWidth": 44,
-          "touchTargets": 20,
+          "touchTargets": 19,
           "httpStatus": 200
         },
         "/region/gangwon/": {
@@ -882,7 +1158,7 @@
           "bodyFont": 17,
           "minTouchHeight": 44,
           "minTouchWidth": 44,
-          "touchTargets": 20,
+          "touchTargets": 19,
           "httpStatus": 200
         },
         "/region/chungbuk/": {
@@ -898,7 +1174,7 @@
           "bodyFont": 17,
           "minTouchHeight": 44,
           "minTouchWidth": 44,
-          "touchTargets": 20,
+          "touchTargets": 19,
           "httpStatus": 200
         },
         "/region/daejeon/": {
@@ -914,7 +1190,7 @@
           "bodyFont": 17,
           "minTouchHeight": 44,
           "minTouchWidth": 44,
-          "touchTargets": 20,
+          "touchTargets": 19,
           "httpStatus": 200
         },
         "/region/jeonbuk/": {
@@ -930,7 +1206,7 @@
           "bodyFont": 17,
           "minTouchHeight": 44,
           "minTouchWidth": 44,
-          "touchTargets": 20,
+          "touchTargets": 19,
           "httpStatus": 200
         },
         "/region/gwangju/": {
@@ -938,7 +1214,7 @@
           "bodyFont": 17,
           "minTouchHeight": 44,
           "minTouchWidth": 44,
-          "touchTargets": 20,
+          "touchTargets": 19,
           "httpStatus": 200
         },
         "/region/gyeongbuk/": {
@@ -946,7 +1222,7 @@
           "bodyFont": 17,
           "minTouchHeight": 44,
           "minTouchWidth": 44,
-          "touchTargets": 19,
+          "touchTargets": 21,
           "httpStatus": 200
         },
         "/region/gyeongnam/": {
@@ -954,7 +1230,7 @@
           "bodyFont": 17,
           "minTouchHeight": 44,
           "minTouchWidth": 44,
-          "touchTargets": 20,
+          "touchTargets": 19,
           "httpStatus": 200
         },
         "/region/daegu/": {
@@ -970,7 +1246,7 @@
           "bodyFont": 17,
           "minTouchHeight": 44,
           "minTouchWidth": 44,
-          "touchTargets": 20,
+          "touchTargets": 21,
           "httpStatus": 200
         },
         "/region/ulsan/": {
@@ -1002,23 +1278,23 @@
           "bodyFont": 17,
           "minTouchHeight": 44,
           "minTouchWidth": 44,
-          "touchTargets": 16,
+          "touchTargets": 17,
           "httpStatus": 200
         },
-        "/guide/beginner-checklist/": {
+        "/guide/beginner-essentials/": {
           "overflowPx": 0,
           "bodyFont": 17,
           "minTouchHeight": 44,
           "minTouchWidth": 44,
-          "touchTargets": 17,
+          "touchTargets": 18,
           "httpStatus": 200
         },
-        "/guide/club-buying-guide/": {
+        "/guide/how-to-choose-club/": {
           "overflowPx": 0,
           "bodyFont": 17,
           "minTouchHeight": 44,
           "minTouchWidth": 44,
-          "touchTargets": 17,
+          "touchTargets": 19,
           "httpStatus": 200
         },
         "/guide/ball-glove-shoes/": {
@@ -1026,7 +1302,7 @@
           "bodyFont": 17,
           "minTouchHeight": 44,
           "minTouchWidth": 44,
-          "touchTargets": 17,
+          "touchTargets": 19,
           "httpStatus": 200
         },
         "/guide/basic-rules/": {
@@ -1034,7 +1310,7 @@
           "bodyFont": 17,
           "minTouchHeight": 44,
           "minTouchWidth": 44,
-          "touchTargets": 17,
+          "touchTargets": 18,
           "httpStatus": 200
         },
         "/guide/score-calculation/": {
@@ -1042,7 +1318,7 @@
           "bodyFont": 17,
           "minTouchHeight": 44,
           "minTouchWidth": 44,
-          "touchTargets": 17,
+          "touchTargets": 18,
           "httpStatus": 200
         },
         "/guide/reservation-methods/": {
@@ -1050,39 +1326,39 @@
           "bodyFont": 17,
           "minTouchHeight": 44,
           "minTouchWidth": 44,
-          "touchTargets": 17,
+          "touchTargets": 18,
           "httpStatus": 200
         },
-        "/guide/free-courses/": {
+        "/guide/find-free-courses/": {
           "overflowPx": 0,
           "bodyFont": 17,
           "minTouchHeight": 44,
           "minTouchWidth": 44,
-          "touchTargets": 17,
+          "touchTargets": 19,
           "httpStatus": 200
         },
-        "/guide/non-resident-access/": {
+        "/guide/out-of-town-guide/": {
           "overflowPx": 0,
           "bodyFont": 17,
           "minTouchHeight": 44,
           "minTouchWidth": 44,
-          "touchTargets": 17,
+          "touchTargets": 19,
           "httpStatus": 200
         },
-        "/guide/club-membership/": {
+        "/guide/join-club/": {
           "overflowPx": 0,
           "bodyFont": 17,
           "minTouchHeight": 44,
           "minTouchWidth": 44,
-          "touchTargets": 17,
+          "touchTargets": 18,
           "httpStatus": 200
         },
-        "/guide/tournaments/": {
+        "/guide/tournament-guide/": {
           "overflowPx": 0,
           "bodyFont": 17,
           "minTouchHeight": 44,
           "minTouchWidth": 44,
-          "touchTargets": 17,
+          "touchTargets": 19,
           "httpStatus": 200
         },
         "/guide/winter-closure/": {
@@ -1090,7 +1366,7 @@
           "bodyFont": 17,
           "minTouchHeight": 44,
           "minTouchWidth": 44,
-          "touchTargets": 17,
+          "touchTargets": 18,
           "httpStatus": 200
         },
         "/guide/screen-parkgolf/": {
@@ -1098,15 +1374,15 @@
           "bodyFont": 17,
           "minTouchHeight": 44,
           "minTouchWidth": 44,
-          "touchTargets": 17,
+          "touchTargets": 19,
           "httpStatus": 200
         },
-        "/guide/etiquette/": {
+        "/guide/etiquette-manner/": {
           "overflowPx": 0,
           "bodyFont": 17,
           "minTouchHeight": 44,
           "minTouchWidth": 44,
-          "touchTargets": 17,
+          "touchTargets": 18,
           "httpStatus": 200
         },
         "/guide/faq/": {
@@ -1114,7 +1390,143 @@
           "bodyFont": 17,
           "minTouchHeight": 44,
           "minTouchWidth": 44,
-          "touchTargets": 16,
+          "touchTargets": 18,
+          "httpStatus": 200
+        },
+        "/course/seoul/seoul-worldcup-park-parkgolf/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 20,
+          "httpStatus": 200
+        },
+        "/course/seoul/seoul-jamsil-parkgolf/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 20,
+          "httpStatus": 200
+        },
+        "/course/incheon/incheon-songdo-parkgolf/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 23,
+          "httpStatus": 200
+        },
+        "/course/busan/busan-daejeo-ecopark-parkgolf/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 20,
+          "httpStatus": 200
+        },
+        "/course/busan/busan-hwamyeong-ecopark-parkgolf/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 20,
+          "httpStatus": 200
+        },
+        "/course/busan/busan-samrak-ecopark-parkgolf/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 20,
+          "httpStatus": 200
+        },
+        "/course/gwangju/gwangju-seungchon-parkgolf/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 20,
+          "httpStatus": 200
+        },
+        "/course/daejeon/daejeon-gapcheon-1-parkgolf/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 20,
+          "httpStatus": 200
+        },
+        "/course/daejeon/daejeon-gapcheon-2-parkgolf/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 20,
+          "httpStatus": 200
+        },
+        "/course/sejong/sejong-geumgang-parkgolf/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 20,
+          "httpStatus": 200
+        },
+        "/course/gangwon/gangwon-chuncheon-seomyeon-parkgolf/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 22,
+          "httpStatus": 200
+        },
+        "/course/chungbuk/chungbuk-provincial-parkgolf/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 20,
+          "httpStatus": 200
+        },
+        "/course/chungnam/chungnam-cheonan-yugwansun-parkgolf/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 22,
+          "httpStatus": 200
+        },
+        "/course/jeonnam/jeonnam-naju-nampyeong-parkgolf/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 23,
+          "httpStatus": 200
+        },
+        "/course/gyeongbuk/gyeongbuk-pohang-gokgang-parkgolf/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 21,
+          "httpStatus": 200
+        },
+        "/course/gyeongbuk/gyeongbuk-gyeongju-1-parkgolf/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 20,
+          "httpStatus": 200
+        },
+        "/course/gyeongnam/gyeongnam-changwon-daesan-parkgolf/": {
+          "overflowPx": 0,
+          "bodyFont": 17,
+          "minTouchHeight": 44,
+          "minTouchWidth": 44,
+          "touchTargets": 20,
           "httpStatus": 200
         },
         "/course/gyeonggi/yangpyeong/": {
@@ -1132,16 +1544,10 @@
           "minTouchWidth": 44,
           "touchTargets": 21,
           "httpStatus": 200
-        },
-        "/course/chungbuk/chungbuk-provincial/": {
-          "overflowPx": 0,
-          "bodyFont": 17,
-          "minTouchHeight": 44,
-          "minTouchWidth": 44,
-          "touchTargets": 20,
-          "httpStatus": 200
         }
-      }
+      },
+      "ext_source_links_total": 53,
+      "notice_banner_pages": 5
     }
   },
   "per_page_failures": {},
@@ -1160,9 +1566,9 @@
     }
   },
   "screenshots": [
-    "/workspace/downloads/parkgolf_skeleton_20261231/local-m360-home-v2.png",
-    "/workspace/downloads/parkgolf_skeleton_20261231/local-m360-region-seoul-v2.png",
-    "/workspace/downloads/parkgolf_skeleton_20261231/local-m360-course-card-v2.png"
+    "/workspace/downloads/parkgolf_h2_20261231/h2-m360-home.png",
+    "/workspace/downloads/parkgolf_h2_20261231/h2-m360-course-notice.png",
+    "/workspace/downloads/parkgolf_h2_20261231/h2-m360-guide-detail.png"
   ],
   "summary": {
     "max_overflow_px": {
@@ -1211,9 +1617,16 @@
     "noindex_violations": 0,
     "back_button_violations": 0,
     "scroll_restoration_not_manual": 0,
-    "pages_tested": 42,
-    "total_checks": 126,
+    "notice_banner_pages": 15,
+    "ext_source_links_total": 159,
+    "pages_tested": 58,
+    "total_checks": 174,
     "failures": 0
   },
-  "failures": []
+  "failures": [],
+  "notice_banner_check": {
+    "expected": 15,
+    "observed": 15,
+    "ok": true
+  }
 }

@@ -1,8 +1,10 @@
-=== parkgolflink (파크골프링크) Phase 1 Playwright QA ===
-pages x viewports: 42 x 3 = 126 checks
+=== parkgolflink (파크골프링크) H2 Playwright QA (PG-H2-VERIFIED17-GUIDE15-20261231) ===
+pages x viewports: 58 x 3 = 174 checks
 [m360] overflow max=0px | body font min=17px | touch height min=44px | touch width min=44px | console err=0 pageerr=0 http>=400=0 | splash=0 overlays=0 | forbidden=0 noindex_bad=0
 [m390] overflow max=0px | body font min=17px | touch height min=44px | touch width min=44px | console err=0 pageerr=0 http>=400=0 | splash=0 overlays=0 | forbidden=0 noindex_bad=0
 [pc1280] overflow max=0px | body font min=17px | touch height min=44px | touch width min=44px | console err=0 pageerr=0 http>=400=0 | splash=0 overlays=0 | forbidden=0 noindex_bad=0
 nav tests: {"back_stack_chain": ["/course/gyeonggi/yangpyeong/", "/region/gyeonggi/", "/region/", "/"], "fallback_parent": "/region/", "scroll_restore_guide_list": {"expected_y": 400, "restored_y": 400, "ok": true}}
-screenshots: ['/workspace/downloads/parkgolf_skeleton_20261231/local-m360-home-v2.png', '/workspace/downloads/parkgolf_skeleton_20261231/local-m360-region-seoul-v2.png', '/workspace/downloads/parkgolf_skeleton_20261231/local-m360-course-card-v2.png']
+screenshots: ['/workspace/downloads/parkgolf_h2_20261231/h2-m360-home.png', '/workspace/downloads/parkgolf_h2_20261231/h2-m360-course-notice.png', '/workspace/downloads/parkgolf_h2_20261231/h2-m360-guide-detail.png']
 FAILURES: 0
+notice banner check: {"expected": 15, "observed": 15, "ok": true}
+ext source links total: 159

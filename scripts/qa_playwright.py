@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
-"""파크골프링크 (ParkGolfLink) — Phase 1 로컬 Playwright QA.
+"""파크골프링크 (ParkGolfLink) — H2 로컬 Playwright QA.
 
 dist/ 를 127.0.0.1 임의 포트로 서빙한 뒤(외부 노출 없음), 세 뷰포트
-(360x780, 390x844, 1280x800)에서 모든 페이지를 검사한다.
+(360x780, 390x844, 1280x800)에서 sitemap.xml 의 모든 페이지를 동적으로 검사한다.
 
 검사 항목
   - horizontal overflow (px) == 0
@@ -12,8 +12,10 @@ dist/ 를 127.0.0.1 임의 포트로 서빙한 뒤(외부 노출 없음), 세 �
   - console error 0, pageerror 0, HTTP >= 400 0, requestfailed 0
   - meta robots == noindex,nofollow
   - 금지어(1음절, U+C2FC) 0건
+  - 구장·가이드 상세 페이지의 공식 출처 외부 링크(target=_blank rel=noopener noreferrer) 1개 이상
+  - notice_banner 안내띠 렌더링 페이지 수(5곳 = 15건) 일치
   - 뒤로가기 스택·부모 폴백·스크롤 복원 동작
-  - 스크린샷 3장 저장 (/workspace/downloads/parkgolf_skeleton_20261231/)
+  - 스크린샷 3장 저장 (/workspace/downloads/parkgolf_h2_20261231/)
 
 실행:  python3 scripts/qa_playwright.py
 """
@@ -41,7 +43,14 @@ from playwright.sync_api import sync_playwright
 ROOT = Path(__file__).resolve().parent.parent
 DIST = ROOT / "dist"
 QA_DIR = ROOT / "qa"
-SHOTS_DIR = Path("/workspace/downloads/parkgolf_skeleton_20261231")
+SHOTS_DIR = Path("/workspace/downloads/parkgolf_h2_20261231")
+EXPECTED_NOTICE_SLUGS = [
+    "/course/incheon/incheon-songdo-parkgolf/",
+    "/course/gangwon/gangwon-chuncheon-seomyeon-parkgolf/",
+    "/course/chungnam/chungnam-cheonan-yugwansun-parkgolf/",
+    "/course/jeonnam/jeonnam-naju-nampyeong-parkgolf/",
+    "/course/gyeongnam/gyeongnam-changwon-daesan-parkgolf/",
+]
 
 VIEWPORTS = [
     {"name": "m360", "width": 360, "height": 780},
@@ -126,6 +135,9 @@ METRICS_JS = r"""
     forbiddenCount: forbiddenCount,
     backButtons: document.querySelectorAll('button[data-back]').length,
     scrollRestoration: history.scrollRestoration,
+    noticeBanners: document.querySelectorAll('.notice-banner').length,
+    cardNotices: document.querySelectorAll('.course-card__notice').length,
+    extSourceLinks: document.querySelectorAll('a.source-link[target="_blank"][rel="noopener noreferrer"]').length,
   };
 }
 """
@@ -264,6 +276,14 @@ def main() -> int:
                         agg["back_button_violations"] += 1
                     if m["scrollRestoration"] != "manual":
                         agg["scroll_restoration_not_manual"] += 1
+                    if m["noticeBanners"]:
+                        agg["notice_banner_pages"] = agg.get("notice_banner_pages", 0) + 1
+                    agg["ext_source_links_total"] = agg.get("ext_source_links_total", 0) + m["extSourceLinks"]
+                    is_guide_detail = path.startswith("/guide/") and path != "/guide/"
+                    is_course_detail = path.startswith("/course/")
+                    page_fail_src = None
+                    if (is_guide_detail or is_course_detail) and m["extSourceLinks"] < 1:
+                        page_fail_src = f"official source link missing (extSourceLinks={m['extSourceLinks']})"
 
                     page_fail = []
                     if m["overflowPx"] > 0:
@@ -292,6 +312,8 @@ def main() -> int:
                         page_fail.append(f"forbidden word hits: {m['forbiddenCount']}")
                     if m["backButtons"] != expected_back:
                         page_fail.append(f"back button count {m['backButtons']} != {expected_back}")
+                    if page_fail_src:
+                        page_fail.append(page_fail_src)
 
                     if page_fail:
                         failures.append(f"[{vp['name']}] {path}: " + "; ".join(page_fail))
@@ -391,20 +413,27 @@ def main() -> int:
 
             sp.goto(base + "/", wait_until="load")
             sp.wait_for_timeout(150)
-            p1 = SHOTS_DIR / "local-m360-home-v2.png"
+            p1 = SHOTS_DIR / "h2-m360-home.png"
             sp.screenshot(path=str(p1))
             results["screenshots"].append(str(p1))
 
-            sp.goto(base + "/region/seoul/", wait_until="load")
+            # 구장 상세: 4칸 요약 카드 + notice_banner 안내띠 (인천 송도)
+            sp.goto(base + "/course/incheon/incheon-songdo-parkgolf/", wait_until="load")
             sp.wait_for_timeout(150)
-            p2 = SHOTS_DIR / "local-m360-region-seoul-v2.png"
+            sp.evaluate("document.querySelector('.notice-banner').scrollIntoView({block: 'start'})")
+            sp.evaluate("window.scrollBy(0, -124)")
+            sp.wait_for_timeout(200)
+            p2 = SHOTS_DIR / "h2-m360-course-notice.png"
             sp.screenshot(path=str(p2))
             results["screenshots"].append(str(p2))
 
-            sp.goto(base + "/course/gyeonggi/yangpyeong/", wait_until="load")
-            sp.evaluate("document.getElementById('summary').scrollIntoView({block: 'start'})")
+            # 가이드 상세: guide15 콘텐츠 + 공식 출처 슬롯 (파크골프채 고르는 법)
+            sp.goto(base + "/guide/how-to-choose-club/", wait_until="load")
+            sp.wait_for_timeout(150)
+            sp.evaluate("document.getElementById('source').scrollIntoView({block: 'start'})")
+            sp.evaluate("window.scrollBy(0, -124)")
             sp.wait_for_timeout(200)
-            p3 = SHOTS_DIR / "local-m360-course-card-v2.png"
+            p3 = SHOTS_DIR / "h2-m360-guide-detail.png"
             sp.screenshot(path=str(p3))
             results["screenshots"].append(str(p3))
 
@@ -432,18 +461,31 @@ def main() -> int:
                 "noindex_violations": sum(v["noindex_violations"] for v in results["per_viewport"].values()),
                 "back_button_violations": sum(v["back_button_violations"] for v in results["per_viewport"].values()),
                 "scroll_restoration_not_manual": sum(v["scroll_restoration_not_manual"] for v in results["per_viewport"].values()),
+                "notice_banner_pages": sum(v.get("notice_banner_pages", 0) for v in results["per_viewport"].values()),
+                "ext_source_links_total": sum(v.get("ext_source_links_total", 0) for v in results["per_viewport"].values()),
                 "pages_tested": len(paths),
                 "total_checks": len(paths) * len(VIEWPORTS),
                 "failures": len(failures),
             }
             results["summary"] = summary
             results["failures"] = failures
+            expected_notice = len(EXPECTED_NOTICE_SLUGS) * len(VIEWPORTS)
+            results["notice_banner_check"] = {
+                "expected": expected_notice,
+                "observed": summary["notice_banner_pages"],
+                "ok": summary["notice_banner_pages"] == expected_notice,
+            }
+            if summary["notice_banner_pages"] != expected_notice:
+                failures.append(
+                    f"notice banner page count {summary['notice_banner_pages']} != {expected_notice}"
+                )
+            results["failures"] = failures
             QA_DIR.mkdir(parents=True, exist_ok=True)
             (QA_DIR / "qa_report.json").write_text(
                 json.dumps(results, ensure_ascii=False, indent=2) + "\n", encoding="utf-8"
             )
 
-            print("=== parkgolflink (파크골프링크) Phase 1 Playwright QA ===")
+            print("=== parkgolflink (파크골프링크) H2 Playwright QA (PG-H2-VERIFIED17-GUIDE15-20261231) ===")
             print(f"pages x viewports: {len(paths)} x {len(VIEWPORTS)} = {summary['total_checks']} checks")
             for name, v in results["per_viewport"].items():
                 print(
@@ -460,6 +502,8 @@ def main() -> int:
             print(f"FAILURES: {len(failures)}")
             for f in failures[:40]:
                 print("  -", f)
+            print("notice banner check:", json.dumps(results["notice_banner_check"], ensure_ascii=False))
+            print(f"ext source links total: {summary['ext_source_links_total']}")
             return 1 if failures else 0
 
     finally:

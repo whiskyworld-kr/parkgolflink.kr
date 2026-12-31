@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""파크골프링크 (ParkGolfLink) — Phase 1 정적 골격 빌더 (로컬 전용).
+"""파크골프링크 (ParkGolfLink) — H2 정적 빌더 (로컬 전용, PG-H2-VERIFIED17-GUIDE15-20261231).
 
 하는 일
   1. data/regions.json, data/guides.json, data/courses.json 을 읽고 검증한다.
@@ -41,15 +41,15 @@ EXPECTED_REGIONS = [
 ]
 
 EXPECTED_GUIDES = [
-    "what-is-parkgolf", "beginner-checklist", "club-buying-guide", "ball-glove-shoes",
-    "basic-rules", "score-calculation", "reservation-methods", "free-courses",
-    "non-resident-access", "club-membership", "tournaments", "winter-closure",
-    "screen-parkgolf", "etiquette", "faq",
+    "what-is-parkgolf", "beginner-essentials", "how-to-choose-club", "ball-glove-shoes",
+    "basic-rules", "score-calculation", "reservation-methods", "find-free-courses",
+    "out-of-town-guide", "join-club", "tournament-guide", "winter-closure",
+    "screen-parkgolf", "etiquette-manner", "faq",
 ]
 
 ALLOWED_STATUS = {"VERIFIED", "NEED_REVIEW", "UNVERIFIED"}
-RESERVATION_LABELS = {"예약 필수", "현장 선착순", "미확인"}
-NONRESIDENT_LABELS = {"가능", "제한·불가", "미확인"}
+RESERVATION_LABELS = {"예약 필수", "현장 선착순", "온라인 예약", "온라인·현장 혼합", "미확인"}
+NONRESIDENT_LABELS = {"가능", "제한", "제한·불가", "미확인"}
 FEE_LABELS = {"무료", "유료", "미확인"}
 SUMMARY_KEYS = ("reservation", "nonresident", "fee", "size")
 
@@ -117,11 +117,22 @@ def validate(regions: list, guides: list, courses: list) -> None:
         for key in ("title", "summary"):
             if not g.get(key):
                 raise BuildError(f"가이드 {g['slug']} 에 {key} 가 없습니다")
-        if not g.get("sections"):
-            raise BuildError(f"가이드 {g['slug']} 에 sections 가 없습니다")
-        for s in g["sections"]:
-            if not s.get("heading"):
-                raise BuildError(f"가이드 {g['slug']} 에 heading 없는 섹션이 있습니다")
+        if not g.get("sections") and not g.get("table") and not g.get("faq"):
+            raise BuildError(f"가이드 {g['slug']} 에 본문(섹션·표·FAQ)이 없습니다")
+        for s in g.get("sections", []):
+            if not s.get("heading") or not (s.get("body") or s.get("paragraphs") or s.get("bullets")):
+                raise BuildError(f"가이드 {g['slug']} 에 heading/본문 없는 섹션이 있습니다")
+        for f in g.get("faq", []):
+            if not f.get("q") or not f.get("a"):
+                raise BuildError(f"가이드 {g['slug']} 에 q/a 없는 FAQ 가 있습니다")
+        srcs = g.get("official_sources") or []
+        if not srcs:
+            raise BuildError(f"가이드 {g['slug']} 에 official_sources 가 없습니다")
+        for s in srcs:
+            if not s.get("label") or not str(s.get("url", "")).startswith("http"):
+                raise BuildError(f"가이드 {g['slug']} 의 공식 출처 항목이 잘못됐습니다: {s}")
+        if not DATE_RE.match(str(g.get("checked_date", ""))):
+            raise BuildError(f"가이드 {g['slug']} 의 checked_date 형식이 잘못됐습니다: {g.get('checked_date')}")
         for rel in g.get("related", []):
             if rel not in EXPECTED_GUIDES:
                 raise BuildError(f"가이드 {g['slug']} 의 related 가 없는 slug 입니다: {rel}")
@@ -148,11 +159,16 @@ def validate(regions: list, guides: list, courses: list) -> None:
             # 단, 공개 레코드처럼 보이는 VERIFIED 값이 섞여 들어오지 않는지만 본다.
             continue
 
-        for key in ("name", "address", "operator", "verified_at"):
+        for key in ("name", "verified_at"):
             if not c.get(key):
                 raise BuildError(f"VERIFIED 구장 {c['id']} 에 {key} 가 없습니다")
         if not DATE_RE.match(c["verified_at"]):
             raise BuildError(f"VERIFIED 구장 {c['id']} 의 verified_at 형식이 잘못됐습니다")
+        if c.get("checked_date") and not DATE_RE.match(str(c["checked_date"])):
+            raise BuildError(f"VERIFIED 구장 {c['id']} 의 checked_date 형식이 잘못됐습니다")
+        nb = c.get("notice_banner")
+        if nb is not None and (not isinstance(nb, str) or not nb.strip()):
+            raise BuildError(f"VERIFIED 구장 {c['id']} 의 notice_banner 형식이 잘못됐습니다")
         summary = c.get("summary") or {}
         for key in SUMMARY_KEYS:
             item = summary.get(key)
@@ -220,8 +236,11 @@ def tone_for(key: str, label: str) -> str:
         return "muted"
     table = {
         ("reservation", "예약 필수"): "info",
+        ("reservation", "온라인 예약"): "info",
+        ("reservation", "온라인·현장 혼합"): "info",
         ("reservation", "현장 선착순"): "ok",
         ("nonresident", "가능"): "ok",
+        ("nonresident", "제한"): "warn",
         ("nonresident", "제한·불가"): "warn",
         ("fee", "무료"): "ok",
         ("fee", "유료"): "warn",
@@ -231,10 +250,13 @@ def tone_for(key: str, label: str) -> str:
 
 def summary_card_html(course: dict) -> str:
     s = course["summary"]
+    badge = course.get("discount_badge")
+    badge_html = f'<span class="summary-card__discount">{e(badge)}</span>' if badge else ""
     return render(
         "partials/summary_card.html",
         VERIFIED_AT=e(course["verified_at"]),
         SOURCE_NAME=e(course["official_sources"][0]["name"]),
+        DISCOUNT_BADGE=badge_html,
         RES_TONE=tone_for("reservation", s["reservation"]["label"]),
         RES_LABEL=e(s["reservation"]["label"]),
         RES_DETAIL=e(s["reservation"]["detail"]),
@@ -255,6 +277,24 @@ def source_slot_html(rows: list[tuple[str, str]]) -> str:
         render("partials/source_row.html", DT=e(dt), DD=dd) for dt, dd in rows
     )
     return render("partials/source_slot.html", ROWS=rendered)
+
+
+def source_links_html(pairs: list[tuple[str, str]]) -> str:
+    """공식 출처 외부 링크 — 새 탭 + noopener noreferrer."""
+    out = []
+    for name, url in pairs:
+        out.append(
+            f'<a class="source-link" href="{e(url)}" target="_blank" rel="noopener noreferrer">{e(name)} ↗</a>'
+            f'<span class="source-url">{e(url)}</span>'
+        )
+    return "".join(out)
+
+
+def notice_banner_html(course: dict) -> str:
+    text = course.get("notice_banner")
+    if not text:
+        return ""
+    return render("partials/notice_banner.html", TEXT=e(text))
 
 
 def mini_summary_html(course: dict) -> str:
@@ -287,8 +327,9 @@ def course_cards_html(courses: list, region_by_code: dict) -> str:
             f'<a class="course-card" href="/course/{e(c["region"])}/{e(c["slug"])}/">\n'
             f'  <span class="course-card__top"><span class="course-card__name">{e(c["name"])}</span>'
             f'<span class="course-card__region">{e(region_name)}</span></span>\n'
-            f'  <span class="course-card__addr">{e(c["address"])}</span>\n'
-            f'  <span class="course-card__grid">{mini_summary_html(c)}</span>\n'
+            f'  <span class="course-card__addr">{e(c.get("address") or "")}</span>\n'
+            + (f'  <span class="course-card__notice">{e(c["notice_banner"])}</span>\n' if c.get("notice_banner") else "")
+            + f'  <span class="course-card__grid">{mini_summary_html(c)}</span>\n'
             f'  <span class="course-card__more">4칸 요약과 출처 보기 →</span>\n'
             "</a>"
         )
@@ -338,16 +379,71 @@ def course_detail_html(course: dict) -> str:
     return "\n".join(blocks)
 
 
+def guide_table_html(table: dict) -> str:
+    headers = table["headers"]
+    thead = "".join(f'<th scope="col">{e(h)}</th>' for h in headers)
+    body_rows = []
+    for row in table["rows"]:
+        cells = []
+        for i, cell in enumerate(row):
+            label = headers[i] if i < len(headers) else ""
+            cells.append(f'<td data-label="{e(label)}">{e(cell)}</td>')
+        body_rows.append("<tr>" + "".join(cells) + "</tr>")
+    return (
+        '<div class="table-wrap"><table>'
+        f'<thead><tr>{thead}</tr></thead>'
+        f'<tbody>{"".join(body_rows)}</tbody>'
+        "</table></div>"
+    )
+
+
+def guide_summary_html(guide: dict) -> str:
+    lines = guide.get("summary_3lines") or []
+    if not lines:
+        return ""
+    items = "\n".join(f"    <li>{e(x)}</li>" for x in lines)
+    return (
+        '<section class="guide-summary" aria-labelledby="guide-summary-title">\n'
+        '  <h2 class="guide-summary__title" id="guide-summary-title">한눈에 보기</h2>\n'
+        f'  <ul class="guide-summary__list">\n{items}\n  </ul>\n'
+        "</section>"
+    )
+
+
 def guide_body_html(guide: dict) -> str:
     blocks = []
-    for i, s in enumerate(guide["sections"], start=1):
+    i = 0
+    if guide.get("table"):
+        i += 1
+        blocks.append(
+            f'<section class="guide-sec" id="sec-{i}">\n<h2>표로 보기</h2>\n'
+            f'{guide_table_html(guide["table"])}\n</section>'
+        )
+    for s in guide.get("sections", []):
+        i += 1
         parts = [f'<section class="guide-sec" id="sec-{i}">', f"<h2>{e(s['heading'])}</h2>"]
+        if s.get("body"):
+            parts.append(f'<p>{e(s["body"])}</p>')
         if s.get("paragraphs"):
             parts.append(paras_to_html(s["paragraphs"]))
         if s.get("bullets"):
             parts.append(bullets_to_html(s["bullets"]))
         parts.append("</section>")
         blocks.append("\n".join(parts))
+    if guide.get("faq"):
+        i += 1
+        items = []
+        for f in guide["faq"]:
+            items.append(
+                '<div class="faq-item">'
+                f'<h3 class="faq-q"><span class="faq-mark" aria-hidden="true">Q</span><span>{e(f["q"])}</span></h3>'
+                f'<p class="faq-a"><span class="faq-mark faq-mark--a" aria-hidden="true">A</span><span>{e(f["a"])}</span></p>'
+                "</div>"
+            )
+        blocks.append(
+            '<section class="guide-sec" id="faq">\n<h2>자주 묻는 질문</h2>\n'
+            '<div class="faq-list">\n' + "\n".join(items) + "\n</div>\n</section>"
+        )
     return "\n".join(blocks)
 
 
@@ -476,7 +572,8 @@ def build() -> dict:
     # ── policy5 ──
     b.write_page(
         "/",
-        title="파크골프링크 — 지역별 파크골프장 4칸 요약 (Phase 1 로컬 골격)",
+        title="파크골프링크 — 지역별 파크골프장 4칸 요약",
+
         description="전국 17개 시·도 파크골프장의 예약·관외 이용·이용료·홀 수를 공식 출처로 확인해 4칸 요약으로 정리합니다.",
         active="home",
         back_parent=None,
@@ -495,9 +592,9 @@ def build() -> dict:
 
     policy_pages = [
         ("/about.html", "소개 — 파크골프링크",
-         "파크골프링크(ParkGolfLink)의 목적, Phase 1 현황, 정보를 싣는 기준을 안내합니다.", "pages/about.html", "about"),
+         "파크골프링크(ParkGolfLink)의 목적, H2 검증 현황, 정보를 싣는 기준을 안내합니다.", "pages/about.html", "about"),
         ("/contact.html", "문의 — 파크골프링크",
-         "정보 수정 제보와 오류 신고, Phase 1 문의 안내.", "pages/contact.html", ""),
+         "정보 수정 제보와 오류 신고, 문의 안내.", "pages/contact.html", ""),
         ("/privacy.html", "개인정보처리방침 — 파크골프링크",
          "파크골프링크(ParkGolfLink)의 개인정보처리방침입니다.", "pages/privacy.html", ""),
         ("/terms.html", "이용약관·운영기준 — 파크골프링크",
@@ -542,8 +639,8 @@ def build() -> dict:
                 '  <p class="empty-state__title">아직 확인된 구장이 없습니다</p>\n'
                 f'  <p class="empty-state__body">{e(r["name"])} 지역의 구장 정보는 공식 출처 확인을 마친 뒤 이 페이지에 표시됩니다. 확인되지 않은 구장은 게시하지 않습니다.</p>\n'
                 '  <div class="empty-state__actions">\n'
-                '    <a class="btn btn--sm" href="/guide/free-courses/">무료 구장 찾는 법</a>\n'
-                '    <a class="btn btn--sm btn--ghost" href="/guide/non-resident-access/">관외 이용 주의점</a>\n'
+                '    <a class="btn btn--sm" href="/guide/find-free-courses/">무료 구장 찾는 법</a>\n'
+                '    <a class="btn btn--sm btn--ghost" href="/guide/out-of-town-guide/">관외 이용 주의점</a>\n'
                 "  </div>\n"
                 "</div>\n"
                 "</section>"
@@ -612,6 +709,7 @@ def build() -> dict:
         content=render(
             "pages/guide_index.html",
             GUIDE_COUNT=str(len(guides)),
+            DATA_DATE=e("2026-12-31"),
             GUIDE_ROWS=guide_rows_html(guides),
         ),
     )
@@ -642,10 +740,10 @@ def build() -> dict:
             if pager_links else ""
         )
         guide_source_rows = [
-            ("공식 출처", e(g.get("official_source_note") or "확인 후 연결 예정 — Phase 1 초안")),
-            ("최종 확인일", "미확인 (초안 작성일 2026-12-31)"),
+            ("공식 출처", source_links_html([(s["label"], s["url"]) for s in g["official_sources"]])),
+            ("최종 확인일", e(f'{g["checked_date"]} (공식 출처 대조 확인)')),
             ("편집 기준", e(guides_doc.get("editorial_standard", ""))),
-            ("문서 상태", "초안(DRAFT) · 공식 출처 확인 전"),
+            ("문서 안내", e(guides_doc.get("note", ""))),
         ]
         b.write_page(
             f"/guide/{g['slug']}/",
@@ -660,6 +758,8 @@ def build() -> dict:
                 GUIDE_NUM=str(g["order"]),
                 GUIDE_TOTAL=str(len(guides)),
                 READ_MIN=str(g.get("read_min", 3)),
+                CHECKED_DATE=e(g["checked_date"]),
+                SUMMARY_BOX=guide_summary_html(g),
                 GUIDE_BODY=guide_body_html(g),
                 SOURCE_SLOT=source_slot_html(guide_source_rows),
                 RELATED=related_html,
@@ -671,22 +771,24 @@ def build() -> dict:
     # ── course (VERIFIED only) ──
     for c in verified:
         r = region_by_code[c["region"]]
-        source_links = []
-        for s in c["official_sources"]:
-            url = s["url"]
-            source_links.append(
-                f'<a class="source-link" href="{e(url)}" target="_blank" rel="noopener noreferrer">{e(s["name"])} ↗</a>'
-                f'<span class="source-url">{e(url)}</span>'
-            )
+        source_links = source_links_html([(s["name"], s["url"]) for s in c["official_sources"]])
         updated_dates = [s.get("page_updated") for s in c["official_sources"] if s.get("page_updated")]
-        verified_text = f'{c["verified_at"]} (공식 페이지 직접 열람 확인)'
+        verified_text = f'{c["verified_at"]} (공식 출처 확인)'
         if updated_dates:
             verified_text += f' · 공식 페이지 최신 수정일 {", ".join(updated_dates)}'
         course_source_rows = [
-            ("공식 출처", "".join(source_links)),
+            ("공식 출처", source_links),
             ("최종 확인일", e(verified_text)),
             ("편집 기준", EDITORIAL_STANDARD_COURSE),
         ]
+        lead_line = c.get("address") or (
+            f'정기 휴장일 · {c["closed_days"]}' if c.get("closed_days") else f'{r["name"]} 공식 출처 확인 구장'
+        )
+        operator_chip = f'<span class="meta-chip">운영기관 {e(c["operator"])}</span>' if c.get("operator") else ""
+        discount_chip = (
+            f'<span class="meta-chip meta-chip--discount">{e(c["discount_badge"])}</span>'
+            if c.get("discount_badge") else ""
+        )
         b.write_page(
             f"/course/{c['region']}/{c['slug']}/",
             title=f"{c['name']} — 예약·이용료·홀 수 4칸 요약 | 파크골프링크",
@@ -698,8 +800,10 @@ def build() -> dict:
                 REGION_CODE=e(c["region"]),
                 REGION_NAME=e(r["name"]),
                 COURSE_NAME=e(c["name"]),
-                ADDRESS=e(c["address"]),
-                OPERATOR=e(c["operator"]),
+                LEAD_LINE=e(lead_line),
+                OPERATOR_CHIP=operator_chip,
+                DISCOUNT_CHIP=discount_chip,
+                NOTICE_BANNER=notice_banner_html(c),
                 VERIFIED_AT=e(c["verified_at"]),
                 SUMMARY_CARD=summary_card_html(c),
                 DETAIL_BODY=course_detail_html(c),
@@ -768,6 +872,14 @@ def build() -> dict:
         "noindex_meta_missing": len(missing_noindex),
         "forbidden_word_hits_dist": len(forbidden_dist),
         "forbidden_word_hits_project": len(forbidden_all),
+        "notice_banners": len([c for c in verified if c.get("notice_banner")]),
+        "notice_banner_slugs": [c["slug"] for c in verified if c.get("notice_banner")],
+        "discount_badges": len([c for c in verified if c.get("discount_badge")]),
+        "guides_verified": len([g for g in guides if g.get("status") == "VERIFIED"]),
+        "courses_by_batch": {
+            "verified17": len([c for c in verified if str(c.get("batch", "")).startswith("H2-verified17")]),
+            "phase1_verified": len([c for c in verified if c.get("batch") == "phase1-verified"]),
+        },
         "sitemap_paths": b.sitemap_paths,
     }
     QA_DIR.mkdir(parents=True, exist_ok=True)
@@ -775,7 +887,7 @@ def build() -> dict:
         json.dumps(report, ensure_ascii=False, indent=2) + "\n", encoding="utf-8"
     )
 
-    print("=== parkgolflink (파크골프링크) Phase 1 build ===")
+    print("=== parkgolflink (파크골프링크) H2 build (PG-H2-VERIFIED17-GUIDE15-20261231) ===")
     print(f"policy5: {counts['policy5']}")
     print(f"region17: {counts['region17']} (+ index {counts['region_index']})")
     print(f"guide15: {counts['guide15']} (+ index {counts['guide_index']})")
@@ -784,6 +896,8 @@ def build() -> dict:
     print(f"robots.txt: Disallow: /")
     print(f"noindex meta on all html: {'OK' if not missing_noindex else 'MISSING'}")
     print(f"forbidden word hits: dist={len(forbidden_dist)} project={len(forbidden_all)}")
+    print(f"notice banners: {report['notice_banners']} / discount badges: {report['discount_badges']}")
+    print(f"guides verified: {report['guides_verified']}/{len(guides)}")
     print("build OK")
     return report
 
