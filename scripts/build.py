@@ -115,6 +115,14 @@ def display_sections(course: dict) -> list:
     return out
 
 DATA_DATE = "2026-12-31"
+
+
+def korean_date(iso_date: str) -> str:
+    """2026-12-31 → 2026년 12월 31일."""
+    y, m, d = iso_date.split("-")
+    return f"{int(y)}년 {int(m)}월 {int(d)}일"
+
+
 MAILTO_TO = "gentlemcw@gmail.com"
 
 # 테마별 구장 모음 (/theme/{slug}/) — 2026-12-31 공식정보 보강 데이터 기준.
@@ -157,8 +165,8 @@ THEMES = [
     },
 ]
 
-# PG-AI-COPYFIX-20270101 home 카피 — 홈 테마 타일 설명은 제목을 되풀이하지 않고 사람 말로 쓴다.
-# (/region/ 타일은 기존 설명을 그대로 두므로 home 렌더에만 넘긴다.)
+# PG-AI-COPYFIX-20270101 — 테마 타일 설명은 제목을 되풀이하지 않고 사람 말로 쓴다.
+# 홈과 /region/ 목록의 테마 타일이 같은 설명을 쓰고, 테마 4페이지는 THEMES.desc 를 쓰지 않는다.
 HOME_THEME_DESCS = {
     "free": "돈 내지 않고 칠 수 있는 곳",
     "non-resident": "타지역 주민도 갈 수 있는 곳",
@@ -1121,16 +1129,16 @@ def build() -> dict:
     b.write_page(
         "/region/",
         title="지역별 파크골프장 — 전국 17개 시·도 | 파크골프링크",
-        description="전국 17개 시·도의 파크골프장 목록. 공식 출처로 확인된 구장만 지역별로 게시합니다.",
+        description=f"전국 {len(regions)}개 시·도 파크골프장 {len(verified)}곳을 지역별로 정리했습니다. 지역 이름이나 구장명·지역 검색과 조건으로 원하는 구장을 찾아보세요.",
         active="region",
         back_parent="/",
         content=render(
             "pages/region_index.html",
             REGION_COUNT=str(len(regions)),
             VERIFIED_COUNT=str(len(verified)),
-            DATA_DATE=e(DATA_DATE),
+            CONFIRMED_LINE=e(f"{korean_date(DATA_DATE)} 확인"),
             REGION_TILES=region_tiles_html(regions, verified_counts),
-            THEME_TILES=theme_tiles_html(theme_counts),
+            THEME_TILES=theme_tiles_html(theme_counts, HOME_THEME_DESCS),
             COURSE_FINDER=finder_html(len(verified)),
             VERIFIED_COURSES=course_cards_html(verified, region_by_code),
             FINDER_EMPTY=finder_empty_html(),
@@ -1142,20 +1150,19 @@ def build() -> dict:
     for idx, r in enumerate(regions):
         code = r["code"]
         region_courses = verified_by_region[code]
+        region_label = e(f'{r["short"]} 파크골프장 목록')
         if region_courses:
             course_block = (
-                '<section class="section" aria-labelledby="region-courses-title">\n'
-                '<div class="section__head"><h2 class="section__title" id="region-courses-title">확인된 구장</h2></div>\n'
+                f'<section class="section" aria-label="{region_label}">\n'
                 f"{course_cards_html(region_courses, region_by_code)}\n"
                 "</section>"
             )
         else:
             course_block = (
-                '<section class="section" aria-labelledby="region-courses-title">\n'
-                '<div class="section__head"><h2 class="section__title" id="region-courses-title">확인된 구장</h2></div>\n'
+                f'<section class="section" aria-label="{region_label}">\n'
                 '<div class="empty-state">\n'
-                '  <p class="empty-state__title">아직 확인된 구장이 없습니다</p>\n'
-                f'  <p class="empty-state__body">{e(r["name"])} 지역의 구장 정보는 공식 출처 확인을 마친 뒤 이 페이지에 표시됩니다. 확인되지 않은 구장은 게시하지 않습니다.</p>\n'
+                '  <p class="empty-state__title">아직 등록된 구장이 없습니다</p>\n'
+                f'  <p class="empty-state__body">{e(r["name"])}의 파크골프장 정보는 준비되는 대로 이 페이지에 올리겠습니다.</p>\n'
                 '  <div class="empty-state__actions">\n'
                 '    <a class="btn btn--sm" href="/guide/find-free-courses/">무료 구장 찾는 법</a>\n'
                 '    <a class="btn btn--sm btn--ghost" href="/guide/out-of-town-guide/">관외 이용 주의점</a>\n'
@@ -1166,13 +1173,13 @@ def build() -> dict:
 
         if region_courses:
             source_rows = [
-                ("공식 출처", f"각 구장 페이지의 공식 출처 링크 참조 (확인된 구장 {len(region_courses)}곳)"),
-                ("최종 확인일", "데이터 기준일 2026-12-31"),
+                ("공식 출처", "각 구장 페이지의 공식 출처 링크"),
+                ("최종 확인일", DATA_DATE),
             ]
         else:
             source_rows = [
-                ("공식 출처", "아직 확인된 구장 없음 — 공식 출처 확인 후 게시"),
-                ("최종 확인일", "데이터 기준일 2026-12-31"),
+                ("공식 출처", "등록된 구장 없음"),
+                ("최종 확인일", DATA_DATE),
             ]
 
         pager_links = []
@@ -1196,7 +1203,7 @@ def build() -> dict:
         b.write_page(
             f"/region/{code}/",
             title=f"{r['name']} 파크골프장 — 지역별 구장 정보 | 파크골프링크",
-            description=f"{r['name']} 파크골프장 목록. 예약·관외 이용·이용료·홀 수를 공식 출처로 확인된 구장만 게시합니다.",
+            description=f"{r['name']}에 있는 파크골프장 {len(region_courses)}곳입니다. 예약 방법, 타지역 주민 이용 여부, 이용료, 홀 수를 구장마다 정리했습니다.",
             active="region",
             back_parent="/region/",
             content=render(
@@ -1204,11 +1211,9 @@ def build() -> dict:
                 REGION_NAME=e(r["name"]),
                 REGION_SHORT=e(r["short"]),
                 REGION_LEAD=e(
-                    f"{r['name']} 지역의 파크골프장 정보를 모읍니다. 예약 방법·관외 이용·이용료·홀 수를 공식 출처로 확인된 구장만 4칸 요약 카드로 보여 드립니다."
+                    f"{r['short']}에 있는 파크골프장 {len(region_courses)}곳입니다. 예약 방법, 타지역 주민 이용 여부, 이용료, 홀 수를 구장마다 정리했습니다."
                 ),
-                VERIFIED_N=str(len(region_courses)),
-                REGION_COUNT_LINE=e(f'{r["short"]} · {len(region_courses)}곳'),
-                DATA_DATE=e(DATA_DATE),
+                CONFIRMED_LINE=e(f"{korean_date(DATA_DATE)} 확인"),
                 COURSE_BLOCK=course_block,
                 SOURCE_SLOT=source_slot_html(source_rows),
                 PAGER=pager,
