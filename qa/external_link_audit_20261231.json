@@ -1,0 +1,2042 @@
+{
+  "audited_at": "2026-12-31T11:03:31Z",
+  "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+  "timeout_sec": 15,
+  "html_files_scanned": 95,
+  "external_urls": [
+    {
+      "url": "http://www.gimhae.go.kr/yes/05561/05633/05688.web?testYn=N&fcd=L002&idx=988&amode=view&yyyy=2026&mm=05",
+      "pages": [
+        "course/gyeongnam/gyeongnam-gimhae-hallim-sulmoe-parkgolf/index.html"
+      ],
+      "attrs": [
+        "href"
+      ]
+    },
+    {
+      "url": "https://blog.naver.com/PostView.naver?blogId=najusipr&logNo=224269485567",
+      "pages": [
+        "course/jeonnam/jeonnam-naju-nampyeong-parkgolf/index.html"
+      ],
+      "attrs": [
+        "href"
+      ]
+    },
+    {
+      "url": "https://booking.kakao.com/detail/ticketStore/202258",
+      "pages": [
+        "course/jeonnam/jeonnam-naju-nampyeong-parkgolf/index.html"
+      ],
+      "attrs": [
+        "href"
+      ]
+    },
+    {
+      "url": "https://council.daegu.go.kr/attach/bbs/policy/da608b3a9f2240384c2eb071772978c6.pdf",
+      "pages": [
+        "course/daegu/daegu-bullo-parkgolf/index.html",
+        "course/daegu/daegu-gangbyeon-parkgolf/index.html"
+      ],
+      "attrs": [
+        "href"
+      ]
+    },
+    {
+      "url": "https://gjfmc.or.kr/gjsiseol/facility/facilityTab1.do?classId=HEALTH&itemId=T0000043&menuNo=141",
+      "pages": [
+        "course/gyeongbuk/gyeongbuk-gyeongju-1-parkgolf/index.html",
+        "course/gyeongbuk/gyeongbuk-gyeongju-parkgolf-2/index.html"
+      ],
+      "attrs": [
+        "href"
+      ]
+    },
+    {
+      "url": "https://idongjak.or.kr/html/facility/facility01_09_01.php",
+      "pages": [
+        "course/seoul/seoul-dongjak-parkgolf/index.html"
+      ],
+      "attrs": [
+        "href"
+      ]
+    },
+    {
+      "url": "https://kpga7330.com/certification/certified-items",
+      "pages": [
+        "guide/ball-glove-shoes/index.html",
+        "guide/how-to-choose-club/index.html",
+        "guide/tournament-guide/index.html"
+      ],
+      "attrs": [
+        "href"
+      ]
+    },
+    {
+      "url": "https://mediahub.seoul.go.kr/archives/2016656",
+      "pages": [
+        "guide/faq/index.html",
+        "guide/screen-parkgolf/index.html",
+        "guide/winter-closure/index.html"
+      ],
+      "attrs": [
+        "href"
+      ]
+    },
+    {
+      "url": "https://myfmc.or.kr/sub/02_23_02.php",
+      "pages": [
+        "course/gyeongnam/gyeongnam-miryang-sanoe-parkgolf/index.html"
+      ],
+      "attrs": [
+        "href"
+      ]
+    },
+    {
+      "url": "https://parkgolf.cauc.or.kr/reservation/capg/parkGolf",
+      "pages": [
+        "course/chungnam/chungnam-cheonan-yugwansun-parkgolf/index.html"
+      ],
+      "attrs": [
+        "href"
+      ]
+    },
+    {
+      "url": "https://parkgolf.dssiseol.or.kr/index.do?menu_id=00007496",
+      "pages": [
+        "course/daegu/daegu-dalseong-jincheoncheon-parkgolf/index.html"
+      ],
+      "attrs": [
+        "href"
+      ]
+    },
+    {
+      "url": "https://parkgolf.dssiseol.or.kr/index.do?menu_id=00007503",
+      "pages": [
+        "course/daegu/daegu-dalseong-jincheoncheon-parkgolf/index.html"
+      ],
+      "attrs": [
+        "href"
+      ]
+    },
+    {
+      "url": "https://pf.kakao.com/_wfStn",
+      "pages": [
+        "course/jeonnam/jeonnam-naju-nampyeong-parkgolf/index.html"
+      ],
+      "attrs": [
+        "href"
+      ]
+    },
+    {
+      "url": "https://psf.kr/community/notice.htm?act=download&category=13&no=1&seq=471",
+      "pages": [
+        "course/jeju/jeju-aradong-parkgolf/index.html"
+      ],
+      "attrs": [
+        "href"
+      ]
+    },
+    {
+      "url": "https://publicsports.yongin.go.kr/publicsports/sports/selectFcltyRceptResveViewU.do?checkSearchMonthNow=false&key=4292&pageIndex=1&pageUnit=8&resveId=15452&searchFcltyFieldNm=ITEM_11&searchResveType=GNRLRESVE",
+      "pages": [
+        "course/gyeonggi/gyeonggi-yongin-giheung-lake-parkgolf/index.html"
+      ],
+      "attrs": [
+        "href"
+      ]
+    },
+    {
+      "url": "https://reserve.insiseol.or.kr/bbs/bbsMsgDetail.do?bcd=notice&msg_seq=466",
+      "pages": [
+        "course/incheon/incheon-songdo-parkgolf/index.html"
+      ],
+      "attrs": [
+        "href"
+      ]
+    },
+    {
+      "url": "https://reserve.insiseol.or.kr/bbs/bbsMsgDetail.do?bcd=notice&msg_seq=513",
+      "pages": [
+        "course/incheon/incheon-songdo-parkgolf/index.html"
+      ],
+      "attrs": [
+        "href"
+      ]
+    },
+    {
+      "url": "https://rev.cuc.or.kr/www/57",
+      "pages": [
+        "course/gangwon/gangwon-chuncheon-seomyeon-parkgolf/index.html",
+        "guide/out-of-town-guide/index.html"
+      ],
+      "attrs": [
+        "href"
+      ]
+    },
+    {
+      "url": "https://rev.cuc.or.kr/www/68?action=read&action-value=137689b4b2dc8edd856b87f0def9861c",
+      "pages": [
+        "course/gangwon/gangwon-chuncheon-seomyeon-parkgolf/index.html"
+      ],
+      "attrs": [
+        "href"
+      ]
+    },
+    {
+      "url": "https://spo.isdc.co.kr/oderFacGuide.do",
+      "pages": [
+        "course/gyeonggi/gyeonggi-seongnam-parkgolf/index.html"
+      ],
+      "attrs": [
+        "href"
+      ]
+    },
+    {
+      "url": "https://sports.idongjak.or.kr/home/882",
+      "pages": [
+        "course/seoul/seoul-dongjak-parkgolf/index.html"
+      ],
+      "attrs": [
+        "href"
+      ]
+    },
+    {
+      "url": "https://sports.seoul.go.kr/main/facilities/facilities_view.do?ft_idx=1059",
+      "pages": [
+        "course/seoul/seoul-jungrangcheon-1-parkgolf/index.html"
+      ],
+      "attrs": [
+        "href"
+      ]
+    },
+    {
+      "url": "https://sports.seoul.go.kr/main/facilities/facilities_view.do?ft_idx=1589",
+      "pages": [
+        "course/seoul/seoul-seonam-water-reclamation-parkgolf/index.html"
+      ],
+      "attrs": [
+        "href"
+      ]
+    },
+    {
+      "url": "https://sports.seoul.go.kr/main/facilities/facilities_view.do?ft_idx=922",
+      "pages": [
+        "course/seoul/seoul-worldcup-park-parkgolf/index.html"
+      ],
+      "attrs": [
+        "href"
+      ]
+    },
+    {
+      "url": "https://sports.seoul.go.kr/main/facilities/facilities_view.do?ft_idx=949",
+      "pages": [
+        "course/seoul/seoul-jamsil-parkgolf/index.html"
+      ],
+      "attrs": [
+        "href"
+      ]
+    },
+    {
+      "url": "https://spt.jeongeup.go.kr/fmcs/13",
+      "pages": [
+        "course/jeonbuk/jeonbuk-jeongeup-sintaein-parkgolf/index.html"
+      ],
+      "attrs": [
+        "href"
+      ]
+    },
+    {
+      "url": "https://stadium.seoul.go.kr/lecture/now-3",
+      "pages": [
+        "course/seoul/seoul-jamsil-parkgolf/index.html"
+      ],
+      "attrs": [
+        "href"
+      ]
+    },
+    {
+      "url": "https://tour.ihc.go.kr/tour/attraction/leports?contsSn=92",
+      "pages": [
+        "course/gangwon/gangwon-sancheoneo-parkgolf/index.html"
+      ],
+      "attrs": [
+        "href"
+      ]
+    },
+    {
+      "url": "https://uic.or.kr/ulsanpark/introduction/intro02_2.do",
+      "pages": [
+        "course/ulsan/ulsan-grand-park-parkgolf/index.html"
+      ],
+      "attrs": [
+        "href"
+      ]
+    },
+    {
+      "url": "https://www.asan.go.kr/sports/athletic/?m_mode=view&pds_no=2023120515415683026&PageNo=1&sltOption=all&txtKeyword=%ED%8C%8C%ED%81%AC%EA%B3%A8%ED%94%84",
+      "pages": [
+        "course/chungnam/chungnam-asan-yisunsin-parkgolf/index.html"
+      ],
+      "attrs": [
+        "href"
+      ]
+    },
+    {
+      "url": "https://www.busan.go.kr/parkgolf/parkgolf01",
+      "pages": [
+        "course/busan/busan-samrak-ecopark-parkgolf/index.html"
+      ],
+      "attrs": [
+        "href"
+      ]
+    },
+    {
+      "url": "https://www.busan.go.kr/parkgolf/parkgolf02",
+      "pages": [
+        "course/busan/busan-hwamyeong-ecopark-parkgolf/index.html"
+      ],
+      "attrs": [
+        "href"
+      ]
+    },
+    {
+      "url": "https://www.busan.go.kr/parkgolf/parkgolf03",
+      "pages": [
+        "course/busan/busan-daejeo-ecopark-parkgolf/index.html",
+        "guide/find-free-courses/index.html"
+      ],
+      "attrs": [
+        "href"
+      ]
+    },
+    {
+      "url": "https://www.cauc.or.kr/_parkgolf/main.asp?no=8",
+      "pages": [
+        "course/chungnam/chungnam-cheonan-yugwansun-parkgolf/index.html"
+      ],
+      "attrs": [
+        "href"
+      ]
+    },
+    {
+      "url": "https://www.chungbuk.go.kr/www/contents.do?key=5357",
+      "pages": [
+        "course/chungbuk/chungbuk-provincial-parkgolf/index.html"
+      ],
+      "attrs": [
+        "href"
+      ]
+    },
+    {
+      "url": "https://www.cwsisul.or.kr/_daesanpark/_sub01/sub01_01.html",
+      "pages": [
+        "course/gyeongnam/gyeongnam-changwon-daesan-parkgolf/index.html"
+      ],
+      "attrs": [
+        "href"
+      ]
+    },
+    {
+      "url": "https://www.daejeon.go.kr/its/ItsdjNormalboardView.do?boardGubun=itsdj01&boardSeq=3573&menuSeq=",
+      "pages": [
+        "course/daejeon/daejeon-yudeungcheon-parkgolf/index.html"
+      ],
+      "attrs": [
+        "href"
+      ]
+    },
+    {
+      "url": "https://www.dhsisul.org/pages/sub.htm?mv_data=aWR4PTEzJnR5cGU9aGVhbHRo&nav_code=new1701855774",
+      "pages": [
+        "course/gangwon/gangwon-donghae-mureung-parkgolf/index.html"
+      ],
+      "attrs": [
+        "href"
+      ]
+    },
+    {
+      "url": "https://www.djsiseol.or.kr/portal/sub020716_02.asp",
+      "pages": [
+        "course/daejeon/daejeon-yudeungcheon-parkgolf/index.html"
+      ],
+      "attrs": [
+        "href"
+      ]
+    },
+    {
+      "url": "https://www.djsiseol.or.kr/res/www/245",
+      "pages": [
+        "course/daejeon/daejeon-gapcheon-1-parkgolf/index.html",
+        "course/daejeon/daejeon-gapcheon-2-parkgolf/index.html",
+        "course/daejeon/daejeon-yudeungcheon-parkgolf/index.html",
+        "guide/find-free-courses/index.html"
+      ],
+      "attrs": [
+        "href"
+      ]
+    },
+    {
+      "url": "https://www.dssiseol.or.kr/pages/sisul/page.html?mc=1391",
+      "pages": [
+        "course/daegu/daegu-dalseong-jincheoncheon-parkgolf/index.html"
+      ],
+      "attrs": [
+        "href"
+      ]
+    },
+    {
+      "url": "https://www.eshare.go.kr/UserPortal/Upv/UprResrcGym/index.do?rsrc_no=BA10A0016254",
+      "pages": [
+        "course/chungnam/chungnam-seosan-parkgolf/index.html"
+      ],
+      "attrs": [
+        "href"
+      ]
+    },
+    {
+      "url": "https://www.eshare.go.kr/UserPortal/Upv/UprResrcGym/index.do?rsrc_no=EE19J2327014",
+      "pages": [
+        "course/daegu/daegu-gangbyeon-parkgolf/index.html"
+      ],
+      "attrs": [
+        "href"
+      ]
+    },
+    {
+      "url": "https://www.eshare.go.kr/UserPortal/Upv/UprResrcGym/index.do?rsrc_no=FI11T0730048",
+      "pages": [
+        "course/gangwon/gangwon-donghae-mureung-parkgolf/index.html"
+      ],
+      "attrs": [
+        "href"
+      ]
+    },
+    {
+      "url": "https://www.gimhae.go.kr/yes/05561/05633/05688.web?idx=988&amode=view",
+      "pages": [
+        "course/gyeongnam/gyeongnam-gimhae-hallim-sulmoe-parkgolf/index.html"
+      ],
+      "attrs": [
+        "href"
+      ]
+    },
+    {
+      "url": "https://www.gn.go.kr/gaf/contents.do?key=6283",
+      "pages": [
+        "course/gangwon/gangwon-gangneung-parkgolf/index.html"
+      ],
+      "attrs": [
+        "href"
+      ]
+    },
+    {
+      "url": "https://www.gov.kr/portal/locgovNews/4932821?&pageIndex=391&hideurl=N",
+      "pages": [
+        "course/jeonnam/jeonnam-suncheon-oeseo-parkgolf/index.html"
+      ],
+      "attrs": [
+        "href"
+      ]
+    },
+    {
+      "url": "https://www.gumi.go.kr/life/contents.do?mid=0306000000",
+      "pages": [
+        "course/gyeongbuk/gumi-dongnak/index.html",
+        "course/gyeongbuk/gyeongbuk-gumi-parkgolf/index.html"
+      ],
+      "attrs": [
+        "href"
+      ]
+    },
+    {
+      "url": "https://www.gumi.go.kr/reservation/www/viewTnAlsfcU.do?alsfcKey=2023&guid=37ad8bb2-48f4-47cf-8b28-3d0714275794&key=62&rcpp=12&sc1=GOLF",
+      "pages": [
+        "course/gyeongbuk/gumi-dongnak/index.html"
+      ],
+      "attrs": [
+        "href"
+      ]
+    },
+    {
+      "url": "https://www.gunsan.go.kr/main/m2567",
+      "pages": [
+        "course/jeonbuk/jeonbuk-gunsan-susong-parkgolf/index.html"
+      ],
+      "attrs": [
+        "href"
+      ]
+    },
+    {
+      "url": "https://www.gyeongju.go.kr/reserve/exp_facilities/facility_view.jsp?mem_id=B0000042&item_id=E0000010",
+      "pages": [
+        "course/gyeongbuk/gyeongbuk-gyeongju-parkgolf-2/index.html"
+      ],
+      "attrs": [
+        "href"
+      ]
+    },
+    {
+      "url": "https://www.gys.or.kr/subpage/index/289",
+      "pages": [
+        "course/gyeonggi/gyeonggi-seongjeo-parkgolf/index.html"
+      ],
+      "attrs": [
+        "href"
+      ]
+    },
+    {
+      "url": "https://www.hanam.go.kr/cleanh/cleanhBbsNttWebView.do?key=8364&nttNo=3615",
+      "pages": [
+        "course/gyeonggi/gyeonggi-dangjeong-parkgolf/index.html"
+      ],
+      "attrs": [
+        "href"
+      ]
+    },
+    {
+      "url": "https://www.idongjak.or.kr/html/facility/facility01_09_01.php",
+      "pages": [
+        "course/seoul/seoul-dongjak-parkgolf/index.html"
+      ],
+      "attrs": [
+        "href"
+      ]
+    },
+    {
+      "url": "https://www.iksan.go.kr/board/post/view.do?boardUid=ff80808199dd1d7d0199e15235920a20&codeUids=&menuUid=&page=28&postUid=53b35ce7da26402495c06d33d9464557",
+      "pages": [
+        "course/jeonbuk/jeonbuk-iksan-mokcheon-parkgolf/index.html"
+      ],
+      "attrs": [
+        "href"
+      ]
+    },
+    {
+      "url": "https://www.incheon.go.kr/IC010205/view?curPage=1591&repSeq=DOM_0000000002497015",
+      "pages": [
+        "course/incheon/incheon-songdo-parkgolf/index.html"
+      ],
+      "attrs": [
+        "href"
+      ]
+    },
+    {
+      "url": "https://www.insiseol.or.kr/life/urban/facility/gongchon_facility.jsp",
+      "pages": [
+        "course/incheon/incheon-cheongna-parkgolf/index.html"
+      ],
+      "attrs": [
+        "href"
+      ]
+    },
+    {
+      "url": "https://www.insiseol.or.kr/life/urban/facility/gongchon_guide.jsp",
+      "pages": [
+        "course/incheon/incheon-cheongna-parkgolf/index.html"
+      ],
+      "attrs": [
+        "href"
+      ]
+    },
+    {
+      "url": "https://www.insiseol.or.kr/main/bbs/bbsMsgDetail.do?bcd=faq&msg_seq=1453&pgno=2",
+      "pages": [
+        "course/incheon/incheon-cheongna-parkgolf/index.html"
+      ],
+      "attrs": [
+        "href"
+      ]
+    },
+    {
+      "url": "https://www.insiseol.or.kr/main/bbs/bbsMsgDetail.do?msg_seq=1592&bcd=faq",
+      "pages": [
+        "course/incheon/incheon-songdo-parkgolf/index.html",
+        "guide/out-of-town-guide/index.html"
+      ],
+      "attrs": [
+        "href"
+      ]
+    },
+    {
+      "url": "https://www.jinju.go.kr/yeyak/08871/10294/10295.web",
+      "pages": [
+        "course/gyeongnam/gyeongnam-jinju-songbaek-parkgolf/index.html"
+      ],
+      "attrs": [
+        "href"
+      ]
+    },
+    {
+      "url": "https://www.kpga7330.com/association/regulations",
+      "pages": [
+        "guide/ball-glove-shoes/index.html",
+        "guide/basic-rules/index.html",
+        "guide/beginner-essentials/index.html",
+        "guide/etiquette-manner/index.html",
+        "guide/faq/index.html",
+        "guide/how-to-choose-club/index.html",
+        "guide/score-calculation/index.html",
+        "guide/tournament-guide/index.html"
+      ],
+      "attrs": [
+        "href"
+      ]
+    },
+    {
+      "url": "https://www.kpga7330.com/park-golf/introduction",
+      "pages": [
+        "guide/join-club/index.html",
+        "guide/what-is-parkgolf/index.html"
+      ],
+      "attrs": [
+        "href"
+      ]
+    },
+    {
+      "url": "https://www.law.go.kr/LSW/ordinInfoR.do?ordinSeq=2159891",
+      "pages": [
+        "course/jeonbuk/jeonbuk-iksan-mokcheon-parkgolf/index.html"
+      ],
+      "attrs": [
+        "href"
+      ]
+    },
+    {
+      "url": "https://www.naju.go.kr/sports/facilities/nampyeong_golf",
+      "pages": [
+        "course/jeonnam/jeonnam-naju-nampyeong-parkgolf/index.html"
+      ],
+      "attrs": [
+        "href"
+      ]
+    },
+    {
+      "url": "https://www.namgu.gwangju.kr/sports/menu.es?mid=a10105000000",
+      "pages": [
+        "course/gwangju/gwangju-seungchon-parkgolf/index.html"
+      ],
+      "attrs": [
+        "href"
+      ]
+    },
+    {
+      "url": "https://www.paju.go.kr/www/paticipation/paticipation_04/paticipation_04_04/paticipation_04_04_01.jsp",
+      "pages": [
+        "course/gyeonggi/gyeonggi-paju-simhaksan-parkgolf/index.html"
+      ],
+      "attrs": [
+        "href"
+      ]
+    },
+    {
+      "url": "https://www.paju.go.kr/www/paticipation/paticipation_04/paticipation_04_13/paticipation_04_13_03.jsp",
+      "pages": [
+        "course/gyeonggi/gyeonggi-paju-simhaksan-parkgolf/index.html"
+      ],
+      "attrs": [
+        "href"
+      ]
+    },
+    {
+      "url": "https://www.phsisul.org/sisul_5/main.do",
+      "pages": [
+        "course/gyeongbuk/gyeongbuk-pohang-gokgang-parkgolf/index.html"
+      ],
+      "attrs": [
+        "href"
+      ]
+    },
+    {
+      "url": "https://www.phsisul.org/sisul_5/sub/info_1.do",
+      "pages": [
+        "course/gyeongbuk/gyeongbuk-pohang-gokgang-parkgolf/index.html"
+      ],
+      "attrs": [
+        "href"
+      ]
+    },
+    {
+      "url": "https://www.sccouncil.go.kr/kr/bodoBBSview.do?uid=412A051870C76DA860733277A7A4A82A",
+      "pages": [
+        "course/jeonnam/jeonnam-suncheon-oeseo-parkgolf/index.html"
+      ],
+      "attrs": [
+        "href"
+      ]
+    },
+    {
+      "url": "https://www.sejong.go.kr/bbs/R0071/view.do?nttId=B000000128580Bm3mQ3k",
+      "pages": [
+        "course/sejong/sejong-geumgang-parkgolf/index.html"
+      ],
+      "attrs": [
+        "href"
+      ]
+    },
+    {
+      "url": "https://www.seoul.go.kr/news/news_report.do?nttNo=464470",
+      "pages": [
+        "course/seoul/seoul-worldcup-park-parkgolf/index.html",
+        "guide/reservation-methods/index.html"
+      ],
+      "attrs": [
+        "href"
+      ]
+    },
+    {
+      "url": "https://www.shsi.or.kr/PageLink.do?link=forward%3A%2FPageContent.do&menuNo=030000&subMenuNo=031900&thirdMenuNo=031904",
+      "pages": [
+        "course/gyeonggi/gyeonggi-siheung-huimang-park-parkgolf/index.html"
+      ],
+      "attrs": [
+        "href"
+      ]
+    },
+    {
+      "url": "https://www.swr.or.kr/cpage/contents/C0202.do?menu_cd=C0202",
+      "pages": [
+        "course/seoul/seoul-seonam-water-reclamation-parkgolf/index.html"
+      ],
+      "attrs": [
+        "href"
+      ]
+    },
+    {
+      "url": "https://www.uic.or.kr/ulsanpark/institution/institution07.do",
+      "pages": [
+        "course/ulsan/ulsan-grand-park-parkgolf/index.html"
+      ],
+      "attrs": [
+        "href"
+      ]
+    },
+    {
+      "url": "https://www.yangyang.go.kr/gw/portal/yyc_partinfo_facilities_parkgolf",
+      "pages": [
+        "course/gangwon/gangwon-namdaecheon-parkgolf/index.html"
+      ],
+      "attrs": [
+        "href"
+      ]
+    },
+    {
+      "url": "https://www.yp21.go.kr/www/contents.do?key=3879",
+      "pages": [
+        "course/gyeonggi/yangpyeong/index.html"
+      ],
+      "attrs": [
+        "href"
+      ]
+    },
+    {
+      "url": "https://yeyak.gys.or.kr/fmcs/102",
+      "pages": [
+        "course/gyeonggi/gyeonggi-seongjeo-parkgolf/index.html"
+      ],
+      "attrs": [
+        "href"
+      ]
+    },
+    {
+      "url": "https://yeyak.miryang.go.kr/yeyak/00001/00044/00253.web",
+      "pages": [
+        "course/gyeongnam/gyeongnam-miryang-sanoe-parkgolf/index.html"
+      ],
+      "attrs": [
+        "href"
+      ]
+    },
+    {
+      "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?locale=ko&rsv_svc_id=S220325100057463252",
+      "pages": [
+        "course/seoul/seoul-jamsil-parkgolf/index.html"
+      ],
+      "attrs": [
+        "href"
+      ]
+    },
+    {
+      "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S230131090246367142",
+      "pages": [
+        "course/seoul/seoul-seonam-water-reclamation-parkgolf/index.html"
+      ],
+      "attrs": [
+        "href"
+      ]
+    },
+    {
+      "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S260223184514211551",
+      "pages": [
+        "guide/screen-parkgolf/index.html"
+      ],
+      "attrs": [
+        "href"
+      ]
+    },
+    {
+      "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S260815155248476662",
+      "pages": [
+        "course/seoul/seoul-worldcup-park-parkgolf/index.html"
+      ],
+      "attrs": [
+        "href"
+      ]
+    }
+  ],
+  "http_links": [
+    {
+      "page": "course/gyeongnam/gyeongnam-gimhae-hallim-sulmoe-parkgolf/index.html",
+      "attr": "href",
+      "url": "http://www.gimhae.go.kr/yes/05561/05633/05688.web?testYn=N&fcd=L002&idx=988&amode=view&yyyy=2026&mm=05"
+    }
+  ],
+  "mixed_content_candidates": [],
+  "asset_external_urls": [],
+  "results": {
+    "http://www.gimhae.go.kr/yes/05561/05633/05688.web?testYn=N&fcd=L002&idx=988&amode=view&yyyy=2026&mm=05": {
+      "status": null,
+      "final_url": null,
+      "method": "HEAD",
+      "content_type": "",
+      "elapsed_ms": 15024,
+      "error": "URLError: timed out",
+      "tried": [
+        "HEAD"
+      ],
+      "class": "timeout",
+      "redirected": false
+    },
+    "https://blog.naver.com/PostView.naver?blogId=najusipr&logNo=224269485567": {
+      "status": 200,
+      "final_url": "https://blog.naver.com/PostView.naver?blogId=najusipr&logNo=224269485567",
+      "method": "HEAD",
+      "content_type": "text/html;charset=UTF-8",
+      "elapsed_ms": 338,
+      "error": null,
+      "tried": [
+        "HEAD"
+      ],
+      "class": "ok",
+      "redirected": false
+    },
+    "https://booking.kakao.com/detail/ticketStore/202258": {
+      "status": 200,
+      "final_url": "https://booking.kakao.com/detail/ticketStore/202258",
+      "method": "HEAD",
+      "content_type": "text/html; charset=utf-8",
+      "elapsed_ms": 1204,
+      "error": null,
+      "tried": [
+        "HEAD"
+      ],
+      "class": "ok",
+      "redirected": false
+    },
+    "https://council.daegu.go.kr/attach/bbs/policy/da608b3a9f2240384c2eb071772978c6.pdf": {
+      "status": 200,
+      "final_url": "https://council.daegu.go.kr/attach/bbs/policy/da608b3a9f2240384c2eb071772978c6.pdf",
+      "method": "HEAD",
+      "content_type": "application/pdf",
+      "elapsed_ms": 638,
+      "error": null,
+      "tried": [
+        "HEAD"
+      ],
+      "class": "ok",
+      "redirected": false
+    },
+    "https://gjfmc.or.kr/gjsiseol/facility/facilityTab1.do?classId=HEALTH&itemId=T0000043&menuNo=141": {
+      "status": 200,
+      "final_url": "https://gjfmc.or.kr/gjsiseol/facility/facilityTab1.do?classId=HEALTH&itemId=T0000043&menuNo=141",
+      "method": "HEAD",
+      "content_type": "text/html;charset=utf-8",
+      "elapsed_ms": 951,
+      "error": null,
+      "tried": [
+        "HEAD"
+      ],
+      "class": "ok",
+      "redirected": false
+    },
+    "https://idongjak.or.kr/html/facility/facility01_09_01.php": {
+      "status": 200,
+      "final_url": "https://www.idongjak.or.kr/html/facility/facility01_09_01.php",
+      "method": "HEAD",
+      "content_type": "text/html; charset=utf-8",
+      "elapsed_ms": 1355,
+      "error": null,
+      "tried": [
+        "HEAD"
+      ],
+      "class": "ok",
+      "redirected": true
+    },
+    "https://kpga7330.com/certification/certified-items": {
+      "status": 200,
+      "final_url": "https://kpga7330.com/certification/certified-items",
+      "method": "HEAD",
+      "content_type": "text/html; charset=utf-8",
+      "elapsed_ms": 641,
+      "error": null,
+      "tried": [
+        "HEAD"
+      ],
+      "class": "ok",
+      "redirected": false
+    },
+    "https://mediahub.seoul.go.kr/archives/2016656": {
+      "status": 200,
+      "final_url": "https://mediahub.seoul.go.kr/archives/2016656",
+      "method": "GET",
+      "content_type": "text/html; charset=utf-8",
+      "elapsed_ms": 1304,
+      "error": null,
+      "tried": [
+        "HEAD",
+        "GET"
+      ],
+      "head_status": 405,
+      "head_error": null,
+      "class": "ok",
+      "redirected": false
+    },
+    "https://myfmc.or.kr/sub/02_23_02.php": {
+      "status": 200,
+      "final_url": "https://myfmc.or.kr/sub/02_23_02.php",
+      "method": "HEAD",
+      "content_type": "text/html; charset=UTF-8",
+      "elapsed_ms": 862,
+      "error": null,
+      "tried": [
+        "HEAD"
+      ],
+      "class": "ok",
+      "redirected": false
+    },
+    "https://parkgolf.cauc.or.kr/reservation/capg/parkGolf": {
+      "status": null,
+      "final_url": null,
+      "method": "GET",
+      "content_type": "",
+      "elapsed_ms": 15535,
+      "error": "timeout: The read operation timed out",
+      "tried": [
+        "HEAD",
+        "GET"
+      ],
+      "head_status": 405,
+      "head_error": null,
+      "class": "timeout",
+      "redirected": false
+    },
+    "https://parkgolf.dssiseol.or.kr/index.do?menu_id=00007496": {
+      "status": 200,
+      "final_url": "https://parkgolf.dssiseol.or.kr/index.do?menu_id=00007496",
+      "method": "HEAD",
+      "content_type": "text/html;charset=utf-8",
+      "elapsed_ms": 1042,
+      "error": null,
+      "tried": [
+        "HEAD"
+      ],
+      "class": "ok",
+      "redirected": false
+    },
+    "https://parkgolf.dssiseol.or.kr/index.do?menu_id=00007503": {
+      "status": 200,
+      "final_url": "https://parkgolf.dssiseol.or.kr/index.do?menu_id=00007503",
+      "method": "HEAD",
+      "content_type": "text/html;charset=utf-8",
+      "elapsed_ms": 832,
+      "error": null,
+      "tried": [
+        "HEAD"
+      ],
+      "class": "ok",
+      "redirected": false
+    },
+    "https://pf.kakao.com/_wfStn": {
+      "status": 200,
+      "final_url": "https://pf.kakao.com/_wfStn",
+      "method": "HEAD",
+      "content_type": "text/html; charset=utf-8",
+      "elapsed_ms": 706,
+      "error": null,
+      "tried": [
+        "HEAD"
+      ],
+      "class": "ok",
+      "redirected": false
+    },
+    "https://psf.kr/community/notice.htm?act=download&category=13&no=1&seq=471": {
+      "status": null,
+      "final_url": null,
+      "method": "HEAD",
+      "content_type": "",
+      "elapsed_ms": 15038,
+      "error": "URLError: timed out",
+      "tried": [
+        "HEAD"
+      ],
+      "class": "timeout",
+      "redirected": false
+    },
+    "https://publicsports.yongin.go.kr/publicsports/sports/selectFcltyRceptResveViewU.do?checkSearchMonthNow=false&key=4292&pageIndex=1&pageUnit=8&resveId=15452&searchFcltyFieldNm=ITEM_11&searchResveType=GNRLRESVE": {
+      "status": 200,
+      "final_url": "https://publicsports.yongin.go.kr/publicsports/sports/selectFcltyRceptResveViewU.do?checkSearchMonthNow=false&key=4292&pageIndex=1&pageUnit=8&resveId=15452&searchFcltyFieldNm=ITEM_11&searchResveType=GNRLRESVE",
+      "method": "HEAD",
+      "content_type": "text/html;charset=utf-8",
+      "elapsed_ms": 681,
+      "error": null,
+      "tried": [
+        "HEAD"
+      ],
+      "class": "ok",
+      "redirected": false
+    },
+    "https://reserve.insiseol.or.kr/bbs/bbsMsgDetail.do?bcd=notice&msg_seq=466": {
+      "status": 200,
+      "final_url": "https://reserve.insiseol.or.kr/bbs/bbsMsgDetail.do?bcd=notice&msg_seq=466",
+      "method": "HEAD",
+      "content_type": "text/html;charset=UTF-8",
+      "elapsed_ms": 571,
+      "error": null,
+      "tried": [
+        "HEAD"
+      ],
+      "class": "ok",
+      "redirected": false
+    },
+    "https://reserve.insiseol.or.kr/bbs/bbsMsgDetail.do?bcd=notice&msg_seq=513": {
+      "status": 200,
+      "final_url": "https://reserve.insiseol.or.kr/bbs/bbsMsgDetail.do?bcd=notice&msg_seq=513",
+      "method": "HEAD",
+      "content_type": "text/html;charset=UTF-8",
+      "elapsed_ms": 518,
+      "error": null,
+      "tried": [
+        "HEAD"
+      ],
+      "class": "ok",
+      "redirected": false
+    },
+    "https://rev.cuc.or.kr/www/57": {
+      "status": 200,
+      "final_url": "https://rev.cuc.or.kr/www/57",
+      "method": "GET",
+      "content_type": "text/html;charset=UTF-8",
+      "elapsed_ms": 692,
+      "error": null,
+      "tried": [
+        "HEAD",
+        "GET"
+      ],
+      "head_status": 403,
+      "head_error": null,
+      "class": "ok",
+      "redirected": false
+    },
+    "https://rev.cuc.or.kr/www/68?action=read&action-value=137689b4b2dc8edd856b87f0def9861c": {
+      "status": 200,
+      "final_url": "https://rev.cuc.or.kr/www/68?action=read&action-value=137689b4b2dc8edd856b87f0def9861c",
+      "method": "GET",
+      "content_type": "text/html;charset=UTF-8",
+      "elapsed_ms": 451,
+      "error": null,
+      "tried": [
+        "HEAD",
+        "GET"
+      ],
+      "head_status": 403,
+      "head_error": null,
+      "class": "ok",
+      "redirected": false
+    },
+    "https://spo.isdc.co.kr/oderFacGuide.do": {
+      "status": 200,
+      "final_url": "https://spo.isdc.co.kr/oderFacGuide.do",
+      "method": "GET",
+      "content_type": "text/html; charset=utf-8",
+      "elapsed_ms": 978,
+      "error": null,
+      "tried": [
+        "HEAD",
+        "GET"
+      ],
+      "head_status": 405,
+      "head_error": null,
+      "class": "ok",
+      "redirected": false
+    },
+    "https://sports.idongjak.or.kr/home/882": {
+      "status": 200,
+      "final_url": "https://sports.idongjak.or.kr/home/882",
+      "method": "HEAD",
+      "content_type": "text/html;charset=UTF-8",
+      "elapsed_ms": 560,
+      "error": null,
+      "tried": [
+        "HEAD"
+      ],
+      "class": "ok",
+      "redirected": false
+    },
+    "https://sports.seoul.go.kr/main/facilities/facilities_view.do?ft_idx=1059": {
+      "status": 200,
+      "final_url": "https://sports.seoul.go.kr/main/facilities/facilities_view.do?ft_idx=1059",
+      "method": "GET",
+      "content_type": "text/html; charset=utf-8",
+      "elapsed_ms": 1049,
+      "error": null,
+      "tried": [
+        "HEAD",
+        "GET"
+      ],
+      "head_status": 405,
+      "head_error": null,
+      "class": "ok",
+      "redirected": false
+    },
+    "https://sports.seoul.go.kr/main/facilities/facilities_view.do?ft_idx=1589": {
+      "status": 200,
+      "final_url": "https://sports.seoul.go.kr/main/facilities/facilities_view.do?ft_idx=1589",
+      "method": "GET",
+      "content_type": "text/html; charset=utf-8",
+      "elapsed_ms": 831,
+      "error": null,
+      "tried": [
+        "HEAD",
+        "GET"
+      ],
+      "head_status": 405,
+      "head_error": null,
+      "class": "ok",
+      "redirected": false
+    },
+    "https://sports.seoul.go.kr/main/facilities/facilities_view.do?ft_idx=922": {
+      "status": 200,
+      "final_url": "https://sports.seoul.go.kr/main/facilities/facilities_view.do?ft_idx=922",
+      "method": "GET",
+      "content_type": "text/html; charset=utf-8",
+      "elapsed_ms": 813,
+      "error": null,
+      "tried": [
+        "HEAD",
+        "GET"
+      ],
+      "head_status": 405,
+      "head_error": null,
+      "class": "ok",
+      "redirected": false
+    },
+    "https://sports.seoul.go.kr/main/facilities/facilities_view.do?ft_idx=949": {
+      "status": 200,
+      "final_url": "https://sports.seoul.go.kr/main/facilities/facilities_view.do?ft_idx=949",
+      "method": "GET",
+      "content_type": "text/html; charset=utf-8",
+      "elapsed_ms": 837,
+      "error": null,
+      "tried": [
+        "HEAD",
+        "GET"
+      ],
+      "head_status": 405,
+      "head_error": null,
+      "class": "ok",
+      "redirected": false
+    },
+    "https://spt.jeongeup.go.kr/fmcs/13": {
+      "status": 200,
+      "final_url": "https://spt.jeongeup.go.kr/fmcs/13",
+      "method": "GET",
+      "content_type": "text/html;charset=UTF-8",
+      "elapsed_ms": 654,
+      "error": null,
+      "tried": [
+        "HEAD",
+        "GET"
+      ],
+      "head_status": 403,
+      "head_error": null,
+      "class": "ok",
+      "redirected": false
+    },
+    "https://stadium.seoul.go.kr/lecture/now-3": {
+      "status": 200,
+      "final_url": "https://stadium.seoul.go.kr/lecture/now-3",
+      "method": "HEAD",
+      "content_type": "text/html; charset=UTF-8",
+      "elapsed_ms": 1146,
+      "error": null,
+      "tried": [
+        "HEAD"
+      ],
+      "class": "ok",
+      "redirected": false
+    },
+    "https://tour.ihc.go.kr/tour/attraction/leports?contsSn=92": {
+      "status": 200,
+      "final_url": "https://tour.ihc.go.kr/tour/attraction/leports?contsSn=92",
+      "method": "GET",
+      "content_type": "text/html;charset=UTF-8",
+      "elapsed_ms": 2030,
+      "error": null,
+      "tried": [
+        "HEAD",
+        "GET"
+      ],
+      "head_status": 400,
+      "head_error": null,
+      "class": "ok",
+      "redirected": false
+    },
+    "https://uic.or.kr/ulsanpark/introduction/intro02_2.do": {
+      "status": 200,
+      "final_url": "https://uic.or.kr/ulsanpark/introduction/intro02_2.do",
+      "method": "GET",
+      "content_type": "text/html;charset=utf-8",
+      "elapsed_ms": 810,
+      "error": null,
+      "tried": [
+        "HEAD",
+        "GET"
+      ],
+      "head_status": 403,
+      "head_error": null,
+      "class": "ok",
+      "redirected": false
+    },
+    "https://www.asan.go.kr/sports/athletic/?m_mode=view&pds_no=2023120515415683026&PageNo=1&sltOption=all&txtKeyword=%ED%8C%8C%ED%81%AC%EA%B3%A8%ED%94%84": {
+      "status": 200,
+      "final_url": "https://www.asan.go.kr/sports/athletic/?m_mode=view&pds_no=2023120515415683026&PageNo=1&sltOption=all&txtKeyword=%ED%8C%8C%ED%81%AC%EA%B3%A8%ED%94%84",
+      "method": "HEAD",
+      "content_type": "text/html;charset=UTF-8",
+      "elapsed_ms": 727,
+      "error": null,
+      "tried": [
+        "HEAD"
+      ],
+      "class": "ok",
+      "redirected": false
+    },
+    "https://www.busan.go.kr/parkgolf/parkgolf01": {
+      "status": null,
+      "final_url": null,
+      "method": "HEAD",
+      "content_type": "",
+      "elapsed_ms": 15149,
+      "error": "URLError: timed out",
+      "tried": [
+        "HEAD"
+      ],
+      "class": "timeout",
+      "redirected": false
+    },
+    "https://www.busan.go.kr/parkgolf/parkgolf02": {
+      "status": null,
+      "final_url": null,
+      "method": "HEAD",
+      "content_type": "",
+      "elapsed_ms": 15035,
+      "error": "URLError: timed out",
+      "tried": [
+        "HEAD"
+      ],
+      "class": "timeout",
+      "redirected": false
+    },
+    "https://www.busan.go.kr/parkgolf/parkgolf03": {
+      "status": null,
+      "final_url": null,
+      "method": "HEAD",
+      "content_type": "",
+      "elapsed_ms": 15022,
+      "error": "URLError: timed out",
+      "tried": [
+        "HEAD"
+      ],
+      "class": "timeout",
+      "redirected": false
+    },
+    "https://www.cauc.or.kr/_parkgolf/main.asp?no=8": {
+      "status": 200,
+      "final_url": "https://www.cauc.or.kr/_parkgolf/main.asp?no=8",
+      "method": "HEAD",
+      "content_type": "text/html;charset=utf-8; Charset=utf-8",
+      "elapsed_ms": 1766,
+      "error": null,
+      "tried": [
+        "HEAD"
+      ],
+      "class": "ok",
+      "redirected": false
+    },
+    "https://www.chungbuk.go.kr/www/contents.do?key=5357": {
+      "status": 200,
+      "final_url": "https://www.chungbuk.go.kr/www/contents.do?key=5357",
+      "method": "GET",
+      "content_type": "text/html;charset=UTF-8",
+      "elapsed_ms": 858,
+      "error": null,
+      "tried": [
+        "HEAD",
+        "GET"
+      ],
+      "head_status": null,
+      "head_error": "RemoteDisconnected: Remote end closed connection without response",
+      "class": "ok",
+      "redirected": false
+    },
+    "https://www.cwsisul.or.kr/_daesanpark/_sub01/sub01_01.html": {
+      "status": 200,
+      "final_url": "https://www.cwsisul.or.kr/_daesanpark/_sub01/sub01_01.html",
+      "method": "HEAD",
+      "content_type": "text/html; charset=utf-8",
+      "elapsed_ms": 576,
+      "error": null,
+      "tried": [
+        "HEAD"
+      ],
+      "class": "ok",
+      "redirected": false
+    },
+    "https://www.daejeon.go.kr/its/ItsdjNormalboardView.do?boardGubun=itsdj01&boardSeq=3573&menuSeq=": {
+      "status": 200,
+      "final_url": "https://www.daejeon.go.kr/its/ItsdjNormalboardView.do?boardGubun=itsdj01&boardSeq=3573&menuSeq=",
+      "method": "HEAD",
+      "content_type": "text/html; charset=UTF-8",
+      "elapsed_ms": 877,
+      "error": null,
+      "tried": [
+        "HEAD"
+      ],
+      "class": "ok",
+      "redirected": false
+    },
+    "https://www.dhsisul.org/pages/sub.htm?mv_data=aWR4PTEzJnR5cGU9aGVhbHRo&nav_code=new1701855774": {
+      "status": 200,
+      "final_url": "https://www.dhsisul.org/pages/sub.htm?mv_data=aWR4PTEzJnR5cGU9aGVhbHRo&nav_code=new1701855774",
+      "method": "HEAD",
+      "content_type": "text/html; charset=utf-8",
+      "elapsed_ms": 1293,
+      "error": null,
+      "tried": [
+        "HEAD"
+      ],
+      "class": "ok",
+      "redirected": false
+    },
+    "https://www.djsiseol.or.kr/portal/sub020716_02.asp": {
+      "status": 200,
+      "final_url": "https://www.djsiseol.or.kr/portal/sub020716_02.asp",
+      "method": "GET",
+      "content_type": "",
+      "elapsed_ms": 310,
+      "error": null,
+      "tried": [
+        "HEAD",
+        "GET",
+        "curl"
+      ],
+      "head_status": null,
+      "head_error": "URLError: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)",
+      "curl_fallback": {
+        "curl_used": true,
+        "curl_insecure": true,
+        "curl_status": 200,
+        "curl_error": null,
+        "curl_title": "ü���ü� - ��ũ������ - �̿�ȳ� | ���������ýü���������"
+      },
+      "tls_note": "tls_chain_incomplete_ok_via_curl_insecure",
+      "class": "ok",
+      "redirected": false
+    },
+    "https://www.djsiseol.or.kr/res/www/245": {
+      "status": 200,
+      "final_url": "https://www.djsiseol.or.kr/res/www/245",
+      "method": "GET",
+      "content_type": "",
+      "elapsed_ms": 283,
+      "error": null,
+      "tried": [
+        "HEAD",
+        "GET",
+        "curl"
+      ],
+      "head_status": null,
+      "head_error": "URLError: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)",
+      "curl_fallback": {
+        "curl_used": true,
+        "curl_insecure": true,
+        "curl_status": 200,
+        "curl_error": null,
+        "curl_title": "이용안내 < 파크골프장 < 시설이용 < 시설소개 : 대전시설관리공단"
+      },
+      "tls_note": "tls_chain_incomplete_ok_via_curl_insecure",
+      "class": "ok",
+      "redirected": false
+    },
+    "https://www.dssiseol.or.kr/pages/sisul/page.html?mc=1391": {
+      "status": 200,
+      "final_url": "https://www.dssiseol.or.kr/pages/sisul/page.html?mc=1391",
+      "method": "HEAD",
+      "content_type": "text/html; charset=utf-8",
+      "elapsed_ms": 978,
+      "error": null,
+      "tried": [
+        "HEAD"
+      ],
+      "class": "ok",
+      "redirected": false
+    },
+    "https://www.eshare.go.kr/UserPortal/Upv/UprResrcGym/index.do?rsrc_no=BA10A0016254": {
+      "status": 200,
+      "final_url": "https://www.eshare.go.kr/UserPortal/Upv/UprResrcGym/index.do?rsrc_no=BA10A0016254",
+      "method": "GET",
+      "content_type": "text/html;charset=UTF-8",
+      "elapsed_ms": 491,
+      "error": null,
+      "tried": [
+        "HEAD",
+        "GET"
+      ],
+      "head_status": 405,
+      "head_error": null,
+      "class": "ok",
+      "redirected": false
+    },
+    "https://www.eshare.go.kr/UserPortal/Upv/UprResrcGym/index.do?rsrc_no=EE19J2327014": {
+      "status": 200,
+      "final_url": "https://www.eshare.go.kr/UserPortal/Upv/UprResrcGym/index.do?rsrc_no=EE19J2327014",
+      "method": "GET",
+      "content_type": "text/html;charset=UTF-8",
+      "elapsed_ms": 549,
+      "error": null,
+      "tried": [
+        "HEAD",
+        "GET"
+      ],
+      "head_status": 405,
+      "head_error": null,
+      "class": "ok",
+      "redirected": false
+    },
+    "https://www.eshare.go.kr/UserPortal/Upv/UprResrcGym/index.do?rsrc_no=FI11T0730048": {
+      "status": 200,
+      "final_url": "https://www.eshare.go.kr/UserPortal/Upv/UprResrcGym/index.do?rsrc_no=FI11T0730048",
+      "method": "GET",
+      "content_type": "text/html;charset=UTF-8",
+      "elapsed_ms": 501,
+      "error": null,
+      "tried": [
+        "HEAD",
+        "GET"
+      ],
+      "head_status": 405,
+      "head_error": null,
+      "class": "ok",
+      "redirected": false
+    },
+    "https://www.gimhae.go.kr/yes/05561/05633/05688.web?idx=988&amode=view": {
+      "status": null,
+      "final_url": null,
+      "method": "HEAD",
+      "content_type": "",
+      "elapsed_ms": 15021,
+      "error": "URLError: timed out",
+      "tried": [
+        "HEAD"
+      ],
+      "class": "timeout",
+      "redirected": false
+    },
+    "https://www.gn.go.kr/gaf/contents.do?key=6283": {
+      "status": 200,
+      "final_url": "https://www.gn.go.kr/gaf/contents.do?key=6283",
+      "method": "GET",
+      "content_type": "",
+      "elapsed_ms": 357,
+      "error": null,
+      "tried": [
+        "HEAD",
+        "GET",
+        "curl"
+      ],
+      "head_status": null,
+      "head_error": "URLError: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)",
+      "curl_fallback": {
+        "curl_used": true,
+        "curl_insecure": true,
+        "curl_status": 200,
+        "curl_error": null,
+        "curl_title": "강릉파크골프장 - 체육시설사업소"
+      },
+      "tls_note": "tls_chain_incomplete_ok_via_curl_insecure",
+      "class": "ok",
+      "redirected": false
+    },
+    "https://www.gov.kr/portal/locgovNews/4932821?&pageIndex=391&hideurl=N": {
+      "status": 200,
+      "final_url": "https://www.gov.kr/portal/locgovNews/4932821?&pageIndex=391&hideurl=N",
+      "method": "HEAD",
+      "content_type": "text/html;charset=UTF-8",
+      "elapsed_ms": 445,
+      "error": null,
+      "tried": [
+        "HEAD"
+      ],
+      "class": "ok",
+      "redirected": false
+    },
+    "https://www.gumi.go.kr/life/contents.do?mid=0306000000": {
+      "status": 200,
+      "final_url": "https://www.gumi.go.kr/life/contents.do?mid=0306000000",
+      "method": "GET",
+      "content_type": "text/html;charset=UTF-8",
+      "elapsed_ms": 812,
+      "error": null,
+      "tried": [
+        "HEAD",
+        "GET"
+      ],
+      "head_status": 403,
+      "head_error": null,
+      "class": "ok",
+      "redirected": false
+    },
+    "https://www.gumi.go.kr/reservation/www/viewTnAlsfcU.do?alsfcKey=2023&guid=37ad8bb2-48f4-47cf-8b28-3d0714275794&key=62&rcpp=12&sc1=GOLF": {
+      "status": 200,
+      "final_url": "https://www.gumi.go.kr/reservation/www/viewTnAlsfcU.do?alsfcKey=2023&guid=37ad8bb2-48f4-47cf-8b28-3d0714275794&key=62&rcpp=12&sc1=GOLF",
+      "method": "GET",
+      "content_type": "text/html;charset=utf-8",
+      "elapsed_ms": 811,
+      "error": null,
+      "tried": [
+        "HEAD",
+        "GET"
+      ],
+      "head_status": 403,
+      "head_error": null,
+      "class": "ok",
+      "redirected": false
+    },
+    "https://www.gunsan.go.kr/main/m2567": {
+      "status": 200,
+      "final_url": "https://www.gunsan.go.kr/main/m2567",
+      "method": "HEAD",
+      "content_type": "text/html; charset=utf-8",
+      "elapsed_ms": 1156,
+      "error": null,
+      "tried": [
+        "HEAD"
+      ],
+      "class": "ok",
+      "redirected": false
+    },
+    "https://www.gyeongju.go.kr/reserve/exp_facilities/facility_view.jsp?mem_id=B0000042&item_id=E0000010": {
+      "status": 200,
+      "final_url": "https://www.gyeongju.go.kr/reserve/exp_facilities/facility_view.jsp?mem_id=B0000042&item_id=E0000010",
+      "method": "HEAD",
+      "content_type": "text/html;charset=utf-8",
+      "elapsed_ms": 1170,
+      "error": null,
+      "tried": [
+        "HEAD"
+      ],
+      "class": "ok",
+      "redirected": false
+    },
+    "https://www.gys.or.kr/subpage/index/289": {
+      "status": 200,
+      "final_url": "https://www.gys.or.kr/subpage/index/289",
+      "method": "HEAD",
+      "content_type": "text/html;charset=UTF-8",
+      "elapsed_ms": 580,
+      "error": null,
+      "tried": [
+        "HEAD"
+      ],
+      "class": "ok",
+      "redirected": false
+    },
+    "https://www.hanam.go.kr/cleanh/cleanhBbsNttWebView.do?key=8364&nttNo=3615": {
+      "status": 200,
+      "final_url": "https://www.hanam.go.kr/cleanh/cleanhBbsNttWebView.do?key=8364&nttNo=3615",
+      "method": "HEAD",
+      "content_type": "text/html;charset=utf-8",
+      "elapsed_ms": 1531,
+      "error": null,
+      "tried": [
+        "HEAD"
+      ],
+      "class": "ok",
+      "redirected": false
+    },
+    "https://www.idongjak.or.kr/html/facility/facility01_09_01.php": {
+      "status": 200,
+      "final_url": "https://www.idongjak.or.kr/html/facility/facility01_09_01.php",
+      "method": "HEAD",
+      "content_type": "text/html; charset=utf-8",
+      "elapsed_ms": 595,
+      "error": null,
+      "tried": [
+        "HEAD"
+      ],
+      "class": "ok",
+      "redirected": false
+    },
+    "https://www.iksan.go.kr/board/post/view.do?boardUid=ff80808199dd1d7d0199e15235920a20&codeUids=&menuUid=&page=28&postUid=53b35ce7da26402495c06d33d9464557": {
+      "status": 200,
+      "final_url": "https://www.iksan.go.kr/board/post/view.do?boardUid=ff80808199dd1d7d0199e15235920a20&codeUids=&menuUid=&page=28&postUid=53b35ce7da26402495c06d33d9464557",
+      "method": "GET",
+      "content_type": "text/html; charset=utf-8",
+      "elapsed_ms": 992,
+      "error": null,
+      "tried": [
+        "HEAD",
+        "GET"
+      ],
+      "head_status": 500,
+      "head_error": null,
+      "class": "ok",
+      "redirected": false
+    },
+    "https://www.incheon.go.kr/IC010205/view?curPage=1591&repSeq=DOM_0000000002497015": {
+      "status": null,
+      "final_url": null,
+      "method": "HEAD",
+      "content_type": "",
+      "elapsed_ms": 15171,
+      "error": "URLError: timed out",
+      "tried": [
+        "HEAD"
+      ],
+      "class": "timeout",
+      "redirected": false
+    },
+    "https://www.insiseol.or.kr/life/urban/facility/gongchon_facility.jsp": {
+      "status": 200,
+      "final_url": "https://www.insiseol.or.kr/life/urban/facility/gongchon_facility.jsp",
+      "method": "HEAD",
+      "content_type": "text/html;charset=UTF-8",
+      "elapsed_ms": 448,
+      "error": null,
+      "tried": [
+        "HEAD"
+      ],
+      "class": "ok",
+      "redirected": false
+    },
+    "https://www.insiseol.or.kr/life/urban/facility/gongchon_guide.jsp": {
+      "status": 200,
+      "final_url": "https://www.insiseol.or.kr/life/urban/facility/gongchon_guide.jsp",
+      "method": "HEAD",
+      "content_type": "text/html;charset=UTF-8",
+      "elapsed_ms": 572,
+      "error": null,
+      "tried": [
+        "HEAD"
+      ],
+      "class": "ok",
+      "redirected": false
+    },
+    "https://www.insiseol.or.kr/main/bbs/bbsMsgDetail.do?bcd=faq&msg_seq=1453&pgno=2": {
+      "status": 200,
+      "final_url": "https://www.insiseol.or.kr/main/bbs/bbsMsgDetail.do?bcd=faq&msg_seq=1453&pgno=2",
+      "method": "HEAD",
+      "content_type": "text/html;charset=UTF-8",
+      "elapsed_ms": 580,
+      "error": null,
+      "tried": [
+        "HEAD"
+      ],
+      "class": "ok",
+      "redirected": false
+    },
+    "https://www.insiseol.or.kr/main/bbs/bbsMsgDetail.do?msg_seq=1592&bcd=faq": {
+      "status": 200,
+      "final_url": "https://www.insiseol.or.kr/main/bbs/bbsMsgDetail.do?msg_seq=1592&bcd=faq",
+      "method": "HEAD",
+      "content_type": "text/html;charset=UTF-8",
+      "elapsed_ms": 395,
+      "error": null,
+      "tried": [
+        "HEAD"
+      ],
+      "class": "ok",
+      "redirected": false
+    },
+    "https://www.jinju.go.kr/yeyak/08871/10294/10295.web": {
+      "status": null,
+      "final_url": null,
+      "method": "HEAD",
+      "content_type": "",
+      "elapsed_ms": 15171,
+      "error": "URLError: timed out",
+      "tried": [
+        "HEAD"
+      ],
+      "class": "timeout",
+      "redirected": false
+    },
+    "https://www.kpga7330.com/association/regulations": {
+      "status": 200,
+      "final_url": "https://www.kpga7330.com/association/regulations",
+      "method": "HEAD",
+      "content_type": "text/html; charset=utf-8",
+      "elapsed_ms": 522,
+      "error": null,
+      "tried": [
+        "HEAD"
+      ],
+      "class": "ok",
+      "redirected": false
+    },
+    "https://www.kpga7330.com/park-golf/introduction": {
+      "status": 200,
+      "final_url": "https://www.kpga7330.com/park-golf/introduction",
+      "method": "HEAD",
+      "content_type": "text/html; charset=utf-8",
+      "elapsed_ms": 500,
+      "error": null,
+      "tried": [
+        "HEAD"
+      ],
+      "class": "ok",
+      "redirected": false
+    },
+    "https://www.law.go.kr/LSW/ordinInfoR.do?ordinSeq=2159891": {
+      "status": 200,
+      "final_url": "https://www.law.go.kr/LSW/ordinInfoR.do?ordinSeq=2159891",
+      "method": "GET",
+      "content_type": "text/html;charset=UTF-8",
+      "elapsed_ms": 520,
+      "error": null,
+      "tried": [
+        "HEAD",
+        "GET"
+      ],
+      "head_status": 404,
+      "head_error": null,
+      "class": "ok",
+      "redirected": false
+    },
+    "https://www.naju.go.kr/sports/facilities/nampyeong_golf": {
+      "status": 200,
+      "final_url": "https://www.naju.go.kr/sports/facilities/nampyeong_golf",
+      "method": "HEAD",
+      "content_type": "text/html;charset=utf-8",
+      "elapsed_ms": 1187,
+      "error": null,
+      "tried": [
+        "HEAD"
+      ],
+      "class": "ok",
+      "redirected": false
+    },
+    "https://www.namgu.gwangju.kr/sports/menu.es?mid=a10105000000": {
+      "status": 200,
+      "final_url": "https://www.namgu.gwangju.kr/sports/menu.es?mid=a10105000000",
+      "method": "HEAD",
+      "content_type": "text/html;charset=UTF-8",
+      "elapsed_ms": 543,
+      "error": null,
+      "tried": [
+        "HEAD"
+      ],
+      "class": "ok",
+      "redirected": false
+    },
+    "https://www.paju.go.kr/www/paticipation/paticipation_04/paticipation_04_04/paticipation_04_04_01.jsp": {
+      "status": 200,
+      "final_url": "https://www.paju.go.kr/www/paticipation/paticipation_04/paticipation_04_04/paticipation_04_04_01.jsp",
+      "method": "HEAD",
+      "content_type": "text/html; charset=UTF-8",
+      "elapsed_ms": 436,
+      "error": null,
+      "tried": [
+        "HEAD"
+      ],
+      "class": "ok",
+      "redirected": false
+    },
+    "https://www.paju.go.kr/www/paticipation/paticipation_04/paticipation_04_13/paticipation_04_13_03.jsp": {
+      "status": 200,
+      "final_url": "https://www.paju.go.kr/www/paticipation/paticipation_04/paticipation_04_13/paticipation_04_13_03.jsp",
+      "method": "HEAD",
+      "content_type": "text/html; charset=UTF-8",
+      "elapsed_ms": 559,
+      "error": null,
+      "tried": [
+        "HEAD"
+      ],
+      "class": "ok",
+      "redirected": false
+    },
+    "https://www.phsisul.org/sisul_5/main.do": {
+      "status": 200,
+      "final_url": "https://www.phsisul.org/sisul_5/main.do",
+      "method": "HEAD",
+      "content_type": "text/html;charset=utf-8",
+      "elapsed_ms": 1217,
+      "error": null,
+      "tried": [
+        "HEAD"
+      ],
+      "class": "ok",
+      "redirected": false
+    },
+    "https://www.phsisul.org/sisul_5/sub/info_1.do": {
+      "status": 200,
+      "final_url": "https://www.phsisul.org/sisul_5/sub/info_1.do",
+      "method": "HEAD",
+      "content_type": "text/html;charset=utf-8",
+      "elapsed_ms": 544,
+      "error": null,
+      "tried": [
+        "HEAD"
+      ],
+      "class": "ok",
+      "redirected": false
+    },
+    "https://www.sccouncil.go.kr/kr/bodoBBSview.do?uid=412A051870C76DA860733277A7A4A82A": {
+      "status": null,
+      "final_url": null,
+      "method": "HEAD",
+      "content_type": "",
+      "elapsed_ms": 15399,
+      "error": "URLError: timed out",
+      "tried": [
+        "HEAD"
+      ],
+      "class": "timeout",
+      "redirected": false
+    },
+    "https://www.sejong.go.kr/bbs/R0071/view.do?nttId=B000000128580Bm3mQ3k": {
+      "status": 200,
+      "final_url": "https://www.sejong.go.kr/bbs/R0071/view.do?nttId=B000000128580Bm3mQ3k",
+      "method": "HEAD",
+      "content_type": "text/html;charset=UTF-8",
+      "elapsed_ms": 757,
+      "error": null,
+      "tried": [
+        "HEAD"
+      ],
+      "class": "ok",
+      "redirected": false
+    },
+    "https://www.seoul.go.kr/news/news_report.do?nttNo=464470": {
+      "status": 200,
+      "final_url": "https://www.seoul.go.kr/news/news_report.do?nttNo=464470",
+      "method": "GET",
+      "content_type": "text/html; charset=UTF-8",
+      "elapsed_ms": 770,
+      "error": null,
+      "tried": [
+        "HEAD",
+        "GET"
+      ],
+      "head_status": 405,
+      "head_error": null,
+      "class": "ok",
+      "redirected": false
+    },
+    "https://www.shsi.or.kr/PageLink.do?link=forward%3A%2FPageContent.do&menuNo=030000&subMenuNo=031900&thirdMenuNo=031904": {
+      "status": 200,
+      "final_url": "https://www.shsi.or.kr/PageLink.do?link=forward%3A%2FPageContent.do&menuNo=030000&subMenuNo=031900&thirdMenuNo=031904",
+      "method": "GET",
+      "content_type": "text/html;charset=UTF-8",
+      "elapsed_ms": 991,
+      "error": null,
+      "tried": [
+        "HEAD",
+        "GET"
+      ],
+      "head_status": 401,
+      "head_error": null,
+      "class": "ok",
+      "redirected": false
+    },
+    "https://www.swr.or.kr/cpage/contents/C0202.do?menu_cd=C0202": {
+      "status": 200,
+      "final_url": "https://www.swr.or.kr/cpage/contents/C0202.do?menu_cd=C0202",
+      "method": "HEAD",
+      "content_type": "text/html;charset=utf-8",
+      "elapsed_ms": 1310,
+      "error": null,
+      "tried": [
+        "HEAD"
+      ],
+      "class": "ok",
+      "redirected": false
+    },
+    "https://www.uic.or.kr/ulsanpark/institution/institution07.do": {
+      "status": 200,
+      "final_url": "https://www.uic.or.kr/ulsanpark/institution/institution07.do",
+      "method": "GET",
+      "content_type": "text/html;charset=utf-8",
+      "elapsed_ms": 973,
+      "error": null,
+      "tried": [
+        "HEAD",
+        "GET"
+      ],
+      "head_status": 403,
+      "head_error": null,
+      "class": "ok",
+      "redirected": false
+    },
+    "https://www.yangyang.go.kr/gw/portal/yyc_partinfo_facilities_parkgolf": {
+      "status": 200,
+      "final_url": "https://www.yangyang.go.kr/gw/portal/yyc_partinfo_facilities_parkgolf",
+      "method": "HEAD",
+      "content_type": "text/html;charset=UTF-8",
+      "elapsed_ms": 966,
+      "error": null,
+      "tried": [
+        "HEAD"
+      ],
+      "class": "ok",
+      "redirected": false
+    },
+    "https://www.yp21.go.kr/www/contents.do?key=3879": {
+      "status": 200,
+      "final_url": "https://www.yp21.go.kr/www/contents.do?key=3879",
+      "method": "HEAD",
+      "content_type": "text/html;charset=UTF-8",
+      "elapsed_ms": 991,
+      "error": null,
+      "tried": [
+        "HEAD"
+      ],
+      "class": "ok",
+      "redirected": false
+    },
+    "https://yeyak.gys.or.kr/fmcs/102": {
+      "status": 200,
+      "final_url": "https://yeyak.gys.or.kr/fmcs/102",
+      "method": "GET",
+      "content_type": "",
+      "elapsed_ms": 556,
+      "error": null,
+      "tried": [
+        "HEAD",
+        "GET",
+        "curl"
+      ],
+      "head_status": null,
+      "head_error": "URLError: [SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1011)",
+      "curl_fallback": {
+        "curl_used": true,
+        "curl_insecure": false,
+        "curl_status": 200,
+        "curl_error": null,
+        "curl_title": "파크골프장(일일이용 목록) < 파크골프장 : 고양도시관리공사 통합예약"
+      },
+      "tls_note": "tls_urllib_failed_ok_via_curl",
+      "class": "ok",
+      "redirected": false
+    },
+    "https://yeyak.miryang.go.kr/yeyak/00001/00044/00253.web": {
+      "status": 200,
+      "final_url": "https://yeyak.miryang.go.kr/yeyak/00001/00044/00253.web",
+      "method": "GET",
+      "content_type": "text/html;charset=UTF-8",
+      "elapsed_ms": 713,
+      "error": null,
+      "tried": [
+        "HEAD",
+        "GET"
+      ],
+      "head_status": 403,
+      "head_error": null,
+      "class": "ok",
+      "redirected": false
+    },
+    "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?locale=ko&rsv_svc_id=S220325100057463252": {
+      "status": 200,
+      "final_url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?locale=ko&rsv_svc_id=S220325100057463252",
+      "method": "HEAD",
+      "content_type": "text/html;charset=utf-8",
+      "elapsed_ms": 523,
+      "error": null,
+      "tried": [
+        "HEAD"
+      ],
+      "class": "ok",
+      "redirected": false
+    },
+    "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S230131090246367142": {
+      "status": 200,
+      "final_url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S230131090246367142",
+      "method": "HEAD",
+      "content_type": "text/html;charset=utf-8",
+      "elapsed_ms": 547,
+      "error": null,
+      "tried": [
+        "HEAD"
+      ],
+      "class": "ok",
+      "redirected": false
+    },
+    "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S260223184514211551": {
+      "status": 200,
+      "final_url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S260223184514211551",
+      "method": "HEAD",
+      "content_type": "text/html;charset=utf-8",
+      "elapsed_ms": 576,
+      "error": null,
+      "tried": [
+        "HEAD"
+      ],
+      "class": "ok",
+      "redirected": false
+    },
+    "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S260815155248476662": {
+      "status": 200,
+      "final_url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S260815155248476662",
+      "method": "HEAD",
+      "content_type": "text/html;charset=utf-8",
+      "elapsed_ms": 608,
+      "error": null,
+      "tried": [
+        "HEAD"
+      ],
+      "class": "ok",
+      "redirected": false
+    }
+  },
+  "summary": {
+    "total_external_urls": 84,
+    "checked": 84,
+    "remaining": 0,
+    "by_class_counts": {
+      "ok": 74,
+      "timeout": 10
+    },
+    "by_class_urls": {
+      "timeout": [
+        "http://www.gimhae.go.kr/yes/05561/05633/05688.web?testYn=N&fcd=L002&idx=988&amode=view&yyyy=2026&mm=05",
+        "https://parkgolf.cauc.or.kr/reservation/capg/parkGolf",
+        "https://psf.kr/community/notice.htm?act=download&category=13&no=1&seq=471",
+        "https://www.busan.go.kr/parkgolf/parkgolf01",
+        "https://www.busan.go.kr/parkgolf/parkgolf02",
+        "https://www.busan.go.kr/parkgolf/parkgolf03",
+        "https://www.gimhae.go.kr/yes/05561/05633/05688.web?idx=988&amode=view",
+        "https://www.incheon.go.kr/IC010205/view?curPage=1591&repSeq=DOM_0000000002497015",
+        "https://www.jinju.go.kr/yeyak/08871/10294/10295.web",
+        "https://www.sccouncil.go.kr/kr/bodoBBSview.do?uid=412A051870C76DA860733277A7A4A82A"
+      ]
+    },
+    "unique_hosts": 62,
+    "http_links": [
+      {
+        "page": "course/gyeongnam/gyeongnam-gimhae-hallim-sulmoe-parkgolf/index.html",
+        "attr": "href",
+        "url": "http://www.gimhae.go.kr/yes/05561/05633/05688.web?testYn=N&fcd=L002&idx=988&amode=view&yyyy=2026&mm=05"
+      }
+    ],
+    "mixed_content_candidates": [],
+    "asset_external_urls": []
+  }
+}

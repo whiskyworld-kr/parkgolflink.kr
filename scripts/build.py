@@ -57,7 +57,14 @@ FEE_LABELS = {"무료", "유료", "미확인"}
 SUMMARY_KEYS = ("reservation", "nonresident", "fee", "size")
 
 ROBOTS_META = '<meta name="robots" content="index,follow">'
+ROBOTS_NOINDEX_META = '<meta name="robots" content="noindex,nofollow">'
 NOINDEX_META = '<meta name="robots" content="noindex'
+# SNS(KakaoTalk·X 등) 공유 카드 기본 이미지 — assets/og-default.png (1200×630)
+OG_IMAGE_PATH = "/assets/og-default.png"
+OG_IMAGE_URL = SITE_ORIGIN + OG_IMAGE_PATH
+OG_IMAGE_WIDTH, OG_IMAGE_HEIGHT = 1200, 630
+OG_IMAGE_ALT = "파크골프링크 — 전국 파크골프장 예약·관외 이용·이용료·홀 수 안내"
+OG_REQUIRED = ("og:title", "og:description", "og:image", "og:type", "og:url")
 ROBOTS_TXT = "User-agent: *\nAllow: /\nSitemap: https://parkgolflink.kr/sitemap.xml\n"
 SLUG_RE = re.compile(r"^[a-z0-9][a-z0-9-]*$")
 DATE_RE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
@@ -838,17 +845,23 @@ class Builder:
     def __init__(self):
         self.written: list[str] = []
         self.sitemap_paths: list[str] = []
+        self.extra_pages: list[str] = []
 
     def write_page(self, path: str, *, title: str, description: str, content: str,
-                   active: str = "", back_parent: str | None = "/", extra_scripts: str = "") -> None:
+                   active: str = "", back_parent: str | None = "/", extra_scripts: str = "",
+                   og_type: str = "website") -> None:
         segs = [s for s in path.split("/") if s]
         depth = len(segs) if path.endswith("/") else max(len(segs) - 1, 0)
         root = "../" * depth
         doc = render(
             "base.html",
+            ROBOTS_CONTENT="index,follow",
             TITLE=e(title),
             DESCRIPTION=e(description),
             CANONICAL=e(SITE_ORIGIN + path),
+            OG_TYPE=e(og_type),
+            OG_IMAGE=e(OG_IMAGE_URL),
+            OG_IMAGE_ALT=e(OG_IMAGE_ALT),
             ROOT=root,
             HEADER=header_html(active, back_parent),
             CONTENT=content,
@@ -865,6 +878,30 @@ class Builder:
         out.write_text(doc, encoding="utf-8")
         self.written.append(path)
         self.sitemap_paths.append(path)
+
+    def write_404(self, *, title: str, description: str, content: str) -> None:
+        """루트 404.html — GitHub Pages 가 없는 경로에 대해 그대로 내보내는 페이지.
+        사이트 어느 깊이의 없는 주소에서도 에셋·링크가 열리도록 ROOT="/" 절대 경로를 쓴다.
+        sitemap.xml 에 넣지 않고, 이 페이지만 noindex,nofollow 로 둔다."""
+        doc = render(
+            "base.html",
+            ROBOTS_CONTENT="noindex,nofollow",
+            TITLE=e(title),
+            DESCRIPTION=e(description),
+            CANONICAL=e(SITE_ORIGIN + "/404.html"),
+            OG_TYPE="website",
+            OG_IMAGE=e(OG_IMAGE_URL),
+            OG_IMAGE_ALT=e(OG_IMAGE_ALT),
+            ROOT="/",
+            HEADER=header_html("", "/"),
+            CONTENT=content,
+            FOOTER=render("partials/footer.html"),
+            EXTRA_SCRIPTS="",
+        )
+        assert ROBOTS_NOINDEX_META in doc, "404.html 에 noindex,nofollow 메타가 없습니다"
+        assert ROBOTS_META not in doc, "404.html 에 index,follow 메타가 들어 있으면 안 됩니다"
+        (DIST / "404.html").write_text(doc, encoding="utf-8")
+        self.extra_pages = ["404.html"]
 
 
 def scan_forbidden(base: Path) -> list[tuple[str, int]]:
@@ -1151,6 +1188,7 @@ def build() -> dict:
                 RELATED=related_html,
                 PAGER=pager,
             ),
+            og_type="article",
         )
         counts["guide15"] += 1
 
@@ -1199,6 +1237,7 @@ def build() -> dict:
                 SOURCE_SLOT=source_slot_html(course_source_rows),
                 RELATED_GUIDES=course_guides_html(c, guide_by_slug),
             ),
+            og_type="article",
         )
         counts["course"] += 1
 
@@ -1249,6 +1288,13 @@ def build() -> dict:
         )
         counts["theme4"] += 1
 
+    # ── 404.html (사이트맵 제외 · 이 페이지만 noindex,nofollow) ──
+    b.write_404(
+        title="페이지를 찾을 수 없습니다 — 파크골프링크",
+        description="찾으시는 페이지가 없거나 주소가 바뀌었습니다. 홈으로 가기와 구장 찾기 버튼으로 이동해 주세요.",
+        content=render("pages/404.html"),
+    )
+
     # ── GitHub Pages 설정 파일: CNAME / .nojekyll / robots.txt / sitemap.xml ──
     (DIST / "CNAME").write_text(SITE_DOMAIN + "\n", encoding="utf-8")
     (DIST / ".nojekyll").write_text("", encoding="utf-8")
@@ -1272,21 +1318,59 @@ def build() -> dict:
     if leak_hits:
         raise BuildError(f"NEED_REVIEW/UNVERIFIED 레코드가 출력물에 누수됐습니다: {leak_hits[:10]}")
 
-    html_files = sorted(f for f in DIST.rglob("*.html") if not f.name.startswith("google"))
+    html_files = sorted(
+        f for f in DIST.rglob("*.html")
+        if not f.name.startswith("google") and f.name != "404.html"
+    )
     missing_index = []
     noindex_left = []
+    missing_og = []
+    og_counts = {key: 0 for key in OG_REQUIRED}
     for p in html_files:
         text = p.read_text(encoding="utf-8")
         if ROBOTS_META not in text:
             missing_index.append(str(p.relative_to(DIST)))
         if NOINDEX_META in text:
             noindex_left.append(str(p.relative_to(DIST)))
+        for key in OG_REQUIRED:
+            if f'property="{key}"' in text:
+                og_counts[key] += 1
+            else:
+                missing_og.append(f"{p.relative_to(DIST)}:{key}")
     if missing_index:
         raise BuildError(f"index,follow 메타가 없는 HTML: {missing_index}")
     if noindex_left:
         raise BuildError(f"noindex 메타가 남은 HTML: {noindex_left}")
+    if missing_og:
+        raise BuildError(f"OG 메타가 빠진 HTML: {missing_og[:10]}")
     if (DIST / "robots.txt").read_text(encoding="utf-8") != ROBOTS_TXT:
         raise BuildError("dist/robots.txt 가 공개 색인 설정과 다릅니다")
+
+    # ── 404.html 검사: 존재 · noindex,nofollow · sitemap 제외 · 버튼 2개 ──
+    page_404 = DIST / "404.html"
+    if not page_404.exists():
+        raise BuildError("dist/404.html 이 없습니다")
+    t404 = page_404.read_text(encoding="utf-8")
+    if ROBOTS_NOINDEX_META not in t404 or ROBOTS_META in t404:
+        raise BuildError("404.html 의 robots 메타가 noindex,nofollow 가 아닙니다")
+    if "/404.html" in (DIST / "sitemap.xml").read_text(encoding="utf-8"):
+        raise BuildError("404.html 이 sitemap.xml 에 들어 있습니다")
+    if 'href="/"' not in t404 or 'href="/region/"' not in t404:
+        raise BuildError("404.html 에 홈/구장 찾기 버튼 링크가 없습니다")
+    if f'property="og:image" content="{e(OG_IMAGE_URL)}"' not in t404:
+        raise BuildError("404.html 에 og:image 가 없습니다")
+
+    # ── og-default.png 검사: 존재 · PNG 서명 · 1200×630 ──
+    og_png = DIST / "assets" / "og-default.png"
+    if not og_png.exists():
+        raise BuildError("dist/assets/og-default.png 이 없습니다")
+    head = og_png.read_bytes()[:24]
+    if head[:8] != b"\x89PNG\r\n\x1a\n":
+        raise BuildError("og-default.png 가 PNG 가 아닙니다")
+    png_w = int.from_bytes(head[16:20], "big")
+    png_h = int.from_bytes(head[20:24], "big")
+    if (png_w, png_h) != (OG_IMAGE_WIDTH, OG_IMAGE_HEIGHT):
+        raise BuildError(f"og-default.png 크기가 {png_w}x{png_h} 입니다 (1200x630 이어야 함)")
 
     forbidden_dist = scan_forbidden(DIST)
     if forbidden_dist:
@@ -1330,6 +1414,21 @@ def build() -> dict:
         "index_meta_missing": len(missing_index),
         "forbidden_word_hits_dist": len(forbidden_dist),
         "forbidden_word_hits_project": len(forbidden_all),
+        "og": {
+            "required": list(OG_REQUIRED),
+            "pages_with_all_og": sum(1 for _ in html_files) - len({x.split(":")[0] for x in missing_og}),
+            "counts": og_counts,
+            "og_image": OG_IMAGE_PATH,
+            "og_image_url": OG_IMAGE_URL,
+            "og_image_size": [png_w, png_h],
+            "og_image_bytes": og_png.stat().st_size,
+        },
+        "page_404": {
+            "path": "404.html",
+            "robots_meta": "noindex,nofollow",
+            "in_sitemap": False,
+            "buttons": ["홈으로 가기 -> /", "구장 찾기 -> /region/"],
+        },
         "notice_banners": len([c for c in verified if c.get("notice_banner")]),
         "notice_banner_slugs": [c["slug"] for c in verified if c.get("notice_banner")],
         "discount_badges": len([c for c in verified if c.get("discount_badge")]),
@@ -1363,6 +1462,8 @@ def build() -> dict:
     print(f"html files: {len(html_files)} / sitemap urls: {len(b.sitemap_paths)}")
     print("robots.txt: Allow: / + Sitemap: https://parkgolflink.kr/sitemap.xml")
     print(f"index,follow meta on all html: {len(html_files) - len(missing_index)}/{len(html_files)} (missing {len(missing_index)}, noindex left {len(noindex_left)})")
+    print(f"og tags on all html: {og_counts['og:title']}/{len(html_files)} (og:title/og:description/og:image/og:type/og:url), og:image {OG_IMAGE_PATH} {png_w}x{png_h}")
+    print("404.html: present, robots noindex,nofollow, not in sitemap (extra page, html count 93 unchanged)")
     print(f"forbidden word hits: dist={len(forbidden_dist)} project={len(forbidden_all)}")
     print(f"notice banners: {report['notice_banners']} / discount badges: {report['discount_badges']}")
     print(f"guides verified: {report['guides_verified']}/{len(guides)}")

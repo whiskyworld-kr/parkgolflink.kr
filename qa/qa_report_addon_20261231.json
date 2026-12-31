@@ -1,0 +1,1731 @@
+{
+  "task": "PG-H4-ADDON-20261231",
+  "checked_at": "2026-12-31T11:03:04Z",
+  "sitemap_urls": 93,
+  "viewports": [
+    {
+      "name": "m360",
+      "width": 360,
+      "height": 780
+    },
+    {
+      "name": "pc1280",
+      "width": 1280,
+      "height": 800
+    }
+  ],
+  "per_viewport": {
+    "m360": {
+      "pages": 93,
+      "console_errors": 0,
+      "page_errors": 0,
+      "http_ge_400": 0,
+      "request_failed": 0,
+      "broken_images": 0,
+      "missing_alt": 0,
+      "img_total": 0,
+      "mixed_content_http_resources": 0,
+      "http_anchor_pages": {
+        "/course/gyeongnam/gyeongnam-gimhae-hallim-sulmoe-parkgolf/": [
+          "http://www.gimhae.go.kr/yes/05561/05633/05688.web?testYn=N&fcd=L002&idx=988&amode=view&yyyy=2026&mm=05"
+        ]
+      },
+      "http_anchor_total": 1,
+      "og_missing": 0,
+      "og_mismatch": 0,
+      "robots_violations": 0,
+      "forbidden_hits": 0,
+      "overflow_pages": 0,
+      "max_overflow_px": 0,
+      "h1_not_visible": 0,
+      "min_body_font_px": 17,
+      "pages_detail": {
+        "/": {
+          "http": 200,
+          "imgs": 0,
+          "og_title": "파크골프링크 — 지역별 파크골프장 4칸 요약",
+          "og_type": "website",
+          "og_image": "https://parkgolflink.kr/assets/og-default.png",
+          "og_url": "https://parkgolflink.kr/"
+        },
+        "/about.html": {
+          "http": 200,
+          "imgs": 0,
+          "og_title": "소개 — 파크골프링크",
+          "og_type": "website",
+          "og_image": "https://parkgolflink.kr/assets/og-default.png",
+          "og_url": "https://parkgolflink.kr/about.html"
+        },
+        "/contact.html": {
+          "http": 200,
+          "imgs": 0,
+          "og_title": "문의하기 — 파크골프링크",
+          "og_type": "website",
+          "og_image": "https://parkgolflink.kr/assets/og-default.png",
+          "og_url": "https://parkgolflink.kr/contact.html"
+        },
+        "/privacy.html": {
+          "http": 200,
+          "imgs": 0,
+          "og_title": "개인정보처리방침 — 파크골프링크",
+          "og_type": "website",
+          "og_image": "https://parkgolflink.kr/assets/og-default.png",
+          "og_url": "https://parkgolflink.kr/privacy.html"
+        },
+        "/terms.html": {
+          "http": 200,
+          "imgs": 0,
+          "og_title": "이용약관·운영기준 — 파크골프링크",
+          "og_type": "website",
+          "og_image": "https://parkgolflink.kr/assets/og-default.png",
+          "og_url": "https://parkgolflink.kr/terms.html"
+        },
+        "/region/": {
+          "http": 200,
+          "imgs": 0,
+          "og_title": "지역별 파크골프장 — 전국 17개 시·도 | 파크골프링크",
+          "og_type": "website",
+          "og_image": "https://parkgolflink.kr/assets/og-default.png",
+          "og_url": "https://parkgolflink.kr/region/"
+        },
+        "/region/seoul/": {
+          "http": 200,
+          "imgs": 0,
+          "og_title": "서울특별시 파크골프장 — 지역별 구장 정보 | 파크골프링크",
+          "og_type": "website",
+          "og_image": "https://parkgolflink.kr/assets/og-default.png",
+          "og_url": "https://parkgolflink.kr/region/seoul/"
+        },
+        "/region/gyeonggi/": {
+          "http": 200,
+          "imgs": 0,
+          "og_title": "경기도 파크골프장 — 지역별 구장 정보 | 파크골프링크",
+          "og_type": "website",
+          "og_image": "https://parkgolflink.kr/assets/og-default.png",
+          "og_url": "https://parkgolflink.kr/region/gyeonggi/"
+        },
+        "/region/incheon/": {
+          "http": 200,
+          "imgs": 0,
+          "og_title": "인천광역시 파크골프장 — 지역별 구장 정보 | 파크골프링크",
+          "og_type": "website",
+          "og_image": "https://parkgolflink.kr/assets/og-default.png",
+          "og_url": "https://parkgolflink.kr/region/incheon/"
+        },
+        "/region/gangwon/": {
+          "http": 200,
+          "imgs": 0,
+          "og_title": "강원특별자치도 파크골프장 — 지역별 구장 정보 | 파크골프링크",
+          "og_type": "website",
+          "og_image": "https://parkgolflink.kr/assets/og-default.png",
+          "og_url": "https://parkgolflink.kr/region/gangwon/"
+        },
+        "/region/chungbuk/": {
+          "http": 200,
+          "imgs": 0,
+          "og_title": "충청북도 파크골프장 — 지역별 구장 정보 | 파크골프링크",
+          "og_type": "website",
+          "og_image": "https://parkgolflink.kr/assets/og-default.png",
+          "og_url": "https://parkgolflink.kr/region/chungbuk/"
+        },
+        "/region/chungnam/": {
+          "http": 200,
+          "imgs": 0,
+          "og_title": "충청남도 파크골프장 — 지역별 구장 정보 | 파크골프링크",
+          "og_type": "website",
+          "og_image": "https://parkgolflink.kr/assets/og-default.png",
+          "og_url": "https://parkgolflink.kr/region/chungnam/"
+        },
+        "/region/daejeon/": {
+          "http": 200,
+          "imgs": 0,
+          "og_title": "대전광역시 파크골프장 — 지역별 구장 정보 | 파크골프링크",
+          "og_type": "website",
+          "og_image": "https://parkgolflink.kr/assets/og-default.png",
+          "og_url": "https://parkgolflink.kr/region/daejeon/"
+        },
+        "/region/sejong/": {
+          "http": 200,
+          "imgs": 0,
+          "og_title": "세종특별자치시 파크골프장 — 지역별 구장 정보 | 파크골프링크",
+          "og_type": "website",
+          "og_image": "https://parkgolflink.kr/assets/og-default.png",
+          "og_url": "https://parkgolflink.kr/region/sejong/"
+        },
+        "/region/jeonbuk/": {
+          "http": 200,
+          "imgs": 0,
+          "og_title": "전북특별자치도 파크골프장 — 지역별 구장 정보 | 파크골프링크",
+          "og_type": "website",
+          "og_image": "https://parkgolflink.kr/assets/og-default.png",
+          "og_url": "https://parkgolflink.kr/region/jeonbuk/"
+        },
+        "/region/jeonnam/": {
+          "http": 200,
+          "imgs": 0,
+          "og_title": "전라남도 파크골프장 — 지역별 구장 정보 | 파크골프링크",
+          "og_type": "website",
+          "og_image": "https://parkgolflink.kr/assets/og-default.png",
+          "og_url": "https://parkgolflink.kr/region/jeonnam/"
+        },
+        "/region/gwangju/": {
+          "http": 200,
+          "imgs": 0,
+          "og_title": "광주광역시 파크골프장 — 지역별 구장 정보 | 파크골프링크",
+          "og_type": "website",
+          "og_image": "https://parkgolflink.kr/assets/og-default.png",
+          "og_url": "https://parkgolflink.kr/region/gwangju/"
+        },
+        "/region/gyeongbuk/": {
+          "http": 200,
+          "imgs": 0,
+          "og_title": "경상북도 파크골프장 — 지역별 구장 정보 | 파크골프링크",
+          "og_type": "website",
+          "og_image": "https://parkgolflink.kr/assets/og-default.png",
+          "og_url": "https://parkgolflink.kr/region/gyeongbuk/"
+        },
+        "/region/gyeongnam/": {
+          "http": 200,
+          "imgs": 0,
+          "og_title": "경상남도 파크골프장 — 지역별 구장 정보 | 파크골프링크",
+          "og_type": "website",
+          "og_image": "https://parkgolflink.kr/assets/og-default.png",
+          "og_url": "https://parkgolflink.kr/region/gyeongnam/"
+        },
+        "/region/daegu/": {
+          "http": 200,
+          "imgs": 0,
+          "og_title": "대구광역시 파크골프장 — 지역별 구장 정보 | 파크골프링크",
+          "og_type": "website",
+          "og_image": "https://parkgolflink.kr/assets/og-default.png",
+          "og_url": "https://parkgolflink.kr/region/daegu/"
+        },
+        "/region/busan/": {
+          "http": 200,
+          "imgs": 0,
+          "og_title": "부산광역시 파크골프장 — 지역별 구장 정보 | 파크골프링크",
+          "og_type": "website",
+          "og_image": "https://parkgolflink.kr/assets/og-default.png",
+          "og_url": "https://parkgolflink.kr/region/busan/"
+        },
+        "/region/ulsan/": {
+          "http": 200,
+          "imgs": 0,
+          "og_title": "울산광역시 파크골프장 — 지역별 구장 정보 | 파크골프링크",
+          "og_type": "website",
+          "og_image": "https://parkgolflink.kr/assets/og-default.png",
+          "og_url": "https://parkgolflink.kr/region/ulsan/"
+        },
+        "/region/jeju/": {
+          "http": 200,
+          "imgs": 0,
+          "og_title": "제주특별자치도 파크골프장 — 지역별 구장 정보 | 파크골프링크",
+          "og_type": "website",
+          "og_image": "https://parkgolflink.kr/assets/og-default.png",
+          "og_url": "https://parkgolflink.kr/region/jeju/"
+        },
+        "/guide/": {
+          "http": 200,
+          "imgs": 0,
+          "og_title": "파크골프 이용 가이드 15편 | 파크골프링크",
+          "og_type": "website",
+          "og_image": "https://parkgolflink.kr/assets/og-default.png",
+          "og_url": "https://parkgolflink.kr/guide/"
+        },
+        "/guide/what-is-parkgolf/": {
+          "http": 200,
+          "imgs": 0,
+          "og_title": "파크골프란? 일반 골프와 다른 점 한눈에 정리 — 파크골프 가이드 | 파크골프링크",
+          "og_type": "article",
+          "og_image": "https://parkgolflink.kr/assets/og-default.png",
+          "og_url": "https://parkgolflink.kr/guide/what-is-parkgolf/"
+        },
+        "/guide/beginner-essentials/": {
+          "http": 200,
+          "imgs": 0,
+          "og_title": "파크골프 초보 준비물 총정리 (필수·선택 구분) — 파크골프 가이드 | 파크골프링크",
+          "og_type": "article",
+          "og_image": "https://parkgolflink.kr/assets/og-default.png",
+          "og_url": "https://parkgolflink.kr/guide/beginner-essentials/"
+        },
+        "/guide/how-to-choose-club/": {
+          "http": 200,
+          "imgs": 0,
+          "og_title": "파크골프채 고르는 법: 길이·무게·가격대별 기준 — 파크골프 가이드 | 파크골프링크",
+          "og_type": "article",
+          "og_image": "https://parkgolflink.kr/assets/og-default.png",
+          "og_url": "https://parkgolflink.kr/guide/how-to-choose-club/"
+        },
+        "/guide/ball-glove-shoes/": {
+          "http": 200,
+          "imgs": 0,
+          "og_title": "파크골프 공·장갑·신발 선택 기준과 주의사항 — 파크골프 가이드 | 파크골프링크",
+          "og_type": "article",
+          "og_image": "https://parkgolflink.kr/assets/og-default.png",
+          "og_url": "https://parkgolflink.kr/guide/ball-glove-shoes/"
+        },
+        "/guide/basic-rules/": {
+          "http": 200,
+          "imgs": 0,
+          "og_title": "파크골프 기본 규칙 쉽게 이해하기 (초보 필수) — 파크골프 가이드 | 파크골프링크",
+          "og_type": "article",
+          "og_image": "https://parkgolflink.kr/assets/og-default.png",
+          "og_url": "https://parkgolflink.kr/guide/basic-rules/"
+        },
+        "/guide/score-calculation/": {
+          "http": 200,
+          "imgs": 0,
+          "og_title": "파크골프 점수 계산법과 스코어카드 보는 법 — 파크골프 가이드 | 파크골프링크",
+          "og_type": "article",
+          "og_image": "https://parkgolflink.kr/assets/og-default.png",
+          "og_url": "https://parkgolflink.kr/guide/score-calculation/"
+        },
+        "/guide/reservation-methods/": {
+          "http": 200,
+          "imgs": 0,
+          "og_title": "파크골프장 예약 방법 4가지 총정리 (선착순·온라인) — 파크골프 가이드 | 파크골프링크",
+          "og_type": "article",
+          "og_image": "https://parkgolflink.kr/assets/og-default.png",
+          "og_url": "https://parkgolflink.kr/guide/reservation-methods/"
+        },
+        "/guide/find-free-courses/": {
+          "http": 200,
+          "imgs": 0,
+          "og_title": "무료 파크골프장 찾는 법과 이용 시 확인 사항 — 파크골프 가이드 | 파크골프링크",
+          "og_type": "article",
+          "og_image": "https://parkgolflink.kr/assets/og-default.png",
+          "og_url": "https://parkgolflink.kr/guide/find-free-courses/"
+        },
+        "/guide/out-of-town-guide/": {
+          "http": 200,
+          "imgs": 0,
+          "og_title": "파크골프장 관외(타지역) 이용 가능 기준과 주의점 — 파크골프 가이드 | 파크골프링크",
+          "og_type": "article",
+          "og_image": "https://parkgolflink.kr/assets/og-default.png",
+          "og_url": "https://parkgolflink.kr/guide/out-of-town-guide/"
+        },
+        "/guide/join-club/": {
+          "http": 200,
+          "imgs": 0,
+          "og_title": "파크골프 동호회 가입 방법과 초보 첫 방문 팁 — 파크골프 가이드 | 파크골프링크",
+          "og_type": "article",
+          "og_image": "https://parkgolflink.kr/assets/og-default.png",
+          "og_url": "https://parkgolflink.kr/guide/join-club/"
+        },
+        "/guide/tournament-guide/": {
+          "http": 200,
+          "imgs": 0,
+          "og_title": "파크골프 대회 참가 방법·자격·준비 절차 — 파크골프 가이드 | 파크골프링크",
+          "og_type": "article",
+          "og_image": "https://parkgolflink.kr/assets/og-default.png",
+          "og_url": "https://parkgolflink.kr/guide/tournament-guide/"
+        },
+        "/guide/winter-closure/": {
+          "http": 200,
+          "imgs": 0,
+          "og_title": "겨울철 파크골프장 휴장 기간과 잔디 보호 안내 — 파크골프 가이드 | 파크골프링크",
+          "og_type": "article",
+          "og_image": "https://parkgolflink.kr/assets/og-default.png",
+          "og_url": "https://parkgolflink.kr/guide/winter-closure/"
+        },
+        "/guide/screen-parkgolf/": {
+          "http": 200,
+          "imgs": 0,
+          "og_title": "스크린 파크골프란? 일반 구장과 비용·규칙 차이 — 파크골프 가이드 | 파크골프링크",
+          "og_type": "article",
+          "og_image": "https://parkgolflink.kr/assets/og-default.png",
+          "og_url": "https://parkgolflink.kr/guide/screen-parkgolf/"
+        },
+        "/guide/etiquette-manner/": {
+          "http": 200,
+          "imgs": 0,
+          "og_title": "파크골프 매너 10가지: 처음 가도 눈치 안 보는 법 — 파크골프 가이드 | 파크골프링크",
+          "og_type": "article",
+          "og_image": "https://parkgolflink.kr/assets/og-default.png",
+          "og_url": "https://parkgolflink.kr/guide/etiquette-manner/"
+        },
+        "/guide/faq/": {
+          "http": 200,
+          "imgs": 0,
+          "og_title": "파크골프 자주 묻는 질문 (예약·할인·준비물·규칙) — 파크골프 가이드 | 파크골프링크",
+          "og_type": "article",
+          "og_image": "https://parkgolflink.kr/assets/og-default.png",
+          "og_url": "https://parkgolflink.kr/guide/faq/"
+        },
+        "/course/seoul/seoul-worldcup-park-parkgolf/": {
+          "http": 200,
+          "imgs": 0,
+          "og_title": "월드컵공원 파크골프장 — 예약·이용료·홀 수 4칸 요약 | 파크골프링크",
+          "og_type": "article",
+          "og_image": "https://parkgolflink.kr/assets/og-default.png",
+          "og_url": "https://parkgolflink.kr/course/seoul/seoul-worldcup-park-parkgolf/"
+        },
+        "/course/seoul/seoul-jamsil-parkgolf/": {
+          "http": 200,
+          "imgs": 0,
+          "og_title": "잠실파크골프장 — 예약·이용료·홀 수 4칸 요약 | 파크골프링크",
+          "og_type": "article",
+          "og_image": "https://parkgolflink.kr/assets/og-default.png",
+          "og_url": "https://parkgolflink.kr/course/seoul/seoul-jamsil-parkgolf/"
+        },
+        "/course/incheon/incheon-songdo-parkgolf/": {
+          "http": 200,
+          "imgs": 0,
+          "og_title": "송도파크골프장 — 예약·이용료·홀 수 4칸 요약 | 파크골프링크",
+          "og_type": "article",
+          "og_image": "https://parkgolflink.kr/assets/og-default.png",
+          "og_url": "https://parkgolflink.kr/course/incheon/incheon-songdo-parkgolf/"
+        },
+        "/course/busan/busan-daejeo-ecopark-parkgolf/": {
+          "http": 200,
+          "imgs": 0,
+          "og_title": "대저생태공원 파크골프장 — 예약·이용료·홀 수 4칸 요약 | 파크골프링크",
+          "og_type": "article",
+          "og_image": "https://parkgolflink.kr/assets/og-default.png",
+          "og_url": "https://parkgolflink.kr/course/busan/busan-daejeo-ecopark-parkgolf/"
+        },
+        "/course/busan/busan-hwamyeong-ecopark-parkgolf/": {
+          "http": 200,
+          "imgs": 0,
+          "og_title": "화명생태공원 파크골프장 — 예약·이용료·홀 수 4칸 요약 | 파크골프링크",
+          "og_type": "article",
+          "og_image": "https://parkgolflink.kr/assets/og-default.png",
+          "og_url": "https://parkgolflink.kr/course/busan/busan-hwamyeong-ecopark-parkgolf/"
+        },
+        "/course/busan/busan-samrak-ecopark-parkgolf/": {
+          "http": 200,
+          "imgs": 0,
+          "og_title": "삼락생태공원 파크골프장 — 예약·이용료·홀 수 4칸 요약 | 파크골프링크",
+          "og_type": "article",
+          "og_image": "https://parkgolflink.kr/assets/og-default.png",
+          "og_url": "https://parkgolflink.kr/course/busan/busan-samrak-ecopark-parkgolf/"
+        },
+        "/course/gwangju/gwangju-seungchon-parkgolf/": {
+          "http": 200,
+          "imgs": 0,
+          "og_title": "승촌파크골프장 — 예약·이용료·홀 수 4칸 요약 | 파크골프링크",
+          "og_type": "article",
+          "og_image": "https://parkgolflink.kr/assets/og-default.png",
+          "og_url": "https://parkgolflink.kr/course/gwangju/gwangju-seungchon-parkgolf/"
+        },
+        "/course/daejeon/daejeon-gapcheon-1-parkgolf/": {
+          "http": 200,
+          "imgs": 0,
+          "og_title": "갑천 파크골프장 1구장 — 예약·이용료·홀 수 4칸 요약 | 파크골프링크",
+          "og_type": "article",
+          "og_image": "https://parkgolflink.kr/assets/og-default.png",
+          "og_url": "https://parkgolflink.kr/course/daejeon/daejeon-gapcheon-1-parkgolf/"
+        },
+        "/course/daejeon/daejeon-gapcheon-2-parkgolf/": {
+          "http": 200,
+          "imgs": 0,
+          "og_title": "갑천 파크골프장 2구장 — 예약·이용료·홀 수 4칸 요약 | 파크골프링크",
+          "og_type": "article",
+          "og_image": "https://parkgolflink.kr/assets/og-default.png",
+          "og_url": "https://parkgolflink.kr/course/daejeon/daejeon-gapcheon-2-parkgolf/"
+        },
+        "/course/sejong/sejong-geumgang-parkgolf/": {
+          "http": 200,
+          "imgs": 0,
+          "og_title": "금강파크골프장 — 예약·이용료·홀 수 4칸 요약 | 파크골프링크",
+          "og_type": "article",
+          "og_image": "https://parkgolflink.kr/assets/og-default.png",
+          "og_url": "https://parkgolflink.kr/course/sejong/sejong-geumgang-parkgolf/"
+        },
+        "/course/gangwon/gangwon-chuncheon-seomyeon-parkgolf/": {
+          "http": 200,
+          "imgs": 0,
+          "og_title": "서면 춘천파크골프장 — 예약·이용료·홀 수 4칸 요약 | 파크골프링크",
+          "og_type": "article",
+          "og_image": "https://parkgolflink.kr/assets/og-default.png",
+          "og_url": "https://parkgolflink.kr/course/gangwon/gangwon-chuncheon-seomyeon-parkgolf/"
+        },
+        "/course/chungbuk/chungbuk-provincial-parkgolf/": {
+          "http": 200,
+          "imgs": 0,
+          "og_title": "충청북도 도립파크골프장 — 예약·이용료·홀 수 4칸 요약 | 파크골프링크",
+          "og_type": "article",
+          "og_image": "https://parkgolflink.kr/assets/og-default.png",
+          "og_url": "https://parkgolflink.kr/course/chungbuk/chungbuk-provincial-parkgolf/"
+        },
+        "/course/chungnam/chungnam-cheonan-yugwansun-parkgolf/": {
+          "http": 200,
+          "imgs": 0,
+          "og_title": "천안 유관순파크골프장 — 예약·이용료·홀 수 4칸 요약 | 파크골프링크",
+          "og_type": "article",
+          "og_image": "https://parkgolflink.kr/assets/og-default.png",
+          "og_url": "https://parkgolflink.kr/course/chungnam/chungnam-cheonan-yugwansun-parkgolf/"
+        },
+        "/course/jeonnam/jeonnam-naju-nampyeong-parkgolf/": {
+          "http": 200,
+          "imgs": 0,
+          "og_title": "나주 남평 파크골프장 — 예약·이용료·홀 수 4칸 요약 | 파크골프링크",
+          "og_type": "article",
+          "og_image": "https://parkgolflink.kr/assets/og-default.png",
+          "og_url": "https://parkgolflink.kr/course/jeonnam/jeonnam-naju-nampyeong-parkgolf/"
+        },
+        "/course/gyeongbuk/gyeongbuk-pohang-gokgang-parkgolf/": {
+          "http": 200,
+          "imgs": 0,
+          "og_title": "포항 곡강파크골프장 — 예약·이용료·홀 수 4칸 요약 | 파크골프링크",
+          "og_type": "article",
+          "og_image": "https://parkgolflink.kr/assets/og-default.png",
+          "og_url": "https://parkgolflink.kr/course/gyeongbuk/gyeongbuk-pohang-gokgang-parkgolf/"
+        },
+        "/course/gyeongbuk/gyeongbuk-gyeongju-1-parkgolf/": {
+          "http": 200,
+          "imgs": 0,
+          "og_title": "경주파크골프장 1구장 — 예약·이용료·홀 수 4칸 요약 | 파크골프링크",
+          "og_type": "article",
+          "og_image": "https://parkgolflink.kr/assets/og-default.png",
+          "og_url": "https://parkgolflink.kr/course/gyeongbuk/gyeongbuk-gyeongju-1-parkgolf/"
+        },
+        "/course/gyeongnam/gyeongnam-changwon-daesan-parkgolf/": {
+          "http": 200,
+          "imgs": 0,
+          "og_title": "창원 대산면 파크골프장 — 예약·이용료·홀 수 4칸 요약 | 파크골프링크",
+          "og_type": "article",
+          "og_image": "https://parkgolflink.kr/assets/og-default.png",
+          "og_url": "https://parkgolflink.kr/course/gyeongnam/gyeongnam-changwon-daesan-parkgolf/"
+        },
+        "/course/gyeonggi/yangpyeong/": {
+          "http": 200,
+          "imgs": 0,
+          "og_title": "양평파크골프장 — 예약·이용료·홀 수 4칸 요약 | 파크골프링크",
+          "og_type": "article",
+          "og_image": "https://parkgolflink.kr/assets/og-default.png",
+          "og_url": "https://parkgolflink.kr/course/gyeonggi/yangpyeong/"
+        },
+        "/course/gyeongbuk/gumi-dongnak/": {
+          "http": 200,
+          "imgs": 0,
+          "og_title": "동락파크골프장 — 예약·이용료·홀 수 4칸 요약 | 파크골프링크",
+          "og_type": "article",
+          "og_image": "https://parkgolflink.kr/assets/og-default.png",
+          "og_url": "https://parkgolflink.kr/course/gyeongbuk/gumi-dongnak/"
+        },
+        "/course/daegu/daegu-bullo-parkgolf/": {
+          "http": 200,
+          "imgs": 0,
+          "og_title": "불로파크골프장 — 예약·이용료·홀 수 4칸 요약 | 파크골프링크",
+          "og_type": "article",
+          "og_image": "https://parkgolflink.kr/assets/og-default.png",
+          "og_url": "https://parkgolflink.kr/course/daegu/daegu-bullo-parkgolf/"
+        },
+        "/course/ulsan/ulsan-grand-park-parkgolf/": {
+          "http": 200,
+          "imgs": 0,
+          "og_title": "울산대공원 파크골프장 — 예약·이용료·홀 수 4칸 요약 | 파크골프링크",
+          "og_type": "article",
+          "og_image": "https://parkgolflink.kr/assets/og-default.png",
+          "og_url": "https://parkgolflink.kr/course/ulsan/ulsan-grand-park-parkgolf/"
+        },
+        "/course/seoul/seoul-seonam-water-reclamation-parkgolf/": {
+          "http": 200,
+          "imgs": 0,
+          "og_title": "서남물재생센터 파크골프장 — 예약·이용료·홀 수 4칸 요약 | 파크골프링크",
+          "og_type": "article",
+          "og_image": "https://parkgolflink.kr/assets/og-default.png",
+          "og_url": "https://parkgolflink.kr/course/seoul/seoul-seonam-water-reclamation-parkgolf/"
+        },
+        "/course/seoul/seoul-jungrangcheon-1-parkgolf/": {
+          "http": 200,
+          "imgs": 0,
+          "og_title": "중랑천 제1파크골프장 — 예약·이용료·홀 수 4칸 요약 | 파크골프링크",
+          "og_type": "article",
+          "og_image": "https://parkgolflink.kr/assets/og-default.png",
+          "og_url": "https://parkgolflink.kr/course/seoul/seoul-jungrangcheon-1-parkgolf/"
+        },
+        "/course/gyeonggi/gyeonggi-yongin-giheung-lake-parkgolf/": {
+          "http": 200,
+          "imgs": 0,
+          "og_title": "기흥호수공원 파크골프장 — 예약·이용료·홀 수 4칸 요약 | 파크골프링크",
+          "og_type": "article",
+          "og_image": "https://parkgolflink.kr/assets/og-default.png",
+          "og_url": "https://parkgolflink.kr/course/gyeonggi/gyeonggi-yongin-giheung-lake-parkgolf/"
+        },
+        "/course/gyeonggi/gyeonggi-paju-simhaksan-parkgolf/": {
+          "http": 200,
+          "imgs": 0,
+          "og_title": "심학산 파크골프장 — 예약·이용료·홀 수 4칸 요약 | 파크골프링크",
+          "og_type": "article",
+          "og_image": "https://parkgolflink.kr/assets/og-default.png",
+          "og_url": "https://parkgolflink.kr/course/gyeonggi/gyeonggi-paju-simhaksan-parkgolf/"
+        },
+        "/course/incheon/incheon-cheongna-parkgolf/": {
+          "http": 200,
+          "imgs": 0,
+          "og_title": "청라파크골프장(공촌유수지 체육시설) — 예약·이용료·홀 수 4칸 요약 | 파크골프링크",
+          "og_type": "article",
+          "og_image": "https://parkgolflink.kr/assets/og-default.png",
+          "og_url": "https://parkgolflink.kr/course/incheon/incheon-cheongna-parkgolf/"
+        },
+        "/course/daegu/daegu-gangbyeon-parkgolf/": {
+          "http": 200,
+          "imgs": 0,
+          "og_title": "강변파크골프장 — 예약·이용료·홀 수 4칸 요약 | 파크골프링크",
+          "og_type": "article",
+          "og_image": "https://parkgolflink.kr/assets/og-default.png",
+          "og_url": "https://parkgolflink.kr/course/daegu/daegu-gangbyeon-parkgolf/"
+        },
+        "/course/gangwon/gangwon-gangneung-parkgolf/": {
+          "http": 200,
+          "imgs": 0,
+          "og_title": "강릉파크골프장 — 예약·이용료·홀 수 4칸 요약 | 파크골프링크",
+          "og_type": "article",
+          "og_image": "https://parkgolflink.kr/assets/og-default.png",
+          "og_url": "https://parkgolflink.kr/course/gangwon/gangwon-gangneung-parkgolf/"
+        },
+        "/course/chungnam/chungnam-asan-yisunsin-parkgolf/": {
+          "http": 200,
+          "imgs": 0,
+          "og_title": "이순신파크골프장 — 예약·이용료·홀 수 4칸 요약 | 파크골프링크",
+          "og_type": "article",
+          "og_image": "https://parkgolflink.kr/assets/og-default.png",
+          "og_url": "https://parkgolflink.kr/course/chungnam/chungnam-asan-yisunsin-parkgolf/"
+        },
+        "/course/chungnam/chungnam-seosan-parkgolf/": {
+          "http": 200,
+          "imgs": 0,
+          "og_title": "서산파크골프장 — 예약·이용료·홀 수 4칸 요약 | 파크골프링크",
+          "og_type": "article",
+          "og_image": "https://parkgolflink.kr/assets/og-default.png",
+          "og_url": "https://parkgolflink.kr/course/chungnam/chungnam-seosan-parkgolf/"
+        },
+        "/course/jeonbuk/jeonbuk-iksan-mokcheon-parkgolf/": {
+          "http": 200,
+          "imgs": 0,
+          "og_title": "목천지구 파크골프장 — 예약·이용료·홀 수 4칸 요약 | 파크골프링크",
+          "og_type": "article",
+          "og_image": "https://parkgolflink.kr/assets/og-default.png",
+          "og_url": "https://parkgolflink.kr/course/jeonbuk/jeonbuk-iksan-mokcheon-parkgolf/"
+        },
+        "/course/jeonbuk/jeonbuk-gunsan-susong-parkgolf/": {
+          "http": 200,
+          "imgs": 0,
+          "og_title": "수송체육공원 파크골프장 — 예약·이용료·홀 수 4칸 요약 | 파크골프링크",
+          "og_type": "article",
+          "og_image": "https://parkgolflink.kr/assets/og-default.png",
+          "og_url": "https://parkgolflink.kr/course/jeonbuk/jeonbuk-gunsan-susong-parkgolf/"
+        },
+        "/course/jeonnam/jeonnam-suncheon-oeseo-parkgolf/": {
+          "http": 200,
+          "imgs": 0,
+          "og_title": "외서 파크골프장 — 예약·이용료·홀 수 4칸 요약 | 파크골프링크",
+          "og_type": "article",
+          "og_image": "https://parkgolflink.kr/assets/og-default.png",
+          "og_url": "https://parkgolflink.kr/course/jeonnam/jeonnam-suncheon-oeseo-parkgolf/"
+        },
+        "/course/gyeongbuk/gyeongbuk-gumi-parkgolf/": {
+          "http": 200,
+          "imgs": 0,
+          "og_title": "구미파크골프장 — 예약·이용료·홀 수 4칸 요약 | 파크골프링크",
+          "og_type": "article",
+          "og_image": "https://parkgolflink.kr/assets/og-default.png",
+          "og_url": "https://parkgolflink.kr/course/gyeongbuk/gyeongbuk-gumi-parkgolf/"
+        },
+        "/course/gyeongnam/gyeongnam-jinju-songbaek-parkgolf/": {
+          "http": 200,
+          "imgs": 0,
+          "og_title": "송백지구 파크골프장 — 예약·이용료·홀 수 4칸 요약 | 파크골프링크",
+          "og_type": "article",
+          "og_image": "https://parkgolflink.kr/assets/og-default.png",
+          "og_url": "https://parkgolflink.kr/course/gyeongnam/gyeongnam-jinju-songbaek-parkgolf/"
+        },
+        "/course/gyeongnam/gyeongnam-gimhae-hallim-sulmoe-parkgolf/": {
+          "http": 200,
+          "imgs": 0,
+          "og_title": "한림술뫼파크골프장 — 예약·이용료·홀 수 4칸 요약 | 파크골프링크",
+          "og_type": "article",
+          "og_image": "https://parkgolflink.kr/assets/og-default.png",
+          "og_url": "https://parkgolflink.kr/course/gyeongnam/gyeongnam-gimhae-hallim-sulmoe-parkgolf/"
+        },
+        "/course/jeju/jeju-aradong-parkgolf/": {
+          "http": 200,
+          "imgs": 0,
+          "og_title": "아라동파크골프장 — 예약·이용료·홀 수 4칸 요약 | 파크골프링크",
+          "og_type": "article",
+          "og_image": "https://parkgolflink.kr/assets/og-default.png",
+          "og_url": "https://parkgolflink.kr/course/jeju/jeju-aradong-parkgolf/"
+        },
+        "/course/gangwon/gangwon-namdaecheon-parkgolf/": {
+          "http": 200,
+          "imgs": 0,
+          "og_title": "남대천파크골프장 — 예약·이용료·홀 수 4칸 요약 | 파크골프링크",
+          "og_type": "article",
+          "og_image": "https://parkgolflink.kr/assets/og-default.png",
+          "og_url": "https://parkgolflink.kr/course/gangwon/gangwon-namdaecheon-parkgolf/"
+        },
+        "/course/gangwon/gangwon-sancheoneo-parkgolf/": {
+          "http": 200,
+          "imgs": 0,
+          "og_title": "산천어 파크골프장 — 예약·이용료·홀 수 4칸 요약 | 파크골프링크",
+          "og_type": "article",
+          "og_image": "https://parkgolflink.kr/assets/og-default.png",
+          "og_url": "https://parkgolflink.kr/course/gangwon/gangwon-sancheoneo-parkgolf/"
+        },
+        "/course/gyeonggi/gyeonggi-seongjeo-parkgolf/": {
+          "http": 200,
+          "imgs": 0,
+          "og_title": "성저파크골프장 — 예약·이용료·홀 수 4칸 요약 | 파크골프링크",
+          "og_type": "article",
+          "og_image": "https://parkgolflink.kr/assets/og-default.png",
+          "og_url": "https://parkgolflink.kr/course/gyeonggi/gyeonggi-seongjeo-parkgolf/"
+        },
+        "/course/gyeonggi/gyeonggi-seongnam-parkgolf/": {
+          "http": 200,
+          "imgs": 0,
+          "og_title": "성남시파크골프장 — 예약·이용료·홀 수 4칸 요약 | 파크골프링크",
+          "og_type": "article",
+          "og_image": "https://parkgolflink.kr/assets/og-default.png",
+          "og_url": "https://parkgolflink.kr/course/gyeonggi/gyeonggi-seongnam-parkgolf/"
+        },
+        "/course/gyeonggi/gyeonggi-dangjeong-parkgolf/": {
+          "http": 200,
+          "imgs": 0,
+          "og_title": "당정근린공원 파크골프장 — 예약·이용료·홀 수 4칸 요약 | 파크골프링크",
+          "og_type": "article",
+          "og_image": "https://parkgolflink.kr/assets/og-default.png",
+          "og_url": "https://parkgolflink.kr/course/gyeonggi/gyeonggi-dangjeong-parkgolf/"
+        },
+        "/course/seoul/seoul-dongjak-parkgolf/": {
+          "http": 200,
+          "imgs": 0,
+          "og_title": "동작파크골프장 — 예약·이용료·홀 수 4칸 요약 | 파크골프링크",
+          "og_type": "article",
+          "og_image": "https://parkgolflink.kr/assets/og-default.png",
+          "og_url": "https://parkgolflink.kr/course/seoul/seoul-dongjak-parkgolf/"
+        },
+        "/course/gyeonggi/gyeonggi-siheung-huimang-park-parkgolf/": {
+          "http": 200,
+          "imgs": 0,
+          "og_title": "시흥 희망공원 파크골프장 — 예약·이용료·홀 수 4칸 요약 | 파크골프링크",
+          "og_type": "article",
+          "og_image": "https://parkgolflink.kr/assets/og-default.png",
+          "og_url": "https://parkgolflink.kr/course/gyeonggi/gyeonggi-siheung-huimang-park-parkgolf/"
+        },
+        "/course/gangwon/gangwon-donghae-mureung-parkgolf/": {
+          "http": 200,
+          "imgs": 0,
+          "og_title": "동해무릉파크골프장 — 예약·이용료·홀 수 4칸 요약 | 파크골프링크",
+          "og_type": "article",
+          "og_image": "https://parkgolflink.kr/assets/og-default.png",
+          "og_url": "https://parkgolflink.kr/course/gangwon/gangwon-donghae-mureung-parkgolf/"
+        },
+        "/course/daejeon/daejeon-yudeungcheon-parkgolf/": {
+          "http": 200,
+          "imgs": 0,
+          "og_title": "유등천 파크골프장 — 예약·이용료·홀 수 4칸 요약 | 파크골프링크",
+          "og_type": "article",
+          "og_image": "https://parkgolflink.kr/assets/og-default.png",
+          "og_url": "https://parkgolflink.kr/course/daejeon/daejeon-yudeungcheon-parkgolf/"
+        },
+        "/course/jeonbuk/jeonbuk-jeongeup-sintaein-parkgolf/": {
+          "http": 200,
+          "imgs": 0,
+          "og_title": "정읍 신태인파크골프장 — 예약·이용료·홀 수 4칸 요약 | 파크골프링크",
+          "og_type": "article",
+          "og_image": "https://parkgolflink.kr/assets/og-default.png",
+          "og_url": "https://parkgolflink.kr/course/jeonbuk/jeonbuk-jeongeup-sintaein-parkgolf/"
+        },
+        "/course/gyeongbuk/gyeongbuk-gyeongju-parkgolf-2/": {
+          "http": 200,
+          "imgs": 0,
+          "og_title": "경주파크골프장 2구장 — 예약·이용료·홀 수 4칸 요약 | 파크골프링크",
+          "og_type": "article",
+          "og_image": "https://parkgolflink.kr/assets/og-default.png",
+          "og_url": "https://parkgolflink.kr/course/gyeongbuk/gyeongbuk-gyeongju-parkgolf-2/"
+        },
+        "/course/gyeongnam/gyeongnam-miryang-sanoe-parkgolf/": {
+          "http": 200,
+          "imgs": 0,
+          "og_title": "밀양 산외파크골프장 — 예약·이용료·홀 수 4칸 요약 | 파크골프링크",
+          "og_type": "article",
+          "og_image": "https://parkgolflink.kr/assets/og-default.png",
+          "og_url": "https://parkgolflink.kr/course/gyeongnam/gyeongnam-miryang-sanoe-parkgolf/"
+        },
+        "/course/daegu/daegu-dalseong-jincheoncheon-parkgolf/": {
+          "http": 200,
+          "imgs": 0,
+          "og_title": "대구 달성 진천천 파크골프장 — 예약·이용료·홀 수 4칸 요약 | 파크골프링크",
+          "og_type": "article",
+          "og_image": "https://parkgolflink.kr/assets/og-default.png",
+          "og_url": "https://parkgolflink.kr/course/daegu/daegu-dalseong-jincheoncheon-parkgolf/"
+        },
+        "/theme/free/": {
+          "http": 200,
+          "imgs": 0,
+          "og_title": "무료 파크골프장 15곳 — 테마별 구장 | 파크골프링크",
+          "og_type": "website",
+          "og_image": "https://parkgolflink.kr/assets/og-default.png",
+          "og_url": "https://parkgolflink.kr/theme/free/"
+        },
+        "/theme/non-resident/": {
+          "http": 200,
+          "imgs": 0,
+          "og_title": "관외 이용 가능 파크골프장 12곳 — 테마별 구장 | 파크골프링크",
+          "og_type": "website",
+          "og_image": "https://parkgolflink.kr/assets/og-default.png",
+          "og_url": "https://parkgolflink.kr/theme/non-resident/"
+        },
+        "/theme/online-reservation/": {
+          "http": 200,
+          "imgs": 0,
+          "og_title": "온라인 예약 가능 파크골프장 34곳 — 테마별 구장 | 파크골프링크",
+          "og_type": "website",
+          "og_image": "https://parkgolflink.kr/assets/og-default.png",
+          "og_url": "https://parkgolflink.kr/theme/online-reservation/"
+        },
+        "/theme/open-monday/": {
+          "http": 200,
+          "imgs": 0,
+          "og_title": "월요일 여는 파크골프장 8곳 — 테마별 구장 | 파크골프링크",
+          "og_type": "website",
+          "og_image": "https://parkgolflink.kr/assets/og-default.png",
+          "og_url": "https://parkgolflink.kr/theme/open-monday/"
+        }
+      }
+    },
+    "pc1280": {
+      "pages": 93,
+      "console_errors": 0,
+      "page_errors": 0,
+      "http_ge_400": 0,
+      "request_failed": 0,
+      "broken_images": 0,
+      "missing_alt": 0,
+      "img_total": 0,
+      "mixed_content_http_resources": 0,
+      "http_anchor_pages": {
+        "/course/gyeongnam/gyeongnam-gimhae-hallim-sulmoe-parkgolf/": [
+          "http://www.gimhae.go.kr/yes/05561/05633/05688.web?testYn=N&fcd=L002&idx=988&amode=view&yyyy=2026&mm=05"
+        ]
+      },
+      "http_anchor_total": 1,
+      "og_missing": 0,
+      "og_mismatch": 0,
+      "robots_violations": 0,
+      "forbidden_hits": 0,
+      "overflow_pages": 0,
+      "max_overflow_px": 0,
+      "h1_not_visible": 0,
+      "min_body_font_px": 17,
+      "pages_detail": {
+        "/": {
+          "http": 200,
+          "imgs": 0,
+          "og_title": "파크골프링크 — 지역별 파크골프장 4칸 요약",
+          "og_type": "website",
+          "og_image": "https://parkgolflink.kr/assets/og-default.png",
+          "og_url": "https://parkgolflink.kr/"
+        },
+        "/about.html": {
+          "http": 200,
+          "imgs": 0,
+          "og_title": "소개 — 파크골프링크",
+          "og_type": "website",
+          "og_image": "https://parkgolflink.kr/assets/og-default.png",
+          "og_url": "https://parkgolflink.kr/about.html"
+        },
+        "/contact.html": {
+          "http": 200,
+          "imgs": 0,
+          "og_title": "문의하기 — 파크골프링크",
+          "og_type": "website",
+          "og_image": "https://parkgolflink.kr/assets/og-default.png",
+          "og_url": "https://parkgolflink.kr/contact.html"
+        },
+        "/privacy.html": {
+          "http": 200,
+          "imgs": 0,
+          "og_title": "개인정보처리방침 — 파크골프링크",
+          "og_type": "website",
+          "og_image": "https://parkgolflink.kr/assets/og-default.png",
+          "og_url": "https://parkgolflink.kr/privacy.html"
+        },
+        "/terms.html": {
+          "http": 200,
+          "imgs": 0,
+          "og_title": "이용약관·운영기준 — 파크골프링크",
+          "og_type": "website",
+          "og_image": "https://parkgolflink.kr/assets/og-default.png",
+          "og_url": "https://parkgolflink.kr/terms.html"
+        },
+        "/region/": {
+          "http": 200,
+          "imgs": 0,
+          "og_title": "지역별 파크골프장 — 전국 17개 시·도 | 파크골프링크",
+          "og_type": "website",
+          "og_image": "https://parkgolflink.kr/assets/og-default.png",
+          "og_url": "https://parkgolflink.kr/region/"
+        },
+        "/region/seoul/": {
+          "http": 200,
+          "imgs": 0,
+          "og_title": "서울특별시 파크골프장 — 지역별 구장 정보 | 파크골프링크",
+          "og_type": "website",
+          "og_image": "https://parkgolflink.kr/assets/og-default.png",
+          "og_url": "https://parkgolflink.kr/region/seoul/"
+        },
+        "/region/gyeonggi/": {
+          "http": 200,
+          "imgs": 0,
+          "og_title": "경기도 파크골프장 — 지역별 구장 정보 | 파크골프링크",
+          "og_type": "website",
+          "og_image": "https://parkgolflink.kr/assets/og-default.png",
+          "og_url": "https://parkgolflink.kr/region/gyeonggi/"
+        },
+        "/region/incheon/": {
+          "http": 200,
+          "imgs": 0,
+          "og_title": "인천광역시 파크골프장 — 지역별 구장 정보 | 파크골프링크",
+          "og_type": "website",
+          "og_image": "https://parkgolflink.kr/assets/og-default.png",
+          "og_url": "https://parkgolflink.kr/region/incheon/"
+        },
+        "/region/gangwon/": {
+          "http": 200,
+          "imgs": 0,
+          "og_title": "강원특별자치도 파크골프장 — 지역별 구장 정보 | 파크골프링크",
+          "og_type": "website",
+          "og_image": "https://parkgolflink.kr/assets/og-default.png",
+          "og_url": "https://parkgolflink.kr/region/gangwon/"
+        },
+        "/region/chungbuk/": {
+          "http": 200,
+          "imgs": 0,
+          "og_title": "충청북도 파크골프장 — 지역별 구장 정보 | 파크골프링크",
+          "og_type": "website",
+          "og_image": "https://parkgolflink.kr/assets/og-default.png",
+          "og_url": "https://parkgolflink.kr/region/chungbuk/"
+        },
+        "/region/chungnam/": {
+          "http": 200,
+          "imgs": 0,
+          "og_title": "충청남도 파크골프장 — 지역별 구장 정보 | 파크골프링크",
+          "og_type": "website",
+          "og_image": "https://parkgolflink.kr/assets/og-default.png",
+          "og_url": "https://parkgolflink.kr/region/chungnam/"
+        },
+        "/region/daejeon/": {
+          "http": 200,
+          "imgs": 0,
+          "og_title": "대전광역시 파크골프장 — 지역별 구장 정보 | 파크골프링크",
+          "og_type": "website",
+          "og_image": "https://parkgolflink.kr/assets/og-default.png",
+          "og_url": "https://parkgolflink.kr/region/daejeon/"
+        },
+        "/region/sejong/": {
+          "http": 200,
+          "imgs": 0,
+          "og_title": "세종특별자치시 파크골프장 — 지역별 구장 정보 | 파크골프링크",
+          "og_type": "website",
+          "og_image": "https://parkgolflink.kr/assets/og-default.png",
+          "og_url": "https://parkgolflink.kr/region/sejong/"
+        },
+        "/region/jeonbuk/": {
+          "http": 200,
+          "imgs": 0,
+          "og_title": "전북특별자치도 파크골프장 — 지역별 구장 정보 | 파크골프링크",
+          "og_type": "website",
+          "og_image": "https://parkgolflink.kr/assets/og-default.png",
+          "og_url": "https://parkgolflink.kr/region/jeonbuk/"
+        },
+        "/region/jeonnam/": {
+          "http": 200,
+          "imgs": 0,
+          "og_title": "전라남도 파크골프장 — 지역별 구장 정보 | 파크골프링크",
+          "og_type": "website",
+          "og_image": "https://parkgolflink.kr/assets/og-default.png",
+          "og_url": "https://parkgolflink.kr/region/jeonnam/"
+        },
+        "/region/gwangju/": {
+          "http": 200,
+          "imgs": 0,
+          "og_title": "광주광역시 파크골프장 — 지역별 구장 정보 | 파크골프링크",
+          "og_type": "website",
+          "og_image": "https://parkgolflink.kr/assets/og-default.png",
+          "og_url": "https://parkgolflink.kr/region/gwangju/"
+        },
+        "/region/gyeongbuk/": {
+          "http": 200,
+          "imgs": 0,
+          "og_title": "경상북도 파크골프장 — 지역별 구장 정보 | 파크골프링크",
+          "og_type": "website",
+          "og_image": "https://parkgolflink.kr/assets/og-default.png",
+          "og_url": "https://parkgolflink.kr/region/gyeongbuk/"
+        },
+        "/region/gyeongnam/": {
+          "http": 200,
+          "imgs": 0,
+          "og_title": "경상남도 파크골프장 — 지역별 구장 정보 | 파크골프링크",
+          "og_type": "website",
+          "og_image": "https://parkgolflink.kr/assets/og-default.png",
+          "og_url": "https://parkgolflink.kr/region/gyeongnam/"
+        },
+        "/region/daegu/": {
+          "http": 200,
+          "imgs": 0,
+          "og_title": "대구광역시 파크골프장 — 지역별 구장 정보 | 파크골프링크",
+          "og_type": "website",
+          "og_image": "https://parkgolflink.kr/assets/og-default.png",
+          "og_url": "https://parkgolflink.kr/region/daegu/"
+        },
+        "/region/busan/": {
+          "http": 200,
+          "imgs": 0,
+          "og_title": "부산광역시 파크골프장 — 지역별 구장 정보 | 파크골프링크",
+          "og_type": "website",
+          "og_image": "https://parkgolflink.kr/assets/og-default.png",
+          "og_url": "https://parkgolflink.kr/region/busan/"
+        },
+        "/region/ulsan/": {
+          "http": 200,
+          "imgs": 0,
+          "og_title": "울산광역시 파크골프장 — 지역별 구장 정보 | 파크골프링크",
+          "og_type": "website",
+          "og_image": "https://parkgolflink.kr/assets/og-default.png",
+          "og_url": "https://parkgolflink.kr/region/ulsan/"
+        },
+        "/region/jeju/": {
+          "http": 200,
+          "imgs": 0,
+          "og_title": "제주특별자치도 파크골프장 — 지역별 구장 정보 | 파크골프링크",
+          "og_type": "website",
+          "og_image": "https://parkgolflink.kr/assets/og-default.png",
+          "og_url": "https://parkgolflink.kr/region/jeju/"
+        },
+        "/guide/": {
+          "http": 200,
+          "imgs": 0,
+          "og_title": "파크골프 이용 가이드 15편 | 파크골프링크",
+          "og_type": "website",
+          "og_image": "https://parkgolflink.kr/assets/og-default.png",
+          "og_url": "https://parkgolflink.kr/guide/"
+        },
+        "/guide/what-is-parkgolf/": {
+          "http": 200,
+          "imgs": 0,
+          "og_title": "파크골프란? 일반 골프와 다른 점 한눈에 정리 — 파크골프 가이드 | 파크골프링크",
+          "og_type": "article",
+          "og_image": "https://parkgolflink.kr/assets/og-default.png",
+          "og_url": "https://parkgolflink.kr/guide/what-is-parkgolf/"
+        },
+        "/guide/beginner-essentials/": {
+          "http": 200,
+          "imgs": 0,
+          "og_title": "파크골프 초보 준비물 총정리 (필수·선택 구분) — 파크골프 가이드 | 파크골프링크",
+          "og_type": "article",
+          "og_image": "https://parkgolflink.kr/assets/og-default.png",
+          "og_url": "https://parkgolflink.kr/guide/beginner-essentials/"
+        },
+        "/guide/how-to-choose-club/": {
+          "http": 200,
+          "imgs": 0,
+          "og_title": "파크골프채 고르는 법: 길이·무게·가격대별 기준 — 파크골프 가이드 | 파크골프링크",
+          "og_type": "article",
+          "og_image": "https://parkgolflink.kr/assets/og-default.png",
+          "og_url": "https://parkgolflink.kr/guide/how-to-choose-club/"
+        },
+        "/guide/ball-glove-shoes/": {
+          "http": 200,
+          "imgs": 0,
+          "og_title": "파크골프 공·장갑·신발 선택 기준과 주의사항 — 파크골프 가이드 | 파크골프링크",
+          "og_type": "article",
+          "og_image": "https://parkgolflink.kr/assets/og-default.png",
+          "og_url": "https://parkgolflink.kr/guide/ball-glove-shoes/"
+        },
+        "/guide/basic-rules/": {
+          "http": 200,
+          "imgs": 0,
+          "og_title": "파크골프 기본 규칙 쉽게 이해하기 (초보 필수) — 파크골프 가이드 | 파크골프링크",
+          "og_type": "article",
+          "og_image": "https://parkgolflink.kr/assets/og-default.png",
+          "og_url": "https://parkgolflink.kr/guide/basic-rules/"
+        },
+        "/guide/score-calculation/": {
+          "http": 200,
+          "imgs": 0,
+          "og_title": "파크골프 점수 계산법과 스코어카드 보는 법 — 파크골프 가이드 | 파크골프링크",
+          "og_type": "article",
+          "og_image": "https://parkgolflink.kr/assets/og-default.png",
+          "og_url": "https://parkgolflink.kr/guide/score-calculation/"
+        },
+        "/guide/reservation-methods/": {
+          "http": 200,
+          "imgs": 0,
+          "og_title": "파크골프장 예약 방법 4가지 총정리 (선착순·온라인) — 파크골프 가이드 | 파크골프링크",
+          "og_type": "article",
+          "og_image": "https://parkgolflink.kr/assets/og-default.png",
+          "og_url": "https://parkgolflink.kr/guide/reservation-methods/"
+        },
+        "/guide/find-free-courses/": {
+          "http": 200,
+          "imgs": 0,
+          "og_title": "무료 파크골프장 찾는 법과 이용 시 확인 사항 — 파크골프 가이드 | 파크골프링크",
+          "og_type": "article",
+          "og_image": "https://parkgolflink.kr/assets/og-default.png",
+          "og_url": "https://parkgolflink.kr/guide/find-free-courses/"
+        },
+        "/guide/out-of-town-guide/": {
+          "http": 200,
+          "imgs": 0,
+          "og_title": "파크골프장 관외(타지역) 이용 가능 기준과 주의점 — 파크골프 가이드 | 파크골프링크",
+          "og_type": "article",
+          "og_image": "https://parkgolflink.kr/assets/og-default.png",
+          "og_url": "https://parkgolflink.kr/guide/out-of-town-guide/"
+        },
+        "/guide/join-club/": {
+          "http": 200,
+          "imgs": 0,
+          "og_title": "파크골프 동호회 가입 방법과 초보 첫 방문 팁 — 파크골프 가이드 | 파크골프링크",
+          "og_type": "article",
+          "og_image": "https://parkgolflink.kr/assets/og-default.png",
+          "og_url": "https://parkgolflink.kr/guide/join-club/"
+        },
+        "/guide/tournament-guide/": {
+          "http": 200,
+          "imgs": 0,
+          "og_title": "파크골프 대회 참가 방법·자격·준비 절차 — 파크골프 가이드 | 파크골프링크",
+          "og_type": "article",
+          "og_image": "https://parkgolflink.kr/assets/og-default.png",
+          "og_url": "https://parkgolflink.kr/guide/tournament-guide/"
+        },
+        "/guide/winter-closure/": {
+          "http": 200,
+          "imgs": 0,
+          "og_title": "겨울철 파크골프장 휴장 기간과 잔디 보호 안내 — 파크골프 가이드 | 파크골프링크",
+          "og_type": "article",
+          "og_image": "https://parkgolflink.kr/assets/og-default.png",
+          "og_url": "https://parkgolflink.kr/guide/winter-closure/"
+        },
+        "/guide/screen-parkgolf/": {
+          "http": 200,
+          "imgs": 0,
+          "og_title": "스크린 파크골프란? 일반 구장과 비용·규칙 차이 — 파크골프 가이드 | 파크골프링크",
+          "og_type": "article",
+          "og_image": "https://parkgolflink.kr/assets/og-default.png",
+          "og_url": "https://parkgolflink.kr/guide/screen-parkgolf/"
+        },
+        "/guide/etiquette-manner/": {
+          "http": 200,
+          "imgs": 0,
+          "og_title": "파크골프 매너 10가지: 처음 가도 눈치 안 보는 법 — 파크골프 가이드 | 파크골프링크",
+          "og_type": "article",
+          "og_image": "https://parkgolflink.kr/assets/og-default.png",
+          "og_url": "https://parkgolflink.kr/guide/etiquette-manner/"
+        },
+        "/guide/faq/": {
+          "http": 200,
+          "imgs": 0,
+          "og_title": "파크골프 자주 묻는 질문 (예약·할인·준비물·규칙) — 파크골프 가이드 | 파크골프링크",
+          "og_type": "article",
+          "og_image": "https://parkgolflink.kr/assets/og-default.png",
+          "og_url": "https://parkgolflink.kr/guide/faq/"
+        },
+        "/course/seoul/seoul-worldcup-park-parkgolf/": {
+          "http": 200,
+          "imgs": 0,
+          "og_title": "월드컵공원 파크골프장 — 예약·이용료·홀 수 4칸 요약 | 파크골프링크",
+          "og_type": "article",
+          "og_image": "https://parkgolflink.kr/assets/og-default.png",
+          "og_url": "https://parkgolflink.kr/course/seoul/seoul-worldcup-park-parkgolf/"
+        },
+        "/course/seoul/seoul-jamsil-parkgolf/": {
+          "http": 200,
+          "imgs": 0,
+          "og_title": "잠실파크골프장 — 예약·이용료·홀 수 4칸 요약 | 파크골프링크",
+          "og_type": "article",
+          "og_image": "https://parkgolflink.kr/assets/og-default.png",
+          "og_url": "https://parkgolflink.kr/course/seoul/seoul-jamsil-parkgolf/"
+        },
+        "/course/incheon/incheon-songdo-parkgolf/": {
+          "http": 200,
+          "imgs": 0,
+          "og_title": "송도파크골프장 — 예약·이용료·홀 수 4칸 요약 | 파크골프링크",
+          "og_type": "article",
+          "og_image": "https://parkgolflink.kr/assets/og-default.png",
+          "og_url": "https://parkgolflink.kr/course/incheon/incheon-songdo-parkgolf/"
+        },
+        "/course/busan/busan-daejeo-ecopark-parkgolf/": {
+          "http": 200,
+          "imgs": 0,
+          "og_title": "대저생태공원 파크골프장 — 예약·이용료·홀 수 4칸 요약 | 파크골프링크",
+          "og_type": "article",
+          "og_image": "https://parkgolflink.kr/assets/og-default.png",
+          "og_url": "https://parkgolflink.kr/course/busan/busan-daejeo-ecopark-parkgolf/"
+        },
+        "/course/busan/busan-hwamyeong-ecopark-parkgolf/": {
+          "http": 200,
+          "imgs": 0,
+          "og_title": "화명생태공원 파크골프장 — 예약·이용료·홀 수 4칸 요약 | 파크골프링크",
+          "og_type": "article",
+          "og_image": "https://parkgolflink.kr/assets/og-default.png",
+          "og_url": "https://parkgolflink.kr/course/busan/busan-hwamyeong-ecopark-parkgolf/"
+        },
+        "/course/busan/busan-samrak-ecopark-parkgolf/": {
+          "http": 200,
+          "imgs": 0,
+          "og_title": "삼락생태공원 파크골프장 — 예약·이용료·홀 수 4칸 요약 | 파크골프링크",
+          "og_type": "article",
+          "og_image": "https://parkgolflink.kr/assets/og-default.png",
+          "og_url": "https://parkgolflink.kr/course/busan/busan-samrak-ecopark-parkgolf/"
+        },
+        "/course/gwangju/gwangju-seungchon-parkgolf/": {
+          "http": 200,
+          "imgs": 0,
+          "og_title": "승촌파크골프장 — 예약·이용료·홀 수 4칸 요약 | 파크골프링크",
+          "og_type": "article",
+          "og_image": "https://parkgolflink.kr/assets/og-default.png",
+          "og_url": "https://parkgolflink.kr/course/gwangju/gwangju-seungchon-parkgolf/"
+        },
+        "/course/daejeon/daejeon-gapcheon-1-parkgolf/": {
+          "http": 200,
+          "imgs": 0,
+          "og_title": "갑천 파크골프장 1구장 — 예약·이용료·홀 수 4칸 요약 | 파크골프링크",
+          "og_type": "article",
+          "og_image": "https://parkgolflink.kr/assets/og-default.png",
+          "og_url": "https://parkgolflink.kr/course/daejeon/daejeon-gapcheon-1-parkgolf/"
+        },
+        "/course/daejeon/daejeon-gapcheon-2-parkgolf/": {
+          "http": 200,
+          "imgs": 0,
+          "og_title": "갑천 파크골프장 2구장 — 예약·이용료·홀 수 4칸 요약 | 파크골프링크",
+          "og_type": "article",
+          "og_image": "https://parkgolflink.kr/assets/og-default.png",
+          "og_url": "https://parkgolflink.kr/course/daejeon/daejeon-gapcheon-2-parkgolf/"
+        },
+        "/course/sejong/sejong-geumgang-parkgolf/": {
+          "http": 200,
+          "imgs": 0,
+          "og_title": "금강파크골프장 — 예약·이용료·홀 수 4칸 요약 | 파크골프링크",
+          "og_type": "article",
+          "og_image": "https://parkgolflink.kr/assets/og-default.png",
+          "og_url": "https://parkgolflink.kr/course/sejong/sejong-geumgang-parkgolf/"
+        },
+        "/course/gangwon/gangwon-chuncheon-seomyeon-parkgolf/": {
+          "http": 200,
+          "imgs": 0,
+          "og_title": "서면 춘천파크골프장 — 예약·이용료·홀 수 4칸 요약 | 파크골프링크",
+          "og_type": "article",
+          "og_image": "https://parkgolflink.kr/assets/og-default.png",
+          "og_url": "https://parkgolflink.kr/course/gangwon/gangwon-chuncheon-seomyeon-parkgolf/"
+        },
+        "/course/chungbuk/chungbuk-provincial-parkgolf/": {
+          "http": 200,
+          "imgs": 0,
+          "og_title": "충청북도 도립파크골프장 — 예약·이용료·홀 수 4칸 요약 | 파크골프링크",
+          "og_type": "article",
+          "og_image": "https://parkgolflink.kr/assets/og-default.png",
+          "og_url": "https://parkgolflink.kr/course/chungbuk/chungbuk-provincial-parkgolf/"
+        },
+        "/course/chungnam/chungnam-cheonan-yugwansun-parkgolf/": {
+          "http": 200,
+          "imgs": 0,
+          "og_title": "천안 유관순파크골프장 — 예약·이용료·홀 수 4칸 요약 | 파크골프링크",
+          "og_type": "article",
+          "og_image": "https://parkgolflink.kr/assets/og-default.png",
+          "og_url": "https://parkgolflink.kr/course/chungnam/chungnam-cheonan-yugwansun-parkgolf/"
+        },
+        "/course/jeonnam/jeonnam-naju-nampyeong-parkgolf/": {
+          "http": 200,
+          "imgs": 0,
+          "og_title": "나주 남평 파크골프장 — 예약·이용료·홀 수 4칸 요약 | 파크골프링크",
+          "og_type": "article",
+          "og_image": "https://parkgolflink.kr/assets/og-default.png",
+          "og_url": "https://parkgolflink.kr/course/jeonnam/jeonnam-naju-nampyeong-parkgolf/"
+        },
+        "/course/gyeongbuk/gyeongbuk-pohang-gokgang-parkgolf/": {
+          "http": 200,
+          "imgs": 0,
+          "og_title": "포항 곡강파크골프장 — 예약·이용료·홀 수 4칸 요약 | 파크골프링크",
+          "og_type": "article",
+          "og_image": "https://parkgolflink.kr/assets/og-default.png",
+          "og_url": "https://parkgolflink.kr/course/gyeongbuk/gyeongbuk-pohang-gokgang-parkgolf/"
+        },
+        "/course/gyeongbuk/gyeongbuk-gyeongju-1-parkgolf/": {
+          "http": 200,
+          "imgs": 0,
+          "og_title": "경주파크골프장 1구장 — 예약·이용료·홀 수 4칸 요약 | 파크골프링크",
+          "og_type": "article",
+          "og_image": "https://parkgolflink.kr/assets/og-default.png",
+          "og_url": "https://parkgolflink.kr/course/gyeongbuk/gyeongbuk-gyeongju-1-parkgolf/"
+        },
+        "/course/gyeongnam/gyeongnam-changwon-daesan-parkgolf/": {
+          "http": 200,
+          "imgs": 0,
+          "og_title": "창원 대산면 파크골프장 — 예약·이용료·홀 수 4칸 요약 | 파크골프링크",
+          "og_type": "article",
+          "og_image": "https://parkgolflink.kr/assets/og-default.png",
+          "og_url": "https://parkgolflink.kr/course/gyeongnam/gyeongnam-changwon-daesan-parkgolf/"
+        },
+        "/course/gyeonggi/yangpyeong/": {
+          "http": 200,
+          "imgs": 0,
+          "og_title": "양평파크골프장 — 예약·이용료·홀 수 4칸 요약 | 파크골프링크",
+          "og_type": "article",
+          "og_image": "https://parkgolflink.kr/assets/og-default.png",
+          "og_url": "https://parkgolflink.kr/course/gyeonggi/yangpyeong/"
+        },
+        "/course/gyeongbuk/gumi-dongnak/": {
+          "http": 200,
+          "imgs": 0,
+          "og_title": "동락파크골프장 — 예약·이용료·홀 수 4칸 요약 | 파크골프링크",
+          "og_type": "article",
+          "og_image": "https://parkgolflink.kr/assets/og-default.png",
+          "og_url": "https://parkgolflink.kr/course/gyeongbuk/gumi-dongnak/"
+        },
+        "/course/daegu/daegu-bullo-parkgolf/": {
+          "http": 200,
+          "imgs": 0,
+          "og_title": "불로파크골프장 — 예약·이용료·홀 수 4칸 요약 | 파크골프링크",
+          "og_type": "article",
+          "og_image": "https://parkgolflink.kr/assets/og-default.png",
+          "og_url": "https://parkgolflink.kr/course/daegu/daegu-bullo-parkgolf/"
+        },
+        "/course/ulsan/ulsan-grand-park-parkgolf/": {
+          "http": 200,
+          "imgs": 0,
+          "og_title": "울산대공원 파크골프장 — 예약·이용료·홀 수 4칸 요약 | 파크골프링크",
+          "og_type": "article",
+          "og_image": "https://parkgolflink.kr/assets/og-default.png",
+          "og_url": "https://parkgolflink.kr/course/ulsan/ulsan-grand-park-parkgolf/"
+        },
+        "/course/seoul/seoul-seonam-water-reclamation-parkgolf/": {
+          "http": 200,
+          "imgs": 0,
+          "og_title": "서남물재생센터 파크골프장 — 예약·이용료·홀 수 4칸 요약 | 파크골프링크",
+          "og_type": "article",
+          "og_image": "https://parkgolflink.kr/assets/og-default.png",
+          "og_url": "https://parkgolflink.kr/course/seoul/seoul-seonam-water-reclamation-parkgolf/"
+        },
+        "/course/seoul/seoul-jungrangcheon-1-parkgolf/": {
+          "http": 200,
+          "imgs": 0,
+          "og_title": "중랑천 제1파크골프장 — 예약·이용료·홀 수 4칸 요약 | 파크골프링크",
+          "og_type": "article",
+          "og_image": "https://parkgolflink.kr/assets/og-default.png",
+          "og_url": "https://parkgolflink.kr/course/seoul/seoul-jungrangcheon-1-parkgolf/"
+        },
+        "/course/gyeonggi/gyeonggi-yongin-giheung-lake-parkgolf/": {
+          "http": 200,
+          "imgs": 0,
+          "og_title": "기흥호수공원 파크골프장 — 예약·이용료·홀 수 4칸 요약 | 파크골프링크",
+          "og_type": "article",
+          "og_image": "https://parkgolflink.kr/assets/og-default.png",
+          "og_url": "https://parkgolflink.kr/course/gyeonggi/gyeonggi-yongin-giheung-lake-parkgolf/"
+        },
+        "/course/gyeonggi/gyeonggi-paju-simhaksan-parkgolf/": {
+          "http": 200,
+          "imgs": 0,
+          "og_title": "심학산 파크골프장 — 예약·이용료·홀 수 4칸 요약 | 파크골프링크",
+          "og_type": "article",
+          "og_image": "https://parkgolflink.kr/assets/og-default.png",
+          "og_url": "https://parkgolflink.kr/course/gyeonggi/gyeonggi-paju-simhaksan-parkgolf/"
+        },
+        "/course/incheon/incheon-cheongna-parkgolf/": {
+          "http": 200,
+          "imgs": 0,
+          "og_title": "청라파크골프장(공촌유수지 체육시설) — 예약·이용료·홀 수 4칸 요약 | 파크골프링크",
+          "og_type": "article",
+          "og_image": "https://parkgolflink.kr/assets/og-default.png",
+          "og_url": "https://parkgolflink.kr/course/incheon/incheon-cheongna-parkgolf/"
+        },
+        "/course/daegu/daegu-gangbyeon-parkgolf/": {
+          "http": 200,
+          "imgs": 0,
+          "og_title": "강변파크골프장 — 예약·이용료·홀 수 4칸 요약 | 파크골프링크",
+          "og_type": "article",
+          "og_image": "https://parkgolflink.kr/assets/og-default.png",
+          "og_url": "https://parkgolflink.kr/course/daegu/daegu-gangbyeon-parkgolf/"
+        },
+        "/course/gangwon/gangwon-gangneung-parkgolf/": {
+          "http": 200,
+          "imgs": 0,
+          "og_title": "강릉파크골프장 — 예약·이용료·홀 수 4칸 요약 | 파크골프링크",
+          "og_type": "article",
+          "og_image": "https://parkgolflink.kr/assets/og-default.png",
+          "og_url": "https://parkgolflink.kr/course/gangwon/gangwon-gangneung-parkgolf/"
+        },
+        "/course/chungnam/chungnam-asan-yisunsin-parkgolf/": {
+          "http": 200,
+          "imgs": 0,
+          "og_title": "이순신파크골프장 — 예약·이용료·홀 수 4칸 요약 | 파크골프링크",
+          "og_type": "article",
+          "og_image": "https://parkgolflink.kr/assets/og-default.png",
+          "og_url": "https://parkgolflink.kr/course/chungnam/chungnam-asan-yisunsin-parkgolf/"
+        },
+        "/course/chungnam/chungnam-seosan-parkgolf/": {
+          "http": 200,
+          "imgs": 0,
+          "og_title": "서산파크골프장 — 예약·이용료·홀 수 4칸 요약 | 파크골프링크",
+          "og_type": "article",
+          "og_image": "https://parkgolflink.kr/assets/og-default.png",
+          "og_url": "https://parkgolflink.kr/course/chungnam/chungnam-seosan-parkgolf/"
+        },
+        "/course/jeonbuk/jeonbuk-iksan-mokcheon-parkgolf/": {
+          "http": 200,
+          "imgs": 0,
+          "og_title": "목천지구 파크골프장 — 예약·이용료·홀 수 4칸 요약 | 파크골프링크",
+          "og_type": "article",
+          "og_image": "https://parkgolflink.kr/assets/og-default.png",
+          "og_url": "https://parkgolflink.kr/course/jeonbuk/jeonbuk-iksan-mokcheon-parkgolf/"
+        },
+        "/course/jeonbuk/jeonbuk-gunsan-susong-parkgolf/": {
+          "http": 200,
+          "imgs": 0,
+          "og_title": "수송체육공원 파크골프장 — 예약·이용료·홀 수 4칸 요약 | 파크골프링크",
+          "og_type": "article",
+          "og_image": "https://parkgolflink.kr/assets/og-default.png",
+          "og_url": "https://parkgolflink.kr/course/jeonbuk/jeonbuk-gunsan-susong-parkgolf/"
+        },
+        "/course/jeonnam/jeonnam-suncheon-oeseo-parkgolf/": {
+          "http": 200,
+          "imgs": 0,
+          "og_title": "외서 파크골프장 — 예약·이용료·홀 수 4칸 요약 | 파크골프링크",
+          "og_type": "article",
+          "og_image": "https://parkgolflink.kr/assets/og-default.png",
+          "og_url": "https://parkgolflink.kr/course/jeonnam/jeonnam-suncheon-oeseo-parkgolf/"
+        },
+        "/course/gyeongbuk/gyeongbuk-gumi-parkgolf/": {
+          "http": 200,
+          "imgs": 0,
+          "og_title": "구미파크골프장 — 예약·이용료·홀 수 4칸 요약 | 파크골프링크",
+          "og_type": "article",
+          "og_image": "https://parkgolflink.kr/assets/og-default.png",
+          "og_url": "https://parkgolflink.kr/course/gyeongbuk/gyeongbuk-gumi-parkgolf/"
+        },
+        "/course/gyeongnam/gyeongnam-jinju-songbaek-parkgolf/": {
+          "http": 200,
+          "imgs": 0,
+          "og_title": "송백지구 파크골프장 — 예약·이용료·홀 수 4칸 요약 | 파크골프링크",
+          "og_type": "article",
+          "og_image": "https://parkgolflink.kr/assets/og-default.png",
+          "og_url": "https://parkgolflink.kr/course/gyeongnam/gyeongnam-jinju-songbaek-parkgolf/"
+        },
+        "/course/gyeongnam/gyeongnam-gimhae-hallim-sulmoe-parkgolf/": {
+          "http": 200,
+          "imgs": 0,
+          "og_title": "한림술뫼파크골프장 — 예약·이용료·홀 수 4칸 요약 | 파크골프링크",
+          "og_type": "article",
+          "og_image": "https://parkgolflink.kr/assets/og-default.png",
+          "og_url": "https://parkgolflink.kr/course/gyeongnam/gyeongnam-gimhae-hallim-sulmoe-parkgolf/"
+        },
+        "/course/jeju/jeju-aradong-parkgolf/": {
+          "http": 200,
+          "imgs": 0,
+          "og_title": "아라동파크골프장 — 예약·이용료·홀 수 4칸 요약 | 파크골프링크",
+          "og_type": "article",
+          "og_image": "https://parkgolflink.kr/assets/og-default.png",
+          "og_url": "https://parkgolflink.kr/course/jeju/jeju-aradong-parkgolf/"
+        },
+        "/course/gangwon/gangwon-namdaecheon-parkgolf/": {
+          "http": 200,
+          "imgs": 0,
+          "og_title": "남대천파크골프장 — 예약·이용료·홀 수 4칸 요약 | 파크골프링크",
+          "og_type": "article",
+          "og_image": "https://parkgolflink.kr/assets/og-default.png",
+          "og_url": "https://parkgolflink.kr/course/gangwon/gangwon-namdaecheon-parkgolf/"
+        },
+        "/course/gangwon/gangwon-sancheoneo-parkgolf/": {
+          "http": 200,
+          "imgs": 0,
+          "og_title": "산천어 파크골프장 — 예약·이용료·홀 수 4칸 요약 | 파크골프링크",
+          "og_type": "article",
+          "og_image": "https://parkgolflink.kr/assets/og-default.png",
+          "og_url": "https://parkgolflink.kr/course/gangwon/gangwon-sancheoneo-parkgolf/"
+        },
+        "/course/gyeonggi/gyeonggi-seongjeo-parkgolf/": {
+          "http": 200,
+          "imgs": 0,
+          "og_title": "성저파크골프장 — 예약·이용료·홀 수 4칸 요약 | 파크골프링크",
+          "og_type": "article",
+          "og_image": "https://parkgolflink.kr/assets/og-default.png",
+          "og_url": "https://parkgolflink.kr/course/gyeonggi/gyeonggi-seongjeo-parkgolf/"
+        },
+        "/course/gyeonggi/gyeonggi-seongnam-parkgolf/": {
+          "http": 200,
+          "imgs": 0,
+          "og_title": "성남시파크골프장 — 예약·이용료·홀 수 4칸 요약 | 파크골프링크",
+          "og_type": "article",
+          "og_image": "https://parkgolflink.kr/assets/og-default.png",
+          "og_url": "https://parkgolflink.kr/course/gyeonggi/gyeonggi-seongnam-parkgolf/"
+        },
+        "/course/gyeonggi/gyeonggi-dangjeong-parkgolf/": {
+          "http": 200,
+          "imgs": 0,
+          "og_title": "당정근린공원 파크골프장 — 예약·이용료·홀 수 4칸 요약 | 파크골프링크",
+          "og_type": "article",
+          "og_image": "https://parkgolflink.kr/assets/og-default.png",
+          "og_url": "https://parkgolflink.kr/course/gyeonggi/gyeonggi-dangjeong-parkgolf/"
+        },
+        "/course/seoul/seoul-dongjak-parkgolf/": {
+          "http": 200,
+          "imgs": 0,
+          "og_title": "동작파크골프장 — 예약·이용료·홀 수 4칸 요약 | 파크골프링크",
+          "og_type": "article",
+          "og_image": "https://parkgolflink.kr/assets/og-default.png",
+          "og_url": "https://parkgolflink.kr/course/seoul/seoul-dongjak-parkgolf/"
+        },
+        "/course/gyeonggi/gyeonggi-siheung-huimang-park-parkgolf/": {
+          "http": 200,
+          "imgs": 0,
+          "og_title": "시흥 희망공원 파크골프장 — 예약·이용료·홀 수 4칸 요약 | 파크골프링크",
+          "og_type": "article",
+          "og_image": "https://parkgolflink.kr/assets/og-default.png",
+          "og_url": "https://parkgolflink.kr/course/gyeonggi/gyeonggi-siheung-huimang-park-parkgolf/"
+        },
+        "/course/gangwon/gangwon-donghae-mureung-parkgolf/": {
+          "http": 200,
+          "imgs": 0,
+          "og_title": "동해무릉파크골프장 — 예약·이용료·홀 수 4칸 요약 | 파크골프링크",
+          "og_type": "article",
+          "og_image": "https://parkgolflink.kr/assets/og-default.png",
+          "og_url": "https://parkgolflink.kr/course/gangwon/gangwon-donghae-mureung-parkgolf/"
+        },
+        "/course/daejeon/daejeon-yudeungcheon-parkgolf/": {
+          "http": 200,
+          "imgs": 0,
+          "og_title": "유등천 파크골프장 — 예약·이용료·홀 수 4칸 요약 | 파크골프링크",
+          "og_type": "article",
+          "og_image": "https://parkgolflink.kr/assets/og-default.png",
+          "og_url": "https://parkgolflink.kr/course/daejeon/daejeon-yudeungcheon-parkgolf/"
+        },
+        "/course/jeonbuk/jeonbuk-jeongeup-sintaein-parkgolf/": {
+          "http": 200,
+          "imgs": 0,
+          "og_title": "정읍 신태인파크골프장 — 예약·이용료·홀 수 4칸 요약 | 파크골프링크",
+          "og_type": "article",
+          "og_image": "https://parkgolflink.kr/assets/og-default.png",
+          "og_url": "https://parkgolflink.kr/course/jeonbuk/jeonbuk-jeongeup-sintaein-parkgolf/"
+        },
+        "/course/gyeongbuk/gyeongbuk-gyeongju-parkgolf-2/": {
+          "http": 200,
+          "imgs": 0,
+          "og_title": "경주파크골프장 2구장 — 예약·이용료·홀 수 4칸 요약 | 파크골프링크",
+          "og_type": "article",
+          "og_image": "https://parkgolflink.kr/assets/og-default.png",
+          "og_url": "https://parkgolflink.kr/course/gyeongbuk/gyeongbuk-gyeongju-parkgolf-2/"
+        },
+        "/course/gyeongnam/gyeongnam-miryang-sanoe-parkgolf/": {
+          "http": 200,
+          "imgs": 0,
+          "og_title": "밀양 산외파크골프장 — 예약·이용료·홀 수 4칸 요약 | 파크골프링크",
+          "og_type": "article",
+          "og_image": "https://parkgolflink.kr/assets/og-default.png",
+          "og_url": "https://parkgolflink.kr/course/gyeongnam/gyeongnam-miryang-sanoe-parkgolf/"
+        },
+        "/course/daegu/daegu-dalseong-jincheoncheon-parkgolf/": {
+          "http": 200,
+          "imgs": 0,
+          "og_title": "대구 달성 진천천 파크골프장 — 예약·이용료·홀 수 4칸 요약 | 파크골프링크",
+          "og_type": "article",
+          "og_image": "https://parkgolflink.kr/assets/og-default.png",
+          "og_url": "https://parkgolflink.kr/course/daegu/daegu-dalseong-jincheoncheon-parkgolf/"
+        },
+        "/theme/free/": {
+          "http": 200,
+          "imgs": 0,
+          "og_title": "무료 파크골프장 15곳 — 테마별 구장 | 파크골프링크",
+          "og_type": "website",
+          "og_image": "https://parkgolflink.kr/assets/og-default.png",
+          "og_url": "https://parkgolflink.kr/theme/free/"
+        },
+        "/theme/non-resident/": {
+          "http": 200,
+          "imgs": 0,
+          "og_title": "관외 이용 가능 파크골프장 12곳 — 테마별 구장 | 파크골프링크",
+          "og_type": "website",
+          "og_image": "https://parkgolflink.kr/assets/og-default.png",
+          "og_url": "https://parkgolflink.kr/theme/non-resident/"
+        },
+        "/theme/online-reservation/": {
+          "http": 200,
+          "imgs": 0,
+          "og_title": "온라인 예약 가능 파크골프장 34곳 — 테마별 구장 | 파크골프링크",
+          "og_type": "website",
+          "og_image": "https://parkgolflink.kr/assets/og-default.png",
+          "og_url": "https://parkgolflink.kr/theme/online-reservation/"
+        },
+        "/theme/open-monday/": {
+          "http": 200,
+          "imgs": 0,
+          "og_title": "월요일 여는 파크골프장 8곳 — 테마별 구장 | 파크골프링크",
+          "og_type": "website",
+          "og_image": "https://parkgolflink.kr/assets/og-default.png",
+          "og_url": "https://parkgolflink.kr/theme/open-monday/"
+        }
+      }
+    }
+  },
+  "not_found_page": {
+    "m360": {
+      "/no-such-page-check/": {
+        "http_status": 404,
+        "console_errors": 0,
+        "console_404_notice": [
+          "Failed to load resource: the server responded with a status of 404 (Not Found)"
+        ],
+        "page_errors": 0,
+        "asset_errors": [],
+        "request_failed": [],
+        "title": "페이지를 찾을 수 없습니다 — 파크골프링크",
+        "robots": "noindex,nofollow",
+        "h1": "페이지를 찾을 수 없습니다",
+        "h1Visible": true,
+        "buttons": [
+          {
+            "text": "홈으로 가기",
+            "href": "/",
+            "height": 56,
+            "width": 320
+          },
+          {
+            "text": "구장 찾기",
+            "href": "/region/",
+            "height": 56,
+            "width": 320
+          }
+        ],
+        "headerBrand": true,
+        "footer": true,
+        "ogImage": "https://parkgolflink.kr/assets/og-default.png",
+        "imgCount": 0,
+        "brokenImgs": [],
+        "missingAlt": [],
+        "overflowPx": 0,
+        "bodyFont": 17,
+        "forbidden": 0,
+        "cssLoaded": true
+      },
+      "/no-such-page-check/deep/path/": {
+        "http_status": 404,
+        "console_errors": 0,
+        "console_404_notice": [
+          "Failed to load resource: the server responded with a status of 404 (Not Found)"
+        ],
+        "page_errors": 0,
+        "asset_errors": [],
+        "request_failed": [],
+        "title": "페이지를 찾을 수 없습니다 — 파크골프링크",
+        "robots": "noindex,nofollow",
+        "h1": "페이지를 찾을 수 없습니다",
+        "h1Visible": true,
+        "buttons": [
+          {
+            "text": "홈으로 가기",
+            "href": "/",
+            "height": 56,
+            "width": 320
+          },
+          {
+            "text": "구장 찾기",
+            "href": "/region/",
+            "height": 56,
+            "width": 320
+          }
+        ],
+        "headerBrand": true,
+        "footer": true,
+        "ogImage": "https://parkgolflink.kr/assets/og-default.png",
+        "imgCount": 0,
+        "brokenImgs": [],
+        "missingAlt": [],
+        "overflowPx": 0,
+        "bodyFont": 17,
+        "forbidden": 0,
+        "cssLoaded": true
+      }
+    },
+    "pc1280": {
+      "/no-such-page-check/": {
+        "http_status": 404,
+        "console_errors": 0,
+        "console_404_notice": [
+          "Failed to load resource: the server responded with a status of 404 (Not Found)"
+        ],
+        "page_errors": 0,
+        "asset_errors": [],
+        "request_failed": [],
+        "title": "페이지를 찾을 수 없습니다 — 파크골프링크",
+        "robots": "noindex,nofollow",
+        "h1": "페이지를 찾을 수 없습니다",
+        "h1Visible": true,
+        "buttons": [
+          {
+            "text": "홈으로 가기",
+            "href": "/",
+            "height": 56,
+            "width": 320
+          },
+          {
+            "text": "구장 찾기",
+            "href": "/region/",
+            "height": 56,
+            "width": 320
+          }
+        ],
+        "headerBrand": true,
+        "footer": true,
+        "ogImage": "https://parkgolflink.kr/assets/og-default.png",
+        "imgCount": 0,
+        "brokenImgs": [],
+        "missingAlt": [],
+        "overflowPx": 0,
+        "bodyFont": 17,
+        "forbidden": 0,
+        "cssLoaded": true
+      },
+      "/no-such-page-check/deep/path/": {
+        "http_status": 404,
+        "console_errors": 0,
+        "console_404_notice": [
+          "Failed to load resource: the server responded with a status of 404 (Not Found)"
+        ],
+        "page_errors": 0,
+        "asset_errors": [],
+        "request_failed": [],
+        "title": "페이지를 찾을 수 없습니다 — 파크골프링크",
+        "robots": "noindex,nofollow",
+        "h1": "페이지를 찾을 수 없습니다",
+        "h1Visible": true,
+        "buttons": [
+          {
+            "text": "홈으로 가기",
+            "href": "/",
+            "height": 56,
+            "width": 320
+          },
+          {
+            "text": "구장 찾기",
+            "href": "/region/",
+            "height": 56,
+            "width": 320
+          }
+        ],
+        "headerBrand": true,
+        "footer": true,
+        "ogImage": "https://parkgolflink.kr/assets/og-default.png",
+        "imgCount": 0,
+        "brokenImgs": [],
+        "missingAlt": [],
+        "overflowPx": 0,
+        "bodyFont": 17,
+        "forbidden": 0,
+        "cssLoaded": true
+      }
+    }
+  },
+  "og_image": {
+    "status": 200,
+    "content_type": "image/png",
+    "bytes": 114755,
+    "size": [
+      1200,
+      630
+    ]
+  },
+  "failures": [],
+  "page_404_in_sitemap": false,
+  "passed": true
+}

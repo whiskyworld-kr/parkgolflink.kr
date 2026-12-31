@@ -1,11 +1,14 @@
-=== parkgolflink (파크골프링크) H4 build (PG-H4-VERIFIED50-20261231) ===
+=== parkgolflink (파크골프링크) build (PG-BENCHMARK-2SITES-PRE-POST-20261231 + PG-H4-PRE-ADSENSE, 2026-12-31) ===
 policy5: 5
 region17: 17 (+ index 1)
 guide15: 15 (+ index 1)
 course: 50 VERIFIED / 4 excluded (leaked 0)
-html files: 89 / sitemap urls: 89
+theme4: 4 → /theme/free/ 15곳, /theme/non-resident/ 12곳, /theme/online-reservation/ 34곳, /theme/open-monday/ 8곳
+html files: 93 / sitemap urls: 93
 robots.txt: Allow: / + Sitemap: https://parkgolflink.kr/sitemap.xml
-index,follow meta on all html: 89/89 (missing 0, noindex left 0)
+index,follow meta on all html: 93/93 (missing 0, noindex left 0)
+og tags on all html: 93/93 (og:title/og:description/og:image/og:type/og:url), og:image /assets/og-default.png 1200x630
+404.html: present, robots noindex,nofollow, not in sitemap (extra page, html count 93 unchanged)
 forbidden word hits: dist=0 project=0
 notice banners: 21 / discount badges: 7
 guides verified: 15/15

@@ -27,6 +27,39 @@
   "index_meta_missing": 0,
   "forbidden_word_hits_dist": 0,
   "forbidden_word_hits_project": 0,
+  "og": {
+    "required": [
+      "og:title",
+      "og:description",
+      "og:image",
+      "og:type",
+      "og:url"
+    ],
+    "pages_with_all_og": 93,
+    "counts": {
+      "og:title": 93,
+      "og:description": 93,
+      "og:image": 93,
+      "og:type": 93,
+      "og:url": 93
+    },
+    "og_image": "/assets/og-default.png",
+    "og_image_url": "https://parkgolflink.kr/assets/og-default.png",
+    "og_image_size": [
+      1200,
+      630
+    ],
+    "og_image_bytes": 114755
+  },
+  "page_404": {
+    "path": "404.html",
+    "robots_meta": "noindex,nofollow",
+    "in_sitemap": false,
+    "buttons": [
+      "홈으로 가기 -> /",
+      "구장 찾기 -> /region/"
+    ]
+  },
   "notice_banners": 21,
   "notice_banner_slugs": [
     "incheon-songdo-parkgolf",
