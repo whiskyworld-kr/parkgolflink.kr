@@ -64,6 +64,16 @@ P03_HOME_OLD = [
 TECH_TOKENS = ["UNKNOWN", "UNVERIFIED", "NEED_REVIEW", "VERIFIED_CANDIDATE", "null", "index,follow", "sitemap.xml", "robots.txt"]
 UNKNOWN_PHRASE = "전화 확인 필요"
 
+# PG-AI-COPYFIX-20270101 course_detail — 구장 상세 50p 카피 자연화 회귀 검사
+COURSE_OLD_PHRASES = [
+    "4칸 요약", "예약 가능 여부", "관외 이용 가능", "이용료·무료 여부", "홀 수·규모",
+    "휴장일 · 월요일", "최종 확인일:", "공식 출처 확인 구장", "(공식 출처 확인)",
+    "방문 전 아래 공식 출처에서 최신 안내를 확인하세요", "일부 항목은 공식 출처에서 확인되지 않아",
+    "공식 출처에 이용요금이 명시되지 않음",
+]
+COURSE_LABELS = ["예약", "타지역 주민", "이용료", "홀 수"]
+PHONE_GLUED_RE = re.compile(r"-\d{4}[가-힣]|[가-힣]\d{2,4}-\d{3,4}")
+
 REPRESENTATIVE = [
     "/",
     "/region/",
@@ -115,6 +125,20 @@ def dist_scan() -> dict:
     course_pages = sorted(k for k in docs if k.startswith("/course/"))
     region_pages = sorted(k for k in docs if k.startswith("/region/") and k != "/region/")
     theme_pages = sorted(k for k in docs if k.startswith("/theme/"))
+    course_vis = "\n".join(vis[k] for k in course_pages)
+    fee_unknown_pages = [
+        f"/course/{c['region']}/{c['slug']}/"
+        for c in json.loads((ROOT / "data" / "courses.json").read_text(encoding="utf-8"))["courses"]
+        if c.get("status") == "VERIFIED" and c["summary"]["fee"]["label"] == "미확인"
+    ]
+    phone_glued = []
+    for k in course_pages:
+        m = re.search(r"<dt>대표전화</dt><dd>(.*?)</dd></div>", docs[k], re.S)
+        if not m:
+            continue
+        dd_text = html.unescape(re.sub(r"<[^>]+>", "", m.group(1)))
+        if PHONE_GLUED_RE.search(dd_text):
+            phone_glued.append(k)
 
     out = {
         "html_files": len(html_files),
@@ -147,6 +171,19 @@ def dist_scan() -> dict:
         "page_404_has_banned_or_unknown": ("미확인" in page404) or ("확인 필요" in page404.replace(UNKNOWN_PHRASE, "")),
         "sitemap_has_404": "/404.html" in (DIST / "sitemap.xml").read_text(encoding="utf-8"),
         "robots_txt": (DIST / "robots.txt").read_text(encoding="utf-8").strip(),
+        # PG-AI-COPYFIX-20270101 course_detail — 구장 상세 50p 카피 자연화 회귀
+        "course_old_phrase_hits": {x: course_vis.count(x) for x in COURSE_OLD_PHRASES if course_vis.count(x)},
+        "course_total_holes_hits": len(re.findall(r"총 \d+홀", course_vis)),
+        "course_summary_title_count": course_vis.count("예약·요금 한눈에"),
+        "course_summary_labels_bad": [
+            k for k in course_pages
+            if re.findall(r'<dt class="sum-cell__label">(.*?)</dt>', docs[k]) != COURSE_LABELS
+        ],
+        "course_chip_bad": [k for k in course_pages if "2026년 12월 31일 확인" not in vis[k]],
+        "course_phone_glued": phone_glued,
+        "course_fee_unknown_pages": len(fee_unknown_pages),
+        "course_fee_hint_missing": [k for k in fee_unknown_pages if "요금은 전화로 확인해 주세요" not in vis[k]],
+        "course_phone_check_not_natural": [k for k in fee_unknown_pages if "운영기관에 전화로 문의해 주세요" in vis[k]],
     }
     return out
 
@@ -326,6 +363,18 @@ def main() -> int:
         failures.append("금지어/기술 토큰 남음")
     if scan["html_files"] != 93 or scan["sitemap_urls"] != 93 or scan["sitemap_has_404"]:
         failures.append("페이지/사이트맵 수 이상")
+    if scan["course_old_phrase_hits"] or scan["course_total_holes_hits"]:
+        failures.append(f"course 옛 문구 남음: {scan['course_old_phrase_hits']} / 총N홀 {scan['course_total_holes_hits']}")
+    if scan["course_summary_title_count"] != scan["course_pages"]:
+        failures.append(f"course 요약 제목 {scan['course_summary_title_count']} != {scan['course_pages']}")
+    if scan["course_summary_labels_bad"] or scan["course_chip_bad"]:
+        failures.append(f"course 라벨/칩 이상: labels={scan['course_summary_labels_bad'][:5]} chip={scan['course_chip_bad'][:5]}")
+    if scan["course_phone_glued"]:
+        failures.append(f"course 전화번호 붙음: {scan['course_phone_glued'][:5]}")
+    if scan["course_fee_hint_missing"] or scan["course_phone_check_not_natural"]:
+        failures.append(
+            f"course 요금 전화 안내 누락: missing={scan['course_fee_hint_missing'][:5]} old={scan['course_phone_check_not_natural'][:5]}"
+        )
 
     report = {"result": "PASS" if not failures else "FAIL", "failures": failures, "dist_scan": scan, "playwright": pw}
     QA_DIR.mkdir(parents=True, exist_ok=True)
@@ -338,6 +387,12 @@ def main() -> int:
     print(f"P0-3 home new sentence: {scan['p03_home_has_new_sentence']} | old sentence: {scan['p03_old_sentence_count']} | home old meta: {scan['p03_home_old_meta']}")
     print(f"P0-4 미확인={scan['unknown_mihwakin_total']} 확인 필요 total={scan['check_need_total']} 전화 확인 필요={scan['phone_check_total']} (그 외 {scan['check_need_excluding_phone']}) on {scan['phone_check_pages']} pages")
     print(f"banned={scan['banned_char_hits']} tech_tokens={scan['tech_token_hits']}")
+    print(
+        f"course: 옛문구={scan['course_old_phrase_hits']} 총N홀={scan['course_total_holes_hits']} "
+        f"제목={scan['course_summary_title_count']}/{scan['course_pages']} 라벨이상={len(scan['course_summary_labels_bad'])} "
+        f"칩이상={len(scan['course_chip_bad'])} 전화붙음={len(scan['course_phone_glued'])} "
+        f"요금전화안내={scan['course_fee_unknown_pages'] - len(scan['course_fee_hint_missing'])}/{scan['course_fee_unknown_pages']}"
+    )
     for name, v in pw["viewports"].items():
         print(f"[{name}] pages={v['pages']} overflow max={v['max_overflow_px']}px console_err={v['console_errors']} page_err={v['page_errors']} http>=400={v['http_ge_400']} | 미확인={v['mihwakin_hits']} 확인필요(전화 외)={v['check_need_excl_phone']} 전화확인필요={v['phone_check_hits']} source_note_pages={v['source_note_pages']}/{v['pages']}")
     print(f"FAILURES: {len(failures)}")

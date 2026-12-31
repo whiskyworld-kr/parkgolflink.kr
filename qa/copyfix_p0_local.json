@@ -58,10 +58,19 @@
     "tech_token_hits": 0,
     "page_404_has_banned_or_unknown": false,
     "sitemap_has_404": false,
-    "robots_txt": "User-agent: *\nAllow: /\nSitemap: https://parkgolflink.kr/sitemap.xml"
+    "robots_txt": "User-agent: *\nAllow: /\nSitemap: https://parkgolflink.kr/sitemap.xml",
+    "course_old_phrase_hits": {},
+    "course_total_holes_hits": 0,
+    "course_summary_title_count": 50,
+    "course_summary_labels_bad": [],
+    "course_chip_bad": [],
+    "course_phone_glued": [],
+    "course_fee_unknown_pages": 7,
+    "course_fee_hint_missing": [],
+    "course_phone_check_not_natural": []
   },
   "playwright": {
-    "base_url": "http://127.0.0.1:40593",
+    "base_url": "http://127.0.0.1:46259",
     "viewports": {
       "m360": {
         "pages": 18,

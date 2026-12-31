@@ -1,11 +1,11 @@
 <nav aria-label="위치"><ol class="crumbs"><li><a href="/">홈</a></li><li><a href="/region/">지역별 구장</a></li><li><a href="/region/{{REGION_CODE}}/">{{REGION_NAME}}</a></li><li><span aria-current="page">{{COURSE_NAME}}</span></li></ol></nav>
 <div class="page-head course-hero">
-  <p class="eyebrow">{{REGION_NAME}} · 공식 출처 확인 구장</p>
+  <p class="eyebrow">지역별 구장 · {{REGION_SHORT}}</p>
   <h1>{{COURSE_NAME}}</h1>
   <p class="lead">{{LEAD_LINE}}</p>
   <div class="meta-row">
     {{OPERATOR_CHIP}}
-    <span class="meta-chip meta-chip--verified">최종 확인일: {{VERIFIED_AT}}</span>
+    <span class="meta-chip meta-chip--verified">{{CONFIRMED_LINE}}</span>
   </div>
 </div>
 
@@ -15,9 +15,7 @@
 
 {{INFO_CARD}}
 
-<div class="detail">
-  {{DETAIL_BODY}}
-</div>
+{{DETAIL_BODY}}
 
 {{RELATED_GUIDES}}
 

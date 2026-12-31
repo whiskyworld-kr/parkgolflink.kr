@@ -55,7 +55,7 @@
     "tech_token_hits": 0
   },
   "playwright": {
-    "base_url": "http://127.0.0.1:48741",
+    "base_url": "http://127.0.0.1:56959",
     "failures": [],
     "checks": {
       "filter_counts": {

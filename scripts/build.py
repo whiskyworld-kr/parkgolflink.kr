@@ -76,6 +76,47 @@ UNKNOWN_LABEL = "미확인"
 PHONE_CHECK_LABEL = "전화 확인 필요"
 PHONE_CHECK_DETAIL = "운영기관에 전화로 문의해 주세요"
 
+# PG-AI-COPYFIX-20270101 course_detail — 4칸 요약 라벨·제목과 모르는 값 안내를 사람 말로.
+# (홈·지역·테마 목록 카드의 미니칸 라벨은 이번 라운드 범위 밖이라 그대로 둔다.)
+SUMMARY_LABELS = {
+    "reservation": "예약",
+    "nonresident": "타지역 주민",
+    "fee": "이용료",
+    "size": "홀 수",
+}
+UNKNOWN_CELL_DETAIL = {
+    "reservation": "예약 방법은 전화로 확인해 주세요",
+    "nonresident": "타지역 주민 이용 가능 여부는 전화로 확인해 주세요",
+    "fee": "요금은 전화로 확인해 주세요",
+    "size": "홀 수는 전화로 확인해 주세요",
+}
+# 값 라벨만 되풀이하는 요약 상세는 화면에서 뺀다.
+RESERVATION_PLAIN_DETAILS = {"온라인 예약제", "온라인·현장 혼합 운영", "현장 선착순 입장", "전화 예약"}
+
+# 공문서투 휴장일 문구를 사람 말로 바꿔 보여 준다(데이터는 그대로). 키는 구장 slug.
+CLOSED_NOTE_DISPLAY = {
+    "daegu-bullo-parkgolf": "정기 휴장일은 대구광역시의회 연구보고서에 없으니 방문 전 전화로 확인해 주세요",
+    "chungnam-seosan-parkgolf": "휴관일 정보가 공유누리 공식 자료에 없으니 방문 전 전화로 확인해 주세요",
+    "jeonbuk-iksan-mokcheon-parkgolf": (
+        "익산시 조례상 휴관일은 노동절(5월 1일)이고, 매주 월요일 휴장 여부는 전화로 확인해 주세요"
+    ),
+    "jeonbuk-gunsan-susong-parkgolf": "정기 휴장일 정보가 공식 자료에 없으니 방문 전 전화로 확인해 주세요",
+    "gyeongbuk-gumi-parkgolf": "정기 휴장일 정보가 공식 자료에 없으니 방문 전 전화로 확인해 주세요",
+    "gyeongnam-jinju-songbaek-parkgolf": (
+        "토·일·공휴일과 구장별 휴장일을 뺀 평일 예약 (요일별 휴장일은 전화로 확인해 주세요)"
+    ),
+    "gangwon-namdaecheon-parkgolf": "휴장일 정보가 공식 시설정보에 없으니 방문 전 전화로 확인해 주세요",
+    "gyeonggi-seongjeo-parkgolf": "휴장일 정보가 공식 시설안내에 없으니 방문 전 전화로 확인해 주세요",
+    "yangpyeong": "따로 정한 정기 휴장일 없음 (매일 09:00~18:00 운영)",
+    "gumi-dongnak": "정기 휴관 없음 (평일·토·일·공휴일 운영)",
+    "seoul-seonam-water-reclamation-parkgolf": (
+        "매주 월요일, 설·추석 연휴, 동절기(1~3월) 휴장 (개장 4월 1일~12월 31일)"
+    ),
+    "gyeongnam-miryang-sanoe-parkgolf": (
+        "매주 월요일, 설연휴 2일, 추석연휴 2일 (명절 휴무는 여건에 따라 조정·단축될 수 있습니다)"
+    ),
+}
+
 
 def summary_item_is_unknown(item: dict) -> bool:
     return item.get("label") == UNKNOWN_LABEL or "확인 필요" in str(item.get("detail", ""))
@@ -387,38 +428,55 @@ def tone_for(key: str, label: str) -> str:
     return table.get((key, label), "info")
 
 
+def summary_cell_display(course: dict, key: str) -> tuple[str, str, str, str]:
+    """4칸 요약 한 칸 — 라벨은 사람 말로, 값 라벨만 되풀이하는 상세는 뺀다."""
+    item = course["summary"][key]
+    label = SUMMARY_LABELS[key]
+    if summary_item_is_unknown(item):
+        return label, PHONE_CHECK_LABEL, UNKNOWN_CELL_DETAIL[key], "muted"
+    value = str(item["label"]).strip()
+    detail = str(item["detail"]).strip()
+    if key == "reservation":
+        if detail in RESERVATION_PLAIN_DETAILS:
+            detail = ""
+        elif value == "전화 문의" and detail.startswith("전화문의(") and detail.endswith(")"):
+            detail = detail[len("전화문의("):-1]
+        elif detail.startswith("혼합(") and detail.endswith(")"):
+            detail = detail[len("혼합("):-1]
+    elif key == "nonresident":
+        detail = detail.replace("관외(타지역) 주민", "타지역 주민").replace("관외(타지역)", "타지역 주민")
+        detail = detail.replace(" — 조건은 공식 안내 확인", " · 조건은 공식 안내에서 확인해 주세요")
+    elif key == "fee":
+        if detail == value:
+            detail = ""
+        elif detail == f"{value}(사용료 없음)":
+            detail = "사용료 없음"
+        elif detail == f"{value} 개방":
+            detail = ""
+    elif key == "size":
+        if detail == f"총 {value}":
+            detail = ""
+    return label, value, detail, tone_for(key, value)
+
+
 def summary_card_html(course: dict) -> str:
-    s = course["summary"]
+    cells = []
+    for key in SUMMARY_KEYS:
+        label, value, detail, tone = summary_cell_display(course, key)
+        detail_html = f'\n      <dd class="sum-cell__detail">{e(detail)}</dd>' if detail else ""
+        cells.append(
+            f'    <div class="sum-cell sum-cell--{tone}">\n'
+            f'      <dt class="sum-cell__label">{e(label)}</dt>\n'
+            f'      <dd class="sum-cell__value">{e(value)}</dd>'
+            f"{detail_html}\n"
+            "    </div>"
+        )
     badge = course.get("discount_badge")
     badge_html = f'<span class="summary-card__discount">{e(badge)}</span>' if badge else ""
-
-    def cell(key: str) -> tuple[str, str, str]:
-        item = s[key]
-        if summary_item_is_unknown(item):
-            return PHONE_CHECK_LABEL, PHONE_CHECK_DETAIL, "muted"
-        return item["label"], item["detail"], tone_for(key, item["label"])
-
-    res_label, res_detail, res_tone = cell("reservation")
-    nr_label, nr_detail, nr_tone = cell("nonresident")
-    fee_label, fee_detail, fee_tone = cell("fee")
-    size_label, size_detail, size_tone = cell("size")
     return render(
         "partials/summary_card.html",
-        VERIFIED_AT=e(course["verified_at"]),
-        SOURCE_NAME=e(course["official_sources"][0]["name"]),
+        CELLS="\n".join(cells),
         DISCOUNT_BADGE=badge_html,
-        RES_TONE=res_tone,
-        RES_LABEL=e(res_label),
-        RES_DETAIL=e(res_detail),
-        NR_TONE=nr_tone,
-        NR_LABEL=e(nr_label),
-        NR_DETAIL=e(nr_detail),
-        FEE_TONE=fee_tone,
-        FEE_LABEL=e(fee_label),
-        FEE_DETAIL=e(fee_detail),
-        SIZE_TONE=size_tone,
-        SIZE_LABEL=e(size_label),
-        SIZE_DETAIL=e(size_detail),
     )
 
 
@@ -612,9 +670,157 @@ def region_tiles_html(regions: list, verified_counts: dict) -> str:
     return '<ul class="region-grid" aria-label="지역 목록">\n' + "\n".join(rows) + "\n</ul>"
 
 
+DETAIL_PUNCT_RE = re.compile(r"[\s·・\-—–~〜,.。()\[\]{}'\"“”‘’…:;/%]+")
+
+
+def detail_key(text) -> str:
+    """중복 판정용 — 공백·문장부호를 빼고 붙여 쓴다."""
+    return DETAIL_PUNCT_RE.sub("", str(text or "")).lower()
+
+
+def detail_payload(line: str) -> str:
+    """'라벨 — 값' 형태 불릿에서 값만 뗀다."""
+    t = str(line)
+    return t.split(" — ", 1)[1] if " — " in t else t
+
+
+def closed_note_text(course: dict) -> str:
+    """화면에 보여 줄 휴장일 문구 — 공문서투만 사람 말로 바꾸고 사실은 그대로."""
+    note = (course.get("closed_note") or "").strip()
+    return CLOSED_NOTE_DISPLAY.get(course["slug"], note)
+
+
+# 보고서 투 문장 한 건만 사람 말로 바꿔 보여 준다(사실·숫자는 그대로).
+DETAIL_LINE_REWRITES = {
+    "지역(구미시 내) 소비 영수증 혜택: 1팀(1~4명) 기준 5만 원 이상 음식·숙박점 카드영수증 또는 현금영수증을 제시하면 사전 예약 없이 입장할 수 있다고 공식 안내에 적혀 있습니다(이용일 전일~당일 영수증).":
+    "지역(구미시 내) 소비 영수증 혜택: 1팀(1~4명) 기준 5만 원 이상 음식·숙박점 카드영수증 또는 현금영수증을 내면 사전 예약 없이 입장할 수 있습니다(이용일 전일~당일 영수증).",
+}
+
+
+def is_generic_caution(text: str) -> bool:
+    """출처 슬롯 한 줄 안내와 겹치는 상투적 주의 문장·편집 메모."""
+    t = str(text or "").strip()
+    if t.startswith("요금·예약·휴장일은 운영기관 사정으로") and "최신 안내를 확인하세요" in t:
+        return True
+    if t.startswith("운영시간·요금·예약 방식은 운영기관 사정으로") and "최신 안내를 확인하세요" in t:
+        return True
+    if "기준으로 정리했습니다" in t:
+        return True
+    if "기준입니다" in t and "최종 수정일" in t:
+        return True
+    return False
+
+
+def detail_shown_pool(course: dict) -> list[str]:
+    """4칸 요약·기본 정보·출처 한 줄에 이미 보이는 내용 — 본문에서 또 쓰지 않는다."""
+    s = course["summary"]
+    entries = []
+    for key in SUMMARY_KEYS:
+        if summary_item_is_unknown(s[key]):
+            continue
+        label, value, detail, _tone = summary_cell_display(course, key)
+        entries += [label, value, detail]
+    entries += [
+        course.get("address"),
+        course.get("hours"),
+        clean_parking_text(course.get("parking") or ""),
+        closed_note_text(course),
+        course.get("notice_banner"),
+        course.get("discount_badge"),
+        "요금과 예약 방법은 바뀔 수 있습니다. 가기 전에 구장 안내를 확인해 주세요.",
+    ]
+    out = []
+    for item in entries:
+        k = detail_key(item)
+        if k:
+            out.append(k)
+    return out
+
+
+def course_detail_sections(course: dict) -> list[dict]:
+    """구장 상세 본문 — 4칸 요약·기본 정보와 겹치는 줄을 걷어 내고 고유 사실만 남긴다.
+
+    * 정기 휴장일·운영시간 섹션은 기본 정보의 쉬는 날·운영시간 줄이 이미 보여 준다.
+    * 예약·관외 이용의 '예약 방식 — …' / '관외(타지역) 이용 — …' 불릿은 4칸 요약과 같다.
+    * 이용요금 문단·할인 불릿·전화번호 불릿·방문 전 확인 상투 문장도 이미 보이는 내용이다.
+    * 구장별 고유 정보(부별 운영시간·요금표·시설·운영수칙·예약 규칙·취소·참고 안내)는 그대로 둔다.
+    """
+    pool = detail_shown_pool(course)
+    address_key = detail_key(course.get("address") or "")
+    badge_key = detail_key(course.get("discount_badge") or "")
+    phone_digits = []
+    for val in [course.get("phone")] + [d.get("value") for d in (course.get("phone_detail") or [])]:
+        dg = digits_only(val or "")
+        if len(dg) >= 7:
+            phone_digits.append(dg)
+
+    kept = []
+    for sec in display_sections(course):
+        sid, heading = sec.get("id"), sec.get("heading")
+        if heading in ("정기 휴장일", "운영시간"):
+            continue
+        if heading == "이용요일·운영시간·휴장일":
+            # 당정근린공원처럼 이용요일·부별 시간·휴장일이 한 묶음인 고유 일정표는 통째로 둔다.
+            kept.append({
+                "id": sid,
+                "heading": heading,
+                "paragraphs": list(sec.get("paragraphs") or []),
+                "bullets": list(sec.get("bullets") or []),
+                "tables": list(sec.get("tables") or []),
+            })
+            continue
+        paragraphs = [DETAIL_LINE_REWRITES.get(p, p) for p in (sec.get("paragraphs") or []) if not is_generic_caution(p)]
+        bullets = list(sec.get("bullets") or [])
+        tables = list(sec.get("tables") or [])
+
+        new_bullets = []
+        for b in bullets:
+            payload = detail_payload(b)
+            if b.startswith("예약 방식 — ") or b.startswith("관외(타지역) 이용 — "):
+                continue
+            if badge_key and detail_key(payload) == badge_key:
+                continue
+            dg = digits_only(b)
+            if len(dg) >= 7 and any(pd in dg or dg in pd for pd in phone_digits):
+                continue
+            if sid == "facility" and b.startswith("홀 수 — "):
+                continue
+            pkey = detail_key(payload)
+            if sid == "facility":
+                if pkey and address_key and pkey in address_key:
+                    continue
+            else:
+                if pkey and any(pkey == pe or (len(pkey) >= 4 and pkey in pe) for pe in pool):
+                    continue
+                if pkey and any(pkey in detail_key(p) for p in paragraphs):
+                    continue
+            new_bullets.append(b)
+
+        new_paragraphs = []
+        for p in paragraphs:
+            pkey = detail_key(p)
+            if any(pkey == pe or (len(pkey) >= 4 and pkey in pe) for pe in pool):
+                continue
+            new_paragraphs.append(p)
+
+        if not (new_paragraphs or new_bullets or tables):
+            continue
+        kept.append({
+            "id": sid,
+            "heading": heading,
+            "paragraphs": new_paragraphs,
+            "bullets": new_bullets,
+            "tables": tables,
+        })
+    return kept
+
+
 def course_detail_html(course: dict) -> str:
+    sections = course_detail_sections(course)
+    if not sections:
+        return ""
     blocks = []
-    for s in display_sections(course):
+    for s in sections:
         parts = [f'<section class="detail-block" id="{e(s["id"])}">', f'<h2>{e(s["heading"])}</h2>']
         if s.get("paragraphs"):
             parts.append(paras_to_html(s["paragraphs"]))
@@ -624,7 +830,7 @@ def course_detail_html(course: dict) -> str:
             parts.append(tables_to_html(s["tables"]))
         parts.append("</section>")
         blocks.append("\n".join(parts))
-    return "\n".join(blocks)
+    return '<div class="detail">\n' + "\n".join(blocks) + "\n</div>"
 
 
 def extra_source_links_html(urls: list[str]) -> str:
@@ -676,11 +882,11 @@ def course_info_html(course: dict) -> str:
                 if h else f'<span class="info-tel__num">{e(val)}</span>'
             )
             extras.append(
-                f'<span class="info-tel-item"><span class="info-tel-item__label">{e(d.get("label"))}</span>{val_html}</span>'
+                f'<span class="info-tel-item"><span class="info-tel-item__label">· {e(d.get("label"))}</span> {val_html}</span>'
             )
         dd = main_tel
         if extras:
-            dd += '<span class="info-tel-list">' + "".join(extras) + "</span>"
+            dd += '\n<span class="info-tel-list">' + "\n".join(extras) + "</span>"
         rows.append(f'<div class="info-row"><dt>대표전화</dt><dd>{dd}</dd></div>')
 
     hours = (course.get("hours") or "").strip()
@@ -691,18 +897,18 @@ def course_info_html(course: dict) -> str:
     if parking:
         rows.append(f'<div class="info-row"><dt>주차</dt><dd>{e(parking)}</dd></div>')
 
-    closed_note = (course.get("closed_note") or "").strip()
+    closed_note = closed_note_text(course)
     if closed_note:
         monday = course.get("open_monday")
         if monday is True:
             badge = ' <span class="info-badge info-badge--ok">월요일 운영</span>'
-        elif monday is False:
+        elif monday is False and "월요일" not in closed_note:
+            # 휴장일 줄에 이미 '매주 월요일'이 있으면 배지로 또 쓰지 않는다.
             badge = ' <span class="info-badge info-badge--off">월요일 휴장</span>'
         else:
-            # 월요일 운영 여부를 모르면 배지를 붙이지 않는다(P0-4).
             badge = ""
         rows.append(
-            f'<div class="info-row"><dt>휴장일 · 월요일</dt><dd>{e(closed_note)}{badge}</dd></div>'
+            f'<div class="info-row"><dt>쉬는 날</dt><dd>{e(closed_note)}{badge}</dd></div>'
         )
 
     name = course["name"]
@@ -710,7 +916,6 @@ def course_info_html(course: dict) -> str:
     mailto = f"mailto:{MAILTO_TO}?subject=%5B파크골프링크%20정보수정%5D%20{quote(name, safe='')}"
     return render(
         "partials/course_info.html",
-        DATA_DATE=e(DATA_DATE),
         ROWS="\n".join(rows),
         MAILTO_HREF=e(mailto),
     )
@@ -1249,7 +1454,7 @@ def build() -> dict:
         official_urls = {s["url"] for s in c["official_sources"]}
         extra_urls = [u for u in c.get("source_urls") or [] if u not in official_urls]
         updated_dates = [s.get("page_updated") for s in c["official_sources"] if s.get("page_updated")]
-        verified_text = f'{c["verified_at"]} (공식 출처 확인)'
+        verified_text = c["verified_at"]
         if updated_dates:
             verified_text += f' · 공식 페이지 최신 수정일 {", ".join(updated_dates)}'
         course_source_rows = [("공식 출처", source_links)]
@@ -1258,32 +1463,27 @@ def build() -> dict:
         course_source_rows.append(("최종 확인일", e(verified_text)))
         lead_line = (c.get("address") or "").strip()
         if not lead_line:
-            closed_days = (c.get("closed_days") or "").strip()
-            if closed_days and not has_unknown_marker(closed_days):
-                lead_line = f'정기 휴장일 · {closed_days}'
-            else:
-                lead_line = f'{r["name"]} 공식 출처 확인 구장'
+            lead_line = f'{r["name"]}에 있는 {c["name"]}입니다.'
         operator_chip = f'<span class="meta-chip">운영기관 {e(c["operator"])}</span>' if c.get("operator") else ""
-        discount_chip = (
-            f'<span class="meta-chip meta-chip--discount">{e(c["discount_badge"])}</span>'
-            if c.get("discount_badge") else ""
-        )
         b.write_page(
             f"/course/{c['region']}/{c['slug']}/",
-            title=f"{c['name']} — 예약·이용료·홀 수 4칸 요약 | 파크골프링크",
-            description=f"{c['name']} ({r['name']}) 공식 출처 확인 정보. 주소·대표전화·운영시간·주차·휴장일과 예약·관외 이용·이용료·홀 수를 정리했습니다.",
+            title=f"{c['name']} — 예약·요금·홀 수 한눈에 | 파크골프링크",
+            description=(
+                f"{c['name']} ({r['name']})의 주소·대표전화·운영시간·주차·쉬는 날과 "
+                "예약·타지역 주민 이용·이용료·홀 수를 정리했습니다."
+            ),
             active="region",
             back_parent=f"/region/{c['region']}/",
             content=render(
                 "pages/course.html",
                 REGION_CODE=e(c["region"]),
                 REGION_NAME=e(r["name"]),
+                REGION_SHORT=e(r["short"]),
                 COURSE_NAME=e(c["name"]),
                 LEAD_LINE=e(lead_line),
                 OPERATOR_CHIP=operator_chip,
-                DISCOUNT_CHIP=discount_chip,
+                CONFIRMED_LINE=e(f'{korean_date(c["verified_at"])} 확인'),
                 NOTICE_BANNER=notice_banner_html(c),
-                VERIFIED_AT=e(c["verified_at"]),
                 SUMMARY_CARD=summary_card_html(c),
                 INFO_CARD=course_info_html(c),
                 DETAIL_BODY=course_detail_html(c),
