@@ -852,16 +852,12 @@ def guide_table_html(table: dict) -> str:
     )
 
 
-def guide_summary_html(guide: dict) -> str:
-    lines = guide.get("summary_3lines") or []
-    if not lines:
-        return ""
-    items = "\n".join(f"    <li>{e(x)}</li>" for x in lines)
-    return (
-        '<section class="guide-summary" aria-labelledby="guide-summary-title">\n'
-        '  <h2 class="guide-summary__title" id="guide-summary-title">한눈에 보기</h2>\n'
-        f'  <ul class="guide-summary__list">\n{items}\n  </ul>\n'
-        "</section>"
+def guide_faq_answer_html(text: str) -> str:
+    """FAQ 답변 이스케이프 + 문의하기 링크 토큰만 허용."""
+    out = e(text)
+    return out.replace(
+        "{{CONTACT_LINK}}",
+        '<a class="inline-link" href="/contact.html">문의하기</a>',
     )
 
 
@@ -870,8 +866,9 @@ def guide_body_html(guide: dict) -> str:
     i = 0
     if guide.get("table"):
         i += 1
+        table_title = guide.get("table_title") or "표로 보기"
         blocks.append(
-            f'<section class="guide-sec" id="sec-{i}">\n<h2>표로 보기</h2>\n'
+            f'<section class="guide-sec" id="sec-{i}">\n<h2>{e(table_title)}</h2>\n'
             f'{guide_table_html(guide["table"])}\n</section>'
         )
     for s in guide.get("sections", []):
@@ -887,18 +884,26 @@ def guide_body_html(guide: dict) -> str:
         blocks.append("\n".join(parts))
     if guide.get("faq"):
         i += 1
-        items = []
-        for f in guide["faq"]:
-            items.append(
-                '<div class="faq-item">'
-                f'<h3 class="faq-q"><span class="faq-mark" aria-hidden="true">Q</span><span>{e(f["q"])}</span></h3>'
-                f'<p class="faq-a"><span class="faq-mark faq-mark--a" aria-hidden="true">A</span><span>{e(f["a"])}</span></p>'
-                "</div>"
+        if len(guide["faq"]) == 1:
+            # 질문이 하나뿐이면 제목을 '자주 묻는 질문' 대신 그 질문으로 바꾼다.
+            f = guide["faq"][0]
+            blocks.append(
+                f'<section class="guide-sec" id="faq">\n<h2>{e(f["q"])}</h2>\n'
+                f'<p>{guide_faq_answer_html(f["a"])}</p>\n</section>'
             )
-        blocks.append(
-            '<section class="guide-sec" id="faq">\n<h2>자주 묻는 질문</h2>\n'
-            '<div class="faq-list">\n' + "\n".join(items) + "\n</div>\n</section>"
-        )
+        else:
+            items = []
+            for f in guide["faq"]:
+                items.append(
+                    '<div class="faq-item">'
+                    f'<h3 class="faq-q"><span class="faq-mark" aria-hidden="true">Q</span><span>{e(f["q"])}</span></h3>'
+                    f'<p class="faq-a"><span class="faq-mark faq-mark--a" aria-hidden="true">A</span><span>{guide_faq_answer_html(f["a"])}</span></p>'
+                    "</div>"
+                )
+            blocks.append(
+                '<section class="guide-sec" id="faq">\n<h2>자주 묻는 질문</h2>\n'
+                '<div class="faq-list">\n' + "\n".join(items) + "\n</div>\n</section>"
+            )
     return "\n".join(blocks)
 
 
@@ -1205,7 +1210,7 @@ def build() -> dict:
     b.write_page(
         "/guide/",
         title="파크골프 이용 가이드 15편 | 파크골프링크",
-        description="파크골프 입문 준비물, 기본 규칙, 점수 계산, 예약 방법, 관외 이용, 겨울철 휴장까지 15편으로 정리한 이용 가이드.",
+        description="파크골프를 처음 시작할 때 궁금한 준비물, 기본 규칙, 점수 계산, 예약 방법, 관외 이용, 겨울철 휴장을 15편에 담은 이용 가이드.",
         active="guide",
         back_parent="/",
         content=render(
@@ -1257,9 +1262,7 @@ def build() -> dict:
                 GUIDE_SUMMARY=e(g["summary"]),
                 GUIDE_NUM=str(g["order"]),
                 GUIDE_TOTAL=str(len(guides)),
-                READ_MIN=str(g.get("read_min", 3)),
                 CHECKED_DATE=e(g["checked_date"]),
-                SUMMARY_BOX=guide_summary_html(g),
                 GUIDE_BODY=guide_body_html(g),
                 SOURCE_SLOT=source_slot_html(guide_source_rows),
                 RELATED=related_html,
