@@ -1,0 +1,233 @@
+{
+  "generated_at": "2027-01-01T07:39:55+0900",
+  "cb": "1798756795",
+  "main_sha": "d211930",
+  "gh_pages_sha": "dd52365",
+  "prev_gh_pages": "3f6d24d",
+  "fails": [],
+  "card_pages_expected": 23,
+  "sitemap": {
+    "http": 200,
+    "urls": 93
+  },
+  "all_urls": {
+    "ok200": 93,
+    "index_follow": 93,
+    "noindex": 0,
+    "banned": 0,
+    "mihwakin": 0,
+    "check_need_total": 39,
+    "phone_check": 39,
+    "tech_tokens": 0,
+    "geomdung": 0,
+    "card_same_as_dist": 23,
+    "card_bad": [],
+    "non_card_same_as_dist": 70,
+    "non_card_bad": [],
+    "non_card_same_as_prev": 70,
+    "non_card_changed_since_prev": [],
+    "bad": []
+  },
+  "cards": {
+    "pages": 23,
+    "cards": 218,
+    "cta_new": 218,
+    "old_cta_in_card": 0,
+    "old_labels_in_card": 0,
+    "meta_new_prefix": 218,
+    "meta_with_fee": 193,
+    "old_meta_in_card": 0,
+    "labels_bad": [],
+    "cells_ok": 218,
+    "data_diff": [],
+    "per_page": {
+      "/": {
+        "cards": 50,
+        "fails": []
+      },
+      "/region/": {
+        "cards": 50,
+        "fails": []
+      },
+      "/region/busan/": {
+        "cards": 3,
+        "fails": []
+      },
+      "/region/chungbuk/": {
+        "cards": 1,
+        "fails": []
+      },
+      "/region/chungnam/": {
+        "cards": 3,
+        "fails": []
+      },
+      "/region/daegu/": {
+        "cards": 3,
+        "fails": []
+      },
+      "/region/daejeon/": {
+        "cards": 3,
+        "fails": []
+      },
+      "/region/gangwon/": {
+        "cards": 5,
+        "fails": []
+      },
+      "/region/gwangju/": {
+        "cards": 1,
+        "fails": []
+      },
+      "/region/gyeongbuk/": {
+        "cards": 5,
+        "fails": []
+      },
+      "/region/gyeonggi/": {
+        "cards": 7,
+        "fails": []
+      },
+      "/region/gyeongnam/": {
+        "cards": 4,
+        "fails": []
+      },
+      "/region/incheon/": {
+        "cards": 2,
+        "fails": []
+      },
+      "/region/jeju/": {
+        "cards": 1,
+        "fails": []
+      },
+      "/region/jeonbuk/": {
+        "cards": 3,
+        "fails": []
+      },
+      "/region/jeonnam/": {
+        "cards": 2,
+        "fails": []
+      },
+      "/region/sejong/": {
+        "cards": 1,
+        "fails": []
+      },
+      "/region/seoul/": {
+        "cards": 5,
+        "fails": []
+      },
+      "/region/ulsan/": {
+        "cards": 1,
+        "fails": []
+      },
+      "/theme/free/": {
+        "cards": 15,
+        "fails": []
+      },
+      "/theme/non-resident/": {
+        "cards": 12,
+        "fails": []
+      },
+      "/theme/online-reservation/": {
+        "cards": 34,
+        "fails": []
+      },
+      "/theme/open-monday/": {
+        "cards": 7,
+        "fails": []
+      }
+    }
+  },
+  "home_legend": [
+    "예약",
+    "타지역 주민",
+    "이용료",
+    "홀 수"
+  ],
+  "fixed": {
+    "robots.txt": {
+      "http": 200,
+      "same": true,
+      "same_prev": true,
+      "sha256": "d91b490ca7254910f2767b7655869d763fa40b0eee84c3b814578ec87a732a0e"
+    },
+    "sitemap.xml": {
+      "http": 200,
+      "same": true,
+      "same_prev": true,
+      "sha256": "c5e7befddf6bcae18968ae7de27361a6f383c87fba3c3e40229ed343c9b2c7e4"
+    },
+    "google86024c57f47f9ef7.html": {
+      "http": 200,
+      "same": true,
+      "same_prev": true,
+      "sha256": "0deb59a05d8e421b9a4f2b987d4d86b52d4a708c01aaed0866a479ae63718648"
+    },
+    "CNAME": {
+      "http": 200,
+      "same": true,
+      "same_prev": true,
+      "sha256": "16cf886ca414cd5a7fd35cba2b43c2a43245bc4598710e120f10c61aa5f4ee0f"
+    },
+    ".nojekyll": {
+      "http": 200,
+      "same": true,
+      "same_prev": true,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  "playwright": {
+    "console_errors": [],
+    "page_errors": [],
+    "http_ge_400": [],
+    "shots": {
+      "cards-home-m360.png": "/workspace/downloads/parkgolf_cards_20270101/cards-home-m360.png",
+      "cards-theme-free-m360.png": "/workspace/downloads/parkgolf_cards_20270101/cards-theme-free-m360.png"
+    },
+    "pages": {
+      "/": {
+        "status": 200,
+        "metrics": {
+          "overflowPx": 0,
+          "h1Visible": true,
+          "h1": "파크골프장, 가기 전에 네 가지만 먼저 보세요",
+          "cards": 50,
+          "visCards": 3,
+          "firstCard": {
+            "top": -0.0,
+            "bottom": 319,
+            "height": 319
+          },
+          "firstMeta": "2026년 12월 31일 확인 · 요금 성인 18홀 1회 4,000원(2회 8,000원), 65세 이상·장애인·국가유공자 등 50% 할인",
+          "moreAllNew": true,
+          "labelsAllNew": true,
+          "legend": [
+            "예약",
+            "타지역 주민",
+            "이용료",
+            "홀 수"
+          ],
+          "bodyFont": 17
+        }
+      },
+      "/theme/free/": {
+        "status": 200,
+        "metrics": {
+          "overflowPx": 0,
+          "h1Visible": true,
+          "h1": "무료 파크골프장",
+          "cards": 15,
+          "visCards": 3,
+          "firstCard": {
+            "top": 0,
+            "bottom": 350,
+            "height": 349
+          },
+          "firstMeta": "2026년 12월 31일 확인 · 요금 무료",
+          "moreAllNew": true,
+          "labelsAllNew": true,
+          "legend": [],
+          "bodyFont": 17
+        }
+      }
+    }
+  },
+  "pass": true
+}
