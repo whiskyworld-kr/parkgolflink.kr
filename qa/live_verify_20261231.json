@@ -1,0 +1,10 @@
+{
+  "sitemap_status": 200,
+  "sitemap_urls": 58,
+  "robots_status": 200,
+  "robots": "User-agent: *\nAllow: /\nSitemap: https://parkgolflink.kr/sitemap.xml\n",
+  "http200": 58,
+  "index_follow": 58,
+  "noindex": 0,
+  "forbidden": 0
+}
