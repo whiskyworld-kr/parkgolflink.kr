@@ -1,0 +1,300 @@
+{
+  "generated_at": "2027-01-01T06:12:54+0900",
+  "cb": "1798751574",
+  "main_sha": "32fc80f",
+  "gh_pages_sha": "8183f42",
+  "prev_gh_pages": "a19ab47",
+  "fails": [],
+  "sitemap": {
+    "http": 200,
+    "urls": 93
+  },
+  "all_urls": {
+    "ok200": 93,
+    "index_follow": 93,
+    "noindex": 0,
+    "banned": 0,
+    "mihwakin": 0,
+    "check_need_total": 39,
+    "phone_check": 39,
+    "tech_tokens": 0,
+    "theme_same_as_dist": 4,
+    "theme_bad": [],
+    "non_theme_same_as_dist": 89,
+    "non_theme_bad": [],
+    "non_theme_same_as_prev": 89,
+    "non_theme_changed_since_prev": [],
+    "bad": []
+  },
+  "themes": {
+    "pages": {
+      "free": {
+        "h1": "무료 파크골프장",
+        "h1_ok": true,
+        "lead": "이용료가 무료인 파크골프장 15곳입니다. 예약 방법, 관외 이용 여부, 홀 수, 주소를 구장마다 정리했습니다.",
+        "lead_ok": true,
+        "chips": [
+          "2026년 12월 31일 확인"
+        ],
+        "chip_ok": true,
+        "cards": 15,
+        "cards_ok": true,
+        "course_links": 15,
+        "note_labels": [
+          "무료 시범 운영"
+        ],
+        "note_labels_ok": true,
+        "h2": [
+          "다른 방법으로 찾기",
+          "공식 출처 · 최종 확인일"
+        ],
+        "source_rows": [
+          "각 구장 페이지의 공식 출처 링크",
+          "2026-12-31"
+        ],
+        "source_rows_ok": true,
+        "caution_count": 1,
+        "caution_ok": true,
+        "check_please_count": 1,
+        "check_haseyo_count": 0,
+        "old_hits": {},
+        "title": "무료 파크골프장 15곳 — 테마별 구장 | 파크골프링크",
+        "dangjeong_card": true,
+        "dangjeong_note": true,
+        "content_ok": true,
+        "ok": true
+      },
+      "non-resident": {
+        "h1": "관외 이용 가능 파크골프장",
+        "h1_ok": true,
+        "lead": "거주 지역과 상관없이 이용할 수 있는 파크골프장 12곳입니다. 구장마다 온라인 예약이나 신분증 확인 같은 조건이 다릅니다.",
+        "lead_ok": true,
+        "chips": [
+          "2026년 12월 31일 확인"
+        ],
+        "chip_ok": true,
+        "cards": 12,
+        "cards_ok": true,
+        "course_links": 12,
+        "note_labels": [],
+        "note_labels_ok": true,
+        "h2": [
+          "다른 방법으로 찾기",
+          "공식 출처 · 최종 확인일"
+        ],
+        "source_rows": [
+          "각 구장 페이지의 공식 출처 링크",
+          "2026-12-31"
+        ],
+        "source_rows_ok": true,
+        "caution_count": 1,
+        "caution_ok": true,
+        "check_please_count": 1,
+        "check_haseyo_count": 0,
+        "old_hits": {},
+        "title": "관외 이용 가능 파크골프장 12곳 — 테마별 구장 | 파크골프링크",
+        "check_please_ok": true,
+        "content_ok": true,
+        "ok": true
+      },
+      "online-reservation": {
+        "h1": "온라인 예약 가능 파크골프장",
+        "h1_ok": true,
+        "lead": "온라인 예약이나 온라인 사전예약(추첨 포함)으로 접수하는 파크골프장 34곳입니다. 회원가입, 관내 주민 한정, 시간대별 인원 제한 같은 조건이 구장마다 다릅니다.",
+        "lead_ok": true,
+        "chips": [
+          "2026년 12월 31일 확인"
+        ],
+        "chip_ok": true,
+        "cards": 34,
+        "cards_ok": true,
+        "course_links": 34,
+        "note_labels": [],
+        "note_labels_ok": true,
+        "h2": [
+          "다른 방법으로 찾기",
+          "공식 출처 · 최종 확인일"
+        ],
+        "source_rows": [
+          "각 구장 페이지의 공식 출처 링크",
+          "2026-12-31"
+        ],
+        "source_rows_ok": true,
+        "caution_count": 1,
+        "caution_ok": true,
+        "check_please_count": 1,
+        "check_haseyo_count": 0,
+        "old_hits": {},
+        "title": "온라인 예약 가능 파크골프장 34곳 — 테마별 구장 | 파크골프링크",
+        "check_please_ok": true,
+        "content_ok": true,
+        "ok": true
+      },
+      "open-monday": {
+        "h1": "월요일 여는 파크골프장",
+        "h1_ok": true,
+        "lead": "월요일에 문을 여는 파크골프장 7곳입니다. 정기 휴장일이 화요일·수요일이거나 따로 정한 휴장일이 없는 곳입니다. 월요일이 공휴일이면 다음 날 쉬는 구장(서울 월드컵공원 등)이 있고, 겨울이나 잔디 생육기간에는 운영시간이 줄거나 쉴 수 있습니다.",
+        "lead_ok": true,
+        "chips": [
+          "2026년 12월 31일 확인"
+        ],
+        "chip_ok": true,
+        "cards": 7,
+        "cards_ok": true,
+        "course_links": 7,
+        "note_labels": [
+          "방문 전 전화 확인",
+          "월요일 일부만 쉬는 곳"
+        ],
+        "note_labels_ok": true,
+        "h2": [
+          "다른 방법으로 찾기",
+          "공식 출처 · 최종 확인일"
+        ],
+        "source_rows": [
+          "각 구장 페이지의 공식 출처 링크",
+          "2026-12-31"
+        ],
+        "source_rows_ok": true,
+        "caution_count": 1,
+        "caution_ok": true,
+        "check_please_count": 2,
+        "check_haseyo_count": 0,
+        "old_hits": {},
+        "title": "월요일 여는 파크골프장 7곳 — 테마별 구장 | 파크골프링크",
+        "aradong_card": false,
+        "phone_note": true,
+        "partial_note": true,
+        "check_please_ok": true,
+        "content_ok": true,
+        "ok": true
+      }
+    },
+    "bad": []
+  },
+  "fixed": {
+    "robots.txt": {
+      "http": 200,
+      "same": true,
+      "same_prev": true,
+      "sha256": "d91b490ca7254910f2767b7655869d763fa40b0eee84c3b814578ec87a732a0e"
+    },
+    "sitemap.xml": {
+      "http": 200,
+      "same": true,
+      "same_prev": true,
+      "sha256": "c5e7befddf6bcae18968ae7de27361a6f383c87fba3c3e40229ed343c9b2c7e4"
+    },
+    "google86024c57f47f9ef7.html": {
+      "http": 200,
+      "same": true,
+      "same_prev": true,
+      "sha256": "0deb59a05d8e421b9a4f2b987d4d86b52d4a708c01aaed0866a479ae63718648"
+    },
+    "CNAME": {
+      "http": 200,
+      "same": true,
+      "same_prev": true,
+      "sha256": "16cf886ca414cd5a7fd35cba2b43c2a43245bc4598710e120f10c61aa5f4ee0f"
+    },
+    ".nojekyll": {
+      "http": 200,
+      "same": true,
+      "same_prev": true,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  "playwright": {
+    "console_errors": [],
+    "page_errors": [],
+    "http_ge_400": [],
+    "shots": {
+      "theme-free-m360.png": "/workspace/downloads/parkgolf_theme_20270101/theme-free-m360.png",
+      "theme-monday-m360.png": "/workspace/downloads/parkgolf_theme_20270101/theme-monday-m360.png"
+    },
+    "pages": {
+      "/theme/free/": {
+        "status": 200,
+        "metrics": {
+          "overflowPx": 0,
+          "h1Visible": true,
+          "h1": "무료 파크골프장",
+          "lead": "이용료가 무료인 파크골프장 15곳입니다. 예약 방법, 관외 이용 여부, 홀 수, 주소를 구장마다 정리했습니다.",
+          "chips": [
+            "2026년 12월 31일 확인"
+          ],
+          "h2": [
+            "다른 방법으로 찾기",
+            "공식 출처 · 최종 확인일"
+          ],
+          "noteLabels": [
+            "무료 시범 운영"
+          ],
+          "cards": 15,
+          "bodyFont": 17
+        }
+      },
+      "/theme/non-resident/": {
+        "status": 200,
+        "metrics": {
+          "overflowPx": 0,
+          "h1Visible": true,
+          "h1": "관외 이용 가능 파크골프장",
+          "lead": "거주 지역과 상관없이 이용할 수 있는 파크골프장 12곳입니다. 구장마다 온라인 예약이나 신분증 확인 같은 조건이 다릅니다.",
+          "chips": [
+            "2026년 12월 31일 확인"
+          ],
+          "h2": [
+            "다른 방법으로 찾기",
+            "공식 출처 · 최종 확인일"
+          ],
+          "noteLabels": [],
+          "cards": 12,
+          "bodyFont": 17
+        }
+      },
+      "/theme/online-reservation/": {
+        "status": 200,
+        "metrics": {
+          "overflowPx": 0,
+          "h1Visible": true,
+          "h1": "온라인 예약 가능 파크골프장",
+          "lead": "온라인 예약이나 온라인 사전예약(추첨 포함)으로 접수하는 파크골프장 34곳입니다. 회원가입, 관내 주민 한정, 시간대별 인원 제한 같은 조건이 구장마다 다릅니다.",
+          "chips": [
+            "2026년 12월 31일 확인"
+          ],
+          "h2": [
+            "다른 방법으로 찾기",
+            "공식 출처 · 최종 확인일"
+          ],
+          "noteLabels": [],
+          "cards": 34,
+          "bodyFont": 17
+        }
+      },
+      "/theme/open-monday/": {
+        "status": 200,
+        "metrics": {
+          "overflowPx": 0,
+          "h1Visible": true,
+          "h1": "월요일 여는 파크골프장",
+          "lead": "월요일에 문을 여는 파크골프장 7곳입니다. 정기 휴장일이 화요일·수요일이거나 따로 정한 휴장일이 없는 곳입니다. 월요일이 공휴일이면 다음 날 쉬는 구장(서울 월드컵공원 등)이 있고, 겨울이나 잔디 생육기간에는 운영시간이 줄거나 쉴 수 있습니다.",
+          "chips": [
+            "2026년 12월 31일 확인"
+          ],
+          "h2": [
+            "다른 방법으로 찾기",
+            "공식 출처 · 최종 확인일"
+          ],
+          "noteLabels": [
+            "방문 전 전화 확인",
+            "월요일 일부만 쉬는 곳"
+          ],
+          "cards": 7,
+          "bodyFont": 17
+        }
+      }
+    }
+  },
+  "pass": true
+}
