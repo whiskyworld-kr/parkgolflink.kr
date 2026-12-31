@@ -1,6 +1,6 @@
 # 파크골프링크 (약칭 파골링) — H2 검증 빌드
 
-전국 17개 시·도의 파크골프장 정보를 지역별로 찾아보고, **예약 가능 여부 · 관외 이용 가능 · 이용료·무료 여부 · 홀 수·규모**를 4칸 요약 카드로 먼저 보여 주는 정적 사이트입니다. 사이트 이름은 **파크골프링크**(약칭 **파골링**)입니다.
+전국 17개 시·도의 파크골프장 정보를 지역별로 찾아보고, **예약 · 타지역 주민 · 이용료 · 홀 수**를 4칸 요약 카드로 먼저 보여 주는 정적 사이트입니다. 사이트 이름은 **파크골프링크**(약칭 **파골링**)입니다.
 
 - 작업 ID: `PG-BENCHMARK-2SITES-PRE-POST-20261231` + `PG-H4-PRE-ADSENSE` (H4 `PG-H4-VERIFIED50-20261231` 위에 2026-12-31 추가 배치)
 - 기준 커밋: `4efcac8` (PG-REDESIGN-V2-PARKGOLFLINK-20261231) 위에 H2 빌드
@@ -490,6 +490,26 @@ python3 scripts/qa_pre_adsense.py   # PRE-ADSENSE 전체 QA (93페이지 × 3뷰
 - **로컬 QA**: `scripts/qa_policy.py` **FAILURES 0**(3p × 3뷰포트 9/9, overflow 0px · body 17px · touch 44px · 360 첫 화면 이메일·50px 버튼 노출 · 금지어/토큰 0) · `qa_copyfix_p0.py` **FAILURES 0** · `qa_copyfix_p058.py` **FAILURES 0** · `qa_h4.py` **93페이지 × 3뷰포트 = 279/279 PASS**. 빌드 `git diff --stat`: `dist/{about,contact,privacy,terms}.html` 4개만 변경.
 - **배포·라이브 검증**(`scripts/verify_live_policy_20270101.py` → `qa/live_verify_policy_20270101.json`): `main` `7ec2081` · `gh-pages` `3f6d24d`(dist 동기화, 부모 `38460a2`) · GitHub Pages build `status: built`(commit `3f6d24d`, 2026-12-31T22:10:42Z). `sitemap.xml` 93 URL 전수(`?cb=`) HTTP **200 93/93** · `index,follow` **93/93** · 금지어 0 · `미확인` 0 · `검증 완료` 0 · `확인 필요` 39건 전부 `전화 확인 필요` · 기술 토큰 0 · 정책 4p 라이브 sha256 = 로컬 dist · **비정책 89p 라이브 sha256 = 직전 배포(`38460a2`)와 동일(무변경)**. 정책 4p 옛 문구 0·새 문구 존재·법적 필수 문구/시행일/면책/독립 운영 유지·contact `mailto:gentlemcw@gmail.com` 3곳 + `이메일 보내기` 버튼 보존. `robots.txt`·`sitemap.xml`·`google86024c57f47f9ef7.html`·`CNAME`·`.nojekyll` 해시 직전 배포와 동일. 라이브 Playwright 360×780(2x): about·contact overflow 0px · console 0 · pageerror 0 · HTTP ≥400 0 · contact 이메일(y 467~511)·버튼(y 523~573, 높이 50px) 첫 화면 노출.
 - **스크린샷(라이브 360px, 2x)**: `/workspace/downloads/parkgolf_policy_20270101/policy-about-m360.png` · `policy-contact-m360.png`.
+
+## AI 문구 정리 — 목록 카드 라벨·링크 문구 정리 (PG-AI-COPYFIX-20270101, 2027-01-01)
+
+홈·지역·테마에 나오는 **구장 목록 카드**(공통 빌더 `course_cards_html`·`mini_summary_html`·`fee_card_line`, `templates/pages/home.html` 의 4칸 범례)만 다듬어 구장 상세(`course_detail`)의 `예약·요금 한눈에` 4칸과 라벨을 맞췄다. **카드 값·구장 정보는 한 글자도 바꾸지 않았다.**
+
+| 위치 | 전 | 후 |
+| --- | --- | --- |
+| 미니칸 라벨 ① | 예약 가능 여부 | **예약** |
+| 미니칸 라벨 ② | 관외 이용 가능 | **타지역 주민** |
+| 미니칸 라벨 ③ | 이용료·무료 여부 | **이용료** |
+| 미니칸 라벨 ④ | 홀 수·규모 | **홀 수** |
+| 카드 하단 링크 문구 | 4칸 요약과 출처 보기 → | **자세히 보기 →** |
+| 카드 위 메타 줄 | 확인일 2026-12-31 · 요금 {요금} | **2026년 12월 31일 확인** · 요금 {요금} (요금 모르는 7곳은 `2026년 12월 31일 확인`만) |
+| 홈 4칸 범례 라벨 | 예약 가능 여부 / 관외 이용 가능 / 이용료·무료 여부 / 홀 수·규모 | **예약 / 타지역 주민 / 이용료 / 홀 수** (카드와 어긋나지 않게 라벨 글자만) |
+
+- **바뀐 HTML 23개** = `index.html` + `/region/index.html` + `region/*/index.html` 17 + `theme/*/index.html` 4 (카드 218장 = 홈 50 · `/region/` 50 · 지역 상세 50 · 테마 68). 지시서는 `/region/index.html` 을 카드 없는 비대상으로 적었으나 실제로는 공통 빌더로 구장 50곳 카드를 렌더하는 핵심 목록 페이지라, 공통 빌더 수정으로 **함께 새 라벨**로 맞췄다(그래서 비대상은 93-23 = **70페이지**).
+- **무변경**: `course/` 50p · `guide/` 15p+목록 · 정책 4p · `404.html` · `/region/index.html` 을 뺀 나머지 70페이지 바이트 동일(diff 0). `assets/`(CSS·JS) · `data/` · URL·슬러그·`sitemap.xml`(93) · `robots.txt` · 인증 파일(`google86024c57f47f9ef7.html`) · 푸터(`문의하기`) · OG · `CNAME` · `.nojekyll` 무변경.
+- **데이터 대조**: 카드 218장의 `href` · `data-*` 속성 · 구장명 · 지역 · 주소 · 안내띠 · 미니칸 값·색 · 요금 문구가 직전 커밋(`3cb8179`)과 **불일치 0건**. 미니칸 라벨은 4개 모두 옛→새 1:1 대응, 링크 문구·메타 날짜 표기만 변경.
+- 옛 라벨(`예약 가능 여부`·`관외 이용 가능`·`이용료·무료 여부`·`홀 수·규모`·`4칸 요약과 출처 보기`)은 **카드 안 0건**. 페이지에 남은 `관외 이용 가능`은 홈·`/region/` 테마 타일 제목과 `/theme/non-resident/` h1(`관외 이용 가능 파크골프장` — 테마 이름, 범위 밖), `확인일 2026-12-31`은 지역 상세 출처 칸의 `최종 확인일 2026-12-31`(범위 밖) 뿐이다.
+- **로컬 QA**: `scripts/qa_copyfix_p0.py` **FAILURES 0** · `scripts/qa_copyfix_p058.py` **FAILURES 0** · `scripts/qa_h4.py` **93페이지 × 3뷰포트 = 279/279 PASS**(overflow 0px · body 17px · touch 44px · 미확인 0 · 금지어 0 · 기술 토큰 0). `scripts/qa_pre_adsense.py` 는 카드 메타 정규식을 새 표기(`/^2026년 12월 31일 확인 · 요금 /`)로만 갱신했다(이 스크립트의 다른 검사는 구장 상세 정리 이전 기준이라 전체 PASS 판정에는 쓰지 않음).
 
 ## Phase 2로 넘어가기 전 체크리스트
 

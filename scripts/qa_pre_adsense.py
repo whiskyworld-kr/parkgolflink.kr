@@ -18,7 +18,7 @@ dist/ 를 127.0.0.1 임의 포트로 서빙한 뒤(외부 노출 없음), 세 �
 이번 배치 추가 검사
   - 홈·/region/: 검색 입력 1개(placeholder '구장명·지역 검색', 높이 >= 44px), 칩 5개(전체/무료/관외 가능/
     온라인 예약/월요일 운영) 각 높이 >= 44px, 결과 수 '표시 N곳', 테마 페이지 4개 링크
-  - 모든 구장 카드(홈·지역·테마): '확인일 2026-12-31 · 요금 ' 한 줄 메타 존재
+  - 모든 구장 카드(홈·지역·테마): '2026년 12월 31일 확인 · 요금 ' 한 줄 메타 존재 (2027-01-01 카드 라벨 라운드에서 문구 갱신)
   - /region/ 17개 타일과 각 /region/{code}/: 구장 수 표기 일치(예: 서울 · 5곳)
   - 구장 상세 50곳: 구장 기본 정보 카드(비어 있지 않은 항목만), tel: 링크 유효·높이 >= 44px,
     틀린 정보 알려주기 mailto(제목 [파크골프링크 정보수정] {구장명}, 높이 >= 44px),
@@ -164,7 +164,7 @@ METRICS_JS = r"""
   const visibleCards = cards.filter((c) => !c.hidden && c.getClientRects().length > 0).length;
   const metaOk = cards.filter((c) => {
     const m = c.querySelector('.course-card__meta');
-    return !!(m && /^확인일 2026-12-31 · 요금 /.test(m.textContent.trim()));
+    return !!(m && /^2026년 12월 31일 확인 · 요금 /.test(m.textContent.trim()));
   }).length;
   const finderInput = finder ? finder.querySelector('input[data-finder-input]') : null;
   const chips = finder ? Array.from(finder.querySelectorAll('.chip[data-filter]')) : [];
@@ -300,7 +300,7 @@ def extra_page_failures(path: str, m: dict, exp: dict) -> list[str]:
     fails: list[str] = []
     total = exp["total_verified"]
 
-    # 모든 구장 카드 — '확인일 2026-12-31 · 요금 ' 한 줄
+    # 모든 구장 카드 — '2026년 12월 31일 확인 · 요금 ' 한 줄
     if m["cards"]["total"] and m["cards"]["metaMissing"]:
         fails.append(f"card meta line missing on {m['cards']['metaMissing']}/{m['cards']['total']} cards")
 

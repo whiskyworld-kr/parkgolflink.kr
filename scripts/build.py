@@ -76,8 +76,8 @@ UNKNOWN_LABEL = "미확인"
 PHONE_CHECK_LABEL = "전화 확인 필요"
 PHONE_CHECK_DETAIL = "운영기관에 전화로 문의해 주세요"
 
-# PG-AI-COPYFIX-20270101 course_detail — 4칸 요약 라벨·제목과 모르는 값 안내를 사람 말로.
-# (홈·지역·테마 목록 카드의 미니칸 라벨은 이번 라운드 범위 밖이라 그대로 둔다.)
+# PG-AI-COPYFIX-20270101 — 4칸 요약 라벨·제목과 모르는 값 안내를 사람 말로.
+# 2027-01-01 후속 라운드: 홈·지역·테마 목록 카드의 미니칸 라벨도 같은 라벨을 쓴다.
 SUMMARY_LABELS = {
     "reservation": "예약",
     "nonresident": "타지역 주민",
@@ -508,14 +508,11 @@ def notice_banner_html(course: dict) -> str:
 def mini_summary_html(course: dict) -> str:
     """목록 카드의 4칸 미니 요약 — 모르는 항목은 칸 자체를 넣지 않는다(P0-4)."""
     s = course["summary"]
-    items = [
-        ("예약 가능 여부", "reservation"),
-        ("관외 이용 가능", "nonresident"),
-        ("이용료·무료 여부", "fee"),
-        ("홀 수·규모", "size"),
-    ]
+    # 2027-01-01 후속 라운드: 구장 상세 '예약·요금 한눈에' 4칸과 라벨을 통일한다(SUMMARY_LABELS).
+    items = ("reservation", "nonresident", "fee", "size")
     cells = []
-    for label, key in items:
+    for key in items:
+        label = SUMMARY_LABELS[key]
         item = s[key]
         if summary_item_is_unknown(item):
             continue
@@ -548,13 +545,17 @@ def theme_flags(course: dict) -> dict:
 
 
 def fee_card_line(course: dict) -> str:
-    """카드 표준 한 줄: 확인일 2026-12-31 · 요금 {요금요약}. 요금을 모르면 요금 부분만 뺀다."""
+    """카드 표준 한 줄: 2026년 12월 31일 확인 · 요금 {요금요약}. 요금을 모르면 요금 부분만 뺀다.
+
+    2027-01-01 후속 라운드: '확인일 2026-12-31' → 페이지 상단 칩과 같은 '2026년 12월 31일 확인'.
+    """
+    confirmed = f"{korean_date(DATA_DATE)} 확인"
     fee_summary = (course.get("fee_summary") or "").strip()
     if not fee_summary or has_unknown_marker(fee_summary):
         fee_summary = course["summary"]["fee"]["label"]
     if has_unknown_marker(fee_summary):
-        return f"확인일 {DATA_DATE}"
-    return f"확인일 {DATA_DATE} · 요금 {fee_summary}"
+        return confirmed
+    return f"{confirmed} · 요금 {fee_summary}"
 
 
 def course_search_text(course: dict, region: dict) -> str:
@@ -602,7 +603,7 @@ def course_cards_html(courses: list, region_by_code: dict) -> str:
             + addr_html
             + (f'  <span class="course-card__notice">{e(c["notice_banner"])}</span>\n' if c.get("notice_banner") else "")
             + grid_html
-            + f'  <span class="course-card__more">4칸 요약과 출처 보기 →</span>\n'
+            + f'  <span class="course-card__more">자세히 보기 →</span>\n'
             "</a>"
         )
     return '<div class="course-list">\n' + "\n".join(cards) + "\n</div>"
