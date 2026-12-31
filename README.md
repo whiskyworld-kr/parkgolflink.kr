@@ -320,6 +320,59 @@ python3 scripts/qa_pre_adsense.py   # PRE-ADSENSE 전체 QA (93페이지 × 3뷰
 - **배포·라이브 검증** (`scripts/verify_live_copyfix_p058.py` → `qa/live_verify_copyfix_p058_20270101.json`): `main` `e0efbde` · `gh-pages` `e82e5f7`(dist 동기화, 부모 `2d24b37`) · GitHub Pages build `status: built`(commit `e82e5f7`). `sitemap.xml` 93 URL 전수(`?cb=`): HTTP **200 93/93** · `index,follow` **93/93** · 금지어 0 · 보이는 글자 `미확인` **0** · `확인 필요` **39건 전부 `전화 확인 필요`**(21페이지) · `검증 완료` 0 · `2026년 12월 31일까지` 0 · `매너 10가지` 0. 핵심 9경로(홈·매너·무료 테마·월요일 테마·`winter-closure`·`reservation-methods`·`join-club`·아라동 상세·당정 상세) 모두 200 PASS — 홈 테마 타일 무료 15곳/월요일 7곳·`data-free="1"` 15·`data-monday="1"` 7·라이브 필터 칩 `전체 50 / 무료 15 / 월요일 운영 7`, 매너 제목 5가지·표 5행, 무료 테마 카드 15장(당정 새 기간), 월요일 테마 카드 7장·아라동 카드 0·전화 확인 상자(064-746-1774)·미확인 8곳 주석, 가이드 공식 출처 6/3/2, 당정 새 요금·huic 출처·`월요일 휴장` 배지, 아라동 상세 전화 확인 3칸. 라이브 Playwright 360×780(2x): overflow 0px · console 0 · pageerror 0 · HTTP ≥400 0 · h1 표시 · `미확인` 0. 아라동 상세 `관련 이용 가이드`는 라이브에서도 제목과 링크 3개(각 328×52px, 모두 화면 안)가 정상 렌더 — 빈 영역이 아니다.
 - **스크린샷(라이브 360px, 2x)**: `/workspace/downloads/parkgolf_copyfix_p05_8_20270101/p058-m360-etiquette.png` · `p058-m360-theme-free.png` · `p058-m360-theme-monday.png` · `p058-m360-aradong-related.png`.
 
+## AI 문구 정리 — 가이드 15편 제목·본문 자연화 (PG-AI-COPYFIX-20270101, 2027-01-01)
+
+`/workspace/downloads/parkgolf_copyfix_20270101/ai_copyfix.json` 의 `guide_titles`·`guide_bodies`·`template_fixes` 중 가이드 해당분만 반영했다. 바뀐 파일: `data/guides.json`, `scripts/build.py`, `templates/pages/guide.html`, `templates/pages/guide_index.html`, `scripts/verify_live_copyfix_guides.py`(+ `dist/` 가이드 16·구장 50의 관련 가이드 링크·홈·테마 4). URL·slug·`official_sources`·`related`·`checked_date` 와 `sitemap.xml`(93 URL)·`robots.txt`·정책 5페이지·`404.html`·에셋·Google/Naver 확인 파일은 그대로다.
+
+### 가이드 15편 제목 변경 (전 → 후)
+
+| # | slug | 전 | 후 |
+| --- | --- | --- | --- |
+| 1 | `what-is-parkgolf` | 파크골프란? 일반 골프와 다른 점 한눈에 정리 | 파크골프, 일반 골프와 뭐가 다를까요? |
+| 2 | `beginner-essentials` | 파크골프 초보 준비물 총정리 (필수·선택 구분) | 파크골프 처음 갈 때 준비물, 뭘 챙겨야 할까요? |
+| 3 | `how-to-choose-club` | 파크골프채 고르는 법: 길이·무게·가격대별 기준 | 내 키와 힘에 맞는 파크골프채, 어떻게 고를까요? |
+| 4 | `ball-glove-shoes` | 파크골프 공·장갑·신발 선택 기준과 주의사항 | 파크골프 공·장갑·신발, 아무거나 써도 될까요? |
+| 5 | `basic-rules` | 파크골프 기본 규칙 쉽게 이해하기 (초보 필수) | 벌타는 무조건 2타일까요? 파크골프 기본 규칙 |
+| 6 | `score-calculation` | 파크골프 점수 계산법과 스코어카드 보는 법 | 파크골프 점수는 어떻게 셀까요? 스코어카드 보는 법 |
+| 7 | `reservation-methods` | 파크골프장 예약 방법 4가지 총정리 (선착순·온라인) | 파크골프장 예약 방법 4가지, 어떻게 다를까요? |
+| 8 | `find-free-courses` | 무료 파크골프장 찾는 법과 이용 시 확인 사항 | 무료 파크골프장, 어디서 찾을 수 있을까요? |
+| 9 | `out-of-town-guide` | 파크골프장 관외(타지역) 이용 가능 기준과 주의점 | 다른 지역 파크골프장도 갈 수 있을까요? |
+| 10 | `join-club` | 파크골프 동호회 가입 방법과 초보 첫 방문 팁 | 파크골프 동호회, 처음엔 어떻게 들어갈까요? |
+| 11 | `tournament-guide` | 파크골프 대회 참가 방법·자격·준비 절차 | 파크골프 대회, 일반 동호인도 나갈 수 있을까요? |
+| 12 | `winter-closure` | 겨울철 파크골프장 휴장 기간과 잔디 보호 안내 | 겨울철 파크골프장, 언제 쉬고 언제 열까요? |
+| 13 | `screen-parkgolf` | 스크린 파크골프란? 일반 구장과 비용·규칙 차이 | 스크린 파크골프, 야외 구장과 뭐가 다를까요? |
+| 14 | `etiquette-manner` | 파크골프 매너 5가지: 처음 가도 눈치 안 보는 법 | 처음 가도 눈치 안 보려면? 파크골프 매너 5가지 |
+| 15 | `faq` | 파크골프 자주 묻는 질문 (예약·할인·준비물·규칙) | 만 65세면 파크골프 무료일까요? 자주 묻는 질문 |
+
+`meta title`·`og:title`·`twitter:title`·`h1`·브레드크럼·목록 카드·홈 카드·이어서 보기·전후 이동·구장/테마의 관련 가이드 링크까지 모두 `guides.json` 의 `title` 을 그대로 불러와 일관 반영된다.
+
+### 가이드 본문 15편 교정
+
+- **`what-is`**: `장비 1세트`·`운동량과 재미를 함께 챙길 수 있습니다`·`본인 키와 힘에 맞는` → 사람 말투로 다시 쓰고, 비용은 구장 데이터에 맞춰 `무료부터 1만 원 안팎`으로 정리.
+- **`beginner`**: `식수` → `물 한 병`, 대여료 숫자(`1,000~3,000원 수준`) 삭제 — 협회 규정 출처는 복장·신발 기준뿐이라 대여료는 `구장마다 다르니 예약할 때 물어보라`로 출처를 구분.
+- **`club`/`ball`**: 공식 출처가 아닌 채 가격대 표(`20~30만 원대` 등)를 지우고 `가격은 매장마다 다르다`는 문단으로 교체(표도 제거). `사계절 마른 잔디가 많은 겨울·봄` 충돌 문장은 `여름철 초록 잔디 → 흰색·노란색 / 마르는 늦가을·겨울 → 주황·빨강·형광색`으로 수정. 장갑 제목을 `장갑은 꼭 맞는 스포츠 장갑이면 됩니다`로 내용과 맞춤.
+- **`rules`/`score`**: 벌타 2타 반복을 줄이고(도입·첫 섹션·위험 상황 설명에만), `드롭`(손에 쥔 공을 떨어뜨려 놓기)·`플레이스`(정해진 자리에 바로 놓기)를 풀어 씀. `적을수록 앞섭니다`·`준수한 편` 삭제.
+- **`reservation`/`find-free`/`out-of-town`/`join`**: 내부 용어(`배지`·`카드`) 제거, 근거 없는 `2027년 유료 전환`·`동호인 몰림` 단정 삭제, 지역사랑상품권 환급은 보도자료 문투(`지역 상권과 연계`)를 빼고 나주 남평·정읍 신태인 예로 사실만 표기(구장 데이터 일치), 관외 요금 차이는 배수 단정 대신 `구장마다 다름`으로.
+- **`tournament`/`winter`/`screen`/`etiquette`/`faq`**: `로컬룰 숙지`→`대회 규정 읽기`, `동절기`·`영업일`→`겨울철`·`여는 날`(공식 출처 라벨 `인천시설공단 — 송도파크골프장 안내(동절기 휴장)` 은 P0-8 출처라 그대로), `구현 방식`→`시설에서 쓰는 스크린 시스템`, `가장 사랑받는 한 마디`→`첫 방문엔 먼저 인사 한마디`, `/contact.html` 원시 경로→`문의하기` 인라인 링크(`{{CONTACT_LINK}}` 토큰), 채 가격 중복 복사 삭제.
+- **P0-8 보존**: `reservation-methods` 3개·`winter-closure` 6개·`join-club` 2개 공식 출처 링크와 완화한 사실 범위 그대로. `검증 완료` 0, 옛 단정 문구 0.
+
+### 가이드 템플릿 자연화
+
+- `읽는 시간 약 3분` 칩 삭제(15편 전부), `meta-row` 는 `공식 출처 확인 · 2026-12-31` 하나만.
+- `한눈에 보기` 요약 박스(도입문과 같은 첫 불릿 복사) 삭제 — `summary_3lines` 필드와 `guide_summary_html` 제거, 도입문(`summary`) 하나만 남김.
+- `표로 보기` 공통 제목 → 글마다 `table_title`(예: `파크골프와 일반 골프 비교`, `꼭 지킬 매너 5가지`). 비교가 아닌 가격표(club)는 삭제.
+- FAQ가 1개뿐인 7편(`find-free-courses`·`out-of-town-guide`·`join-club`·`tournament-guide`·`winter-closure`·`screen-parkgolf`·`etiquette-manner`)은 `자주 묻는 질문` 제목 대신 그 질문을 h2로 올리고 답을 문단으로 표시.
+- `본인`·`해당` 제거, `~인 경우가 많습니다`·`확인하세요` 일변도 표현을 줄이고 글마다 실제 행동(예약 화면 보기, 전화로 물어보기, 안전한 자리로 옮기기 등)으로 끝냄.
+- 가이드 목록(`/guide/`) 도입문·안내 문구 자연화(내부 검수 메모 `규정 세부 조항 번호는 원문 직접 대조 전이므로 단정하지 않고` 삭제).
+
+### QA · 배포 · 라이브 검증
+
+- **로컬 QA**: `scripts/qa_h4.py` **93페이지 × 3뷰포트 = 279/279 PASS**(overflow 0px · body 17px · touch 44px · console 0 · 금지어 0 · `미확인` 0). `scripts/qa_copyfix_p0.py` **FAILURES 0**(P0-1~4 회귀 0 · 한 줄 안내 86/86p). `scripts/qa_copyfix_p058.py` **FAILURES 0**(매너 5가지·표 5행, 무료 15·월요일 7, 출처 3/6/2, `검증 완료` 0). 두 스크립트의 옛 제목 assertion 은 없었고, 매너 제목 assertion `파크골프 매너 5가지` 는 새 제목에 그대로 들어 있어 수정 없이 통과했다.
+- **로컬 스캔**: 보이는 글자 기준 `읽는 시간` 0 · `한눈에 보기` 0 · `표로 보기` 0 · `/contact.html` 0 · 옛 제목 패턴(`총정리`·`한눈에 정리`·`쉽게 이해하기`·`(초보 필수)`·`선택 기준과 주의사항`) 0 · `가장 사랑받는` 0 · `로컬룰` 0 · `구현 방식` 0 · `영업일` 0 · `식수` 0.
+- **배포**: `main` `7377573` · `gh-pages` `e2aad0a`(dist 동기화, 부모 `e82e5f7`) · GitHub Pages build `status: built`(commit `e2aad0a08b17fc8eff03c76d5a1c1fc33b1ed221`, 2026-12-31T19:51:48Z).
+- **라이브 검증**(`scripts/verify_live_copyfix_guides.py` → `qa/live_verify_copyfix_guides_20270101.json`): `sitemap.xml` 93 URL 전수(`?cb=`): HTTP **200 93/93** · `index,follow` **93/93** · 금지어 0 · `미확인` 0 · `확인 필요` 39건 전부 `전화 확인 필요` · `검증 완료` 0 · 보이는 글자 `/contact.html` 0 · `읽는 시간` 0 · `한눈에 보기` 0 · `표로 보기` 0 · 옛 제목 패턴 0 · 기술 토큰 0. 가이드 15편 전부 200, 새 제목이 `title`·`og:title`·`h1`·브레드크럼에 일치, `lead` 와 첫 본문 문단 중복 0, 단일 FAQ 제목=질문, 다중 FAQ는 `자주 묻는 질문`. `/guide/` 목록 15행 모두 새 제목·내부 메모 0, 홈 가이드 카드 6편 새 제목 일치. 공식 출처 3/6/2 보존, 매너 표 5행, `faq` 문의하기 링크 PASS. 라이브 Playwright 360×780(2x): `목록`·`what-is`·`etiquette` overflow 0px · console 0 · pageerror 0 · HTTP ≥400 0 · h1 표시.
+- **스크린샷(라이브 360px, 2x)**: `/workspace/downloads/parkgolf_copyfix_guides_20270101/guides-m360-list.png` · `guides-m360-what-is.png` · `guides-m360-etiquette.png`.
+
 ## Phase 2로 넘어가기 전 체크리스트
 
 - [x] GitHub Pages 연결: `whiskyworld-kr/parkgolflink.kr` (public, 저장소 이름에 점 포함) · `gh-pages` 브랜치 루트 · CNAME `parkgolflink.kr`
