@@ -1,0 +1,232 @@
+{
+  "origin": "https://parkgolflink.kr",
+  "verified_at": "2026-12-31T19:32:51Z",
+  "main_sha": "e0efbde",
+  "gh_pages_sha": "e82e5f7",
+  "cache_buster": "1798745571",
+  "sitemap_status": 200,
+  "sitemap_urls": 93,
+  "http_200": 93,
+  "http_bad": [],
+  "index_follow": 93,
+  "robots_bad": [],
+  "totals": {
+    "mihwakin": 0,
+    "check_need_excl": 0,
+    "phone_check": 39,
+    "forbidden": 0,
+    "verified_done": 0,
+    "old_period": 0,
+    "old_title": 0,
+    "tokens": 0
+  },
+  "phone_check_pages": [
+    "https://parkgolflink.kr/",
+    "https://parkgolflink.kr/course/daegu/daegu-bullo-parkgolf/",
+    "https://parkgolflink.kr/course/ulsan/ulsan-grand-park-parkgolf/",
+    "https://parkgolflink.kr/course/seoul/seoul-seonam-water-reclamation-parkgolf/",
+    "https://parkgolflink.kr/course/seoul/seoul-jungrangcheon-1-parkgolf/",
+    "https://parkgolflink.kr/course/gyeonggi/gyeonggi-paju-simhaksan-parkgolf/",
+    "https://parkgolflink.kr/course/daegu/daegu-gangbyeon-parkgolf/",
+    "https://parkgolflink.kr/course/gangwon/gangwon-gangneung-parkgolf/",
+    "https://parkgolflink.kr/course/chungnam/chungnam-asan-yisunsin-parkgolf/",
+    "https://parkgolflink.kr/course/chungnam/chungnam-seosan-parkgolf/",
+    "https://parkgolflink.kr/course/jeonbuk/jeonbuk-iksan-mokcheon-parkgolf/",
+    "https://parkgolflink.kr/course/jeonbuk/jeonbuk-gunsan-susong-parkgolf/",
+    "https://parkgolflink.kr/course/jeonnam/jeonnam-suncheon-oeseo-parkgolf/",
+    "https://parkgolflink.kr/course/gyeongbuk/gyeongbuk-gumi-parkgolf/",
+    "https://parkgolflink.kr/course/gyeongnam/gyeongnam-jinju-songbaek-parkgolf/",
+    "https://parkgolflink.kr/course/jeju/jeju-aradong-parkgolf/",
+    "https://parkgolflink.kr/course/gangwon/gangwon-namdaecheon-parkgolf/",
+    "https://parkgolflink.kr/course/gangwon/gangwon-sancheoneo-parkgolf/",
+    "https://parkgolflink.kr/course/gyeonggi/gyeonggi-seongjeo-parkgolf/",
+    "https://parkgolflink.kr/course/gyeonggi/gyeonggi-seongnam-parkgolf/",
+    "https://parkgolflink.kr/course/gyeonggi/gyeonggi-dangjeong-parkgolf/"
+  ],
+  "checks": {
+    "home": {
+      "path": "/",
+      "status": 200,
+      "theme_tile_free_15": true,
+      "theme_tile_monday_7": true,
+      "data_free_1": 15,
+      "data_monday_1": 7,
+      "p03_sentence": true
+    },
+    "etiquette": {
+      "path": "/guide/etiquette-manner/",
+      "status": 200,
+      "title_5": true,
+      "table_rows": 5,
+      "old_title": 0
+    },
+    "theme_free": {
+      "path": "/theme/free/",
+      "status": 200,
+      "badge_15": true,
+      "cards": 15,
+      "has_dangjeong": true,
+      "new_period": true,
+      "old_period": 0
+    },
+    "theme_monday": {
+      "path": "/theme/open-monday/",
+      "status": 200,
+      "badge_7": true,
+      "heading_7": true,
+      "cards": 7,
+      "aradong_card": false,
+      "phone_note": true,
+      "null_note_8": true
+    },
+    "winter": {
+      "path": "/guide/winter-closure/",
+      "status": 200,
+      "source_links": 6,
+      "new_sources": true,
+      "old_claims": 0,
+      "new_summary": true
+    },
+    "reservation": {
+      "path": "/guide/reservation-methods/",
+      "status": 200,
+      "source_links": 3,
+      "new_source": true,
+      "verified_done": 0,
+      "old_claims": 0
+    },
+    "join": {
+      "path": "/guide/join-club/",
+      "status": 200,
+      "source_links": 2,
+      "new_source": true,
+      "old_claims": 0
+    },
+    "aradong": {
+      "path": "/course/jeju/jeju-aradong-parkgolf/",
+      "status": 200,
+      "related_title": true,
+      "related_link_count": 3,
+      "closed_note_new": true,
+      "phone_check_count": 3
+    },
+    "dangjeong": {
+      "path": "/course/gyeonggi/gyeonggi-dangjeong-parkgolf/",
+      "status": 200,
+      "new_fee": true,
+      "huic_source": true,
+      "monday_closed_badge": true,
+      "old_period": 0
+    }
+  },
+  "live_playwright_360": {
+    "home_filter": {
+      "path": "/",
+      "counts": {
+        "all": "표시 50곳",
+        "free": "표시 15곳",
+        "monday": "표시 7곳"
+      },
+      "http_status": 200
+    },
+    "etiquette": {
+      "path": "/guide/etiquette-manner/",
+      "http_status": 200,
+      "screenshot": "/workspace/downloads/parkgolf_copyfix_p05_8_20270101/p058-m360-etiquette.png",
+      "size_bytes": 73785,
+      "console_errors": 0,
+      "page_errors": 0,
+      "http_errors": 0,
+      "overflowPx": 0,
+      "h1Visible": true,
+      "mihwakin": 0,
+      "check_need": 0,
+      "phone_check": 0,
+      "banned": 0,
+      "check_need_excl_phone": 0,
+      "table_rows": 5
+    },
+    "theme_free": {
+      "path": "/theme/free/",
+      "http_status": 200,
+      "screenshot": "/workspace/downloads/parkgolf_copyfix_p05_8_20270101/p058-m360-theme-free.png",
+      "size_bytes": 88216,
+      "console_errors": 0,
+      "page_errors": 0,
+      "http_errors": 0,
+      "overflowPx": 0,
+      "h1Visible": true,
+      "mihwakin": 0,
+      "check_need": 0,
+      "phone_check": 0,
+      "banned": 0,
+      "check_need_excl_phone": 0,
+      "card_count": 15
+    },
+    "theme_monday": {
+      "path": "/theme/open-monday/",
+      "http_status": 200,
+      "screenshot": "/workspace/downloads/parkgolf_copyfix_p05_8_20270101/p058-m360-theme-monday.png",
+      "size_bytes": 89316,
+      "console_errors": 0,
+      "page_errors": 0,
+      "http_errors": 0,
+      "overflowPx": 0,
+      "h1Visible": true,
+      "mihwakin": 0,
+      "check_need": 0,
+      "phone_check": 0,
+      "banned": 0,
+      "check_need_excl_phone": 0,
+      "card_count": 7,
+      "phone_note_visible": true
+    },
+    "aradong_related": {
+      "path": "/course/jeju/jeju-aradong-parkgolf/",
+      "http_status": 200,
+      "screenshot": "/workspace/downloads/parkgolf_copyfix_p05_8_20270101/p058-m360-aradong-related.png",
+      "size_bytes": 88998,
+      "console_errors": 0,
+      "page_errors": 0,
+      "http_errors": 0,
+      "overflowPx": 0,
+      "h1Visible": true,
+      "mihwakin": 0,
+      "check_need": 3,
+      "phone_check": 3,
+      "banned": 0,
+      "check_need_excl_phone": 0,
+      "headerHeight": 111,
+      "headingVisible": true,
+      "headingTop": 127,
+      "sectionHeight": 213,
+      "link_count": 3,
+      "link_boxes": [
+        {
+          "text": "파크골프장 예약 방법 4가지 총정리 (선착순·온라인)",
+          "w": 328,
+          "h": 52,
+          "top": 167,
+          "inView": true
+        },
+        {
+          "text": "파크골프장 관외(타지역) 이용 가능 기준과 주의점",
+          "w": 328,
+          "h": 52,
+          "top": 228,
+          "inView": true
+        },
+        {
+          "text": "파크골프 초보 준비물 총정리 (필수·선택 구분)",
+          "w": 328,
+          "h": 52,
+          "top": 288,
+          "inView": true
+        }
+      ],
+      "scrollY": 1676
+    }
+  },
+  "result": "PASS",
+  "failures": []
+}
