@@ -70,9 +70,49 @@ SLUG_RE = re.compile(r"^[a-z0-9][a-z0-9-]*$")
 DATE_RE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
 TOKEN_RE = re.compile(r"\{\{([A-Z0-9_]+)\}\}")
 
-EDITORIAL_STANDARD_COURSE = "공식 출처에 적힌 내용만 게시 · 미확인 항목은 '미확인' 표시 · 운영기관 공식 안내 우선"
-EDITORIAL_STANDARD_REGION = "지자체·운영기관 공식 페이지로 확인된 구장만 게시 · 확인되지 않은 구장·필드는 게시하지 않음"
-EDITORIAL_STANDARD_THEME = "공식 출처로 확인된 구장만 테마별로 묶음 · 확인되지 않은 필드는 표시하지 않음 · 방문 전 운영기관 공식 안내 우선"
+# PG-AI-COPYFIX-20270101 P0-4 — 모르는 값은 카드·목록에서 숨기고, 상세 4칸 요약처럼
+# 자리를 꼭 보여야 하는 곳만 '전화 확인 필요' 한 가지 문구로 통일한다.
+UNKNOWN_LABEL = "미확인"
+PHONE_CHECK_LABEL = "전화 확인 필요"
+PHONE_CHECK_DETAIL = "운영기관에 전화로 문의해 주세요"
+
+
+def summary_item_is_unknown(item: dict) -> bool:
+    return item.get("label") == UNKNOWN_LABEL or "확인 필요" in str(item.get("detail", ""))
+
+
+def has_unknown_marker(text: str) -> bool:
+    t = str(text or "")
+    return UNKNOWN_LABEL in t or "확인 필요" in t
+
+
+def clean_parking_text(text: str) -> str:
+    """'가능 (…; 요금·면수 미확인)'에서 모르는 꼬리만 떼어 낸다(사실은 그대로)."""
+    return re.sub(r"\s*;\s*요금(?:·면수)?\s*미확인\s*\)", ")", str(text or "")).strip()
+
+
+def is_unknown_or_meta_line(text: str) -> bool:
+    t = str(text or "").strip()
+    if not t:
+        return False
+    if "일부 항목은 공식 출처에서 확인되지 않아" in t:
+        return True
+    return has_unknown_marker(t)
+
+
+def display_sections(course: dict) -> list:
+    """본문 섹션에서 모르는 값('미확인'·'확인 필요') 줄과 내부 메모를 빼고 보여 준다."""
+    out = []
+    for s in course["sections"]:
+        ns = dict(s)
+        if s.get("paragraphs") is not None:
+            ns["paragraphs"] = [p for p in s["paragraphs"] if not is_unknown_or_meta_line(p)]
+        if s.get("bullets") is not None:
+            ns["bullets"] = [b for b in s["bullets"] if not is_unknown_or_meta_line(b)]
+        if not (ns.get("paragraphs") or ns.get("bullets") or ns.get("tables")):
+            continue
+        out.append(ns)
+    return out
 
 DATA_DATE = "2026-12-31"
 MAILTO_TO = "gentlemcw@gmail.com"
@@ -315,7 +355,7 @@ def tables_to_html(tables) -> str:
 
 
 def tone_for(key: str, label: str) -> str:
-    if label == "미확인":
+    if label in (UNKNOWN_LABEL, PHONE_CHECK_LABEL):
         return "muted"
     table = {
         ("reservation", "예약 필수"): "info",
@@ -335,23 +375,34 @@ def summary_card_html(course: dict) -> str:
     s = course["summary"]
     badge = course.get("discount_badge")
     badge_html = f'<span class="summary-card__discount">{e(badge)}</span>' if badge else ""
+
+    def cell(key: str) -> tuple[str, str, str]:
+        item = s[key]
+        if summary_item_is_unknown(item):
+            return PHONE_CHECK_LABEL, PHONE_CHECK_DETAIL, "muted"
+        return item["label"], item["detail"], tone_for(key, item["label"])
+
+    res_label, res_detail, res_tone = cell("reservation")
+    nr_label, nr_detail, nr_tone = cell("nonresident")
+    fee_label, fee_detail, fee_tone = cell("fee")
+    size_label, size_detail, size_tone = cell("size")
     return render(
         "partials/summary_card.html",
         VERIFIED_AT=e(course["verified_at"]),
         SOURCE_NAME=e(course["official_sources"][0]["name"]),
         DISCOUNT_BADGE=badge_html,
-        RES_TONE=tone_for("reservation", s["reservation"]["label"]),
-        RES_LABEL=e(s["reservation"]["label"]),
-        RES_DETAIL=e(s["reservation"]["detail"]),
-        NR_TONE=tone_for("nonresident", s["nonresident"]["label"]),
-        NR_LABEL=e(s["nonresident"]["label"]),
-        NR_DETAIL=e(s["nonresident"]["detail"]),
-        FEE_TONE=tone_for("fee", s["fee"]["label"]),
-        FEE_LABEL=e(s["fee"]["label"]),
-        FEE_DETAIL=e(s["fee"]["detail"]),
-        SIZE_TONE=tone_for("size", s["size"]["label"]),
-        SIZE_LABEL=e(s["size"]["label"]),
-        SIZE_DETAIL=e(s["size"]["detail"]),
+        RES_TONE=res_tone,
+        RES_LABEL=e(res_label),
+        RES_DETAIL=e(res_detail),
+        NR_TONE=nr_tone,
+        NR_LABEL=e(nr_label),
+        NR_DETAIL=e(nr_detail),
+        FEE_TONE=fee_tone,
+        FEE_LABEL=e(fee_label),
+        FEE_DETAIL=e(fee_detail),
+        SIZE_TONE=size_tone,
+        SIZE_LABEL=e(size_label),
+        SIZE_DETAIL=e(size_detail),
     )
 
 
@@ -381,6 +432,7 @@ def notice_banner_html(course: dict) -> str:
 
 
 def mini_summary_html(course: dict) -> str:
+    """목록 카드의 4칸 미니 요약 — 모르는 항목은 칸 자체를 넣지 않는다(P0-4)."""
     s = course["summary"]
     items = [
         ("예약 가능 여부", "reservation"),
@@ -391,6 +443,8 @@ def mini_summary_html(course: dict) -> str:
     cells = []
     for label, key in items:
         item = s[key]
+        if summary_item_is_unknown(item):
+            continue
         cells.append(
             '<div class="mini-cell">'
             f'<span class="mini-cell__label">{e(label)}</span>'
@@ -420,10 +474,12 @@ def theme_flags(course: dict) -> dict:
 
 
 def fee_card_line(course: dict) -> str:
-    """카드 표준 한 줄: 확인일 2026-12-31 · 요금 {요금요약}."""
+    """카드 표준 한 줄: 확인일 2026-12-31 · 요금 {요금요약}. 요금을 모르면 요금 부분만 뺀다."""
     fee_summary = (course.get("fee_summary") or "").strip()
-    if not fee_summary:
+    if not fee_summary or has_unknown_marker(fee_summary):
         fee_summary = course["summary"]["fee"]["label"]
+    if has_unknown_marker(fee_summary):
+        return f"확인일 {DATA_DATE}"
     return f"확인일 {DATA_DATE} · 요금 {fee_summary}"
 
 
@@ -457,6 +513,8 @@ def course_cards_html(courses: list, region_by_code: dict) -> str:
         addr = (c.get("address") or "").strip()
         addr_html = f'  <span class="course-card__addr">{e(addr)}</span>\n' if addr else ""
         line = fee_card_line(c)
+        grid = mini_summary_html(c)
+        grid_html = f'  <span class="course-card__grid">{grid}</span>\n' if grid else ""
         cards.append(
             f'<a class="course-card" href="/course/{e(c["region"])}/{e(c["slug"])}/" data-course'
             f' data-search="{e(course_search_text(c, region))}"'
@@ -469,8 +527,8 @@ def course_cards_html(courses: list, region_by_code: dict) -> str:
             f'  <span class="course-card__meta" title="{e(line)}">{e(line)}</span>\n'
             + addr_html
             + (f'  <span class="course-card__notice">{e(c["notice_banner"])}</span>\n' if c.get("notice_banner") else "")
-            + f'  <span class="course-card__grid">{mini_summary_html(c)}</span>\n'
-            f'  <span class="course-card__more">4칸 요약과 출처 보기 →</span>\n'
+            + grid_html
+            + f'  <span class="course-card__more">4칸 요약과 출처 보기 →</span>\n'
             "</a>"
         )
     return '<div class="course-list">\n' + "\n".join(cards) + "\n</div>"
@@ -539,7 +597,7 @@ def region_tiles_html(regions: list, verified_counts: dict) -> str:
 
 def course_detail_html(course: dict) -> str:
     blocks = []
-    for s in course["sections"]:
+    for s in display_sections(course):
         parts = [f'<section class="detail-block" id="{e(s["id"])}">', f'<h2>{e(s["heading"])}</h2>']
         if s.get("paragraphs"):
             parts.append(paras_to_html(s["paragraphs"]))
@@ -612,7 +670,7 @@ def course_info_html(course: dict) -> str:
     if hours:
         rows.append(f'<div class="info-row"><dt>운영시간</dt><dd>{e(hours)}</dd></div>')
 
-    parking = (course.get("parking") or "").strip()
+    parking = clean_parking_text(course.get("parking") or "")
     if parking:
         rows.append(f'<div class="info-row"><dt>주차</dt><dd>{e(parking)}</dd></div>')
 
@@ -620,13 +678,14 @@ def course_info_html(course: dict) -> str:
     if closed_note:
         monday = course.get("open_monday")
         if monday is True:
-            badge = '<span class="info-badge info-badge--ok">월요일 운영</span>'
+            badge = ' <span class="info-badge info-badge--ok">월요일 운영</span>'
         elif monday is False:
-            badge = '<span class="info-badge info-badge--off">월요일 휴장</span>'
+            badge = ' <span class="info-badge info-badge--off">월요일 휴장</span>'
         else:
-            badge = '<span class="info-badge info-badge--muted">월요일 운영 확인 필요</span>'
+            # 월요일 운영 여부를 모르면 배지를 붙이지 않는다(P0-4).
+            badge = ""
         rows.append(
-            f'<div class="info-row"><dt>휴장일 · 월요일</dt><dd>{e(closed_note)} {badge}</dd></div>'
+            f'<div class="info-row"><dt>휴장일 · 월요일</dt><dd>{e(closed_note)}{badge}</dd></div>'
         )
 
     name = course["name"]
@@ -1072,13 +1131,11 @@ def build() -> dict:
             source_rows = [
                 ("공식 출처", f"각 구장 페이지의 공식 출처 링크 참조 (확인된 구장 {len(region_courses)}곳)"),
                 ("최종 확인일", "데이터 기준일 2026-12-31"),
-                ("편집 기준", EDITORIAL_STANDARD_REGION),
             ]
         else:
             source_rows = [
                 ("공식 출처", "아직 확인된 구장 없음 — 공식 출처 확인 후 게시"),
                 ("최종 확인일", "데이터 기준일 2026-12-31"),
-                ("편집 기준", EDITORIAL_STANDARD_REGION),
             ]
 
         pager_links = []
@@ -1165,8 +1222,6 @@ def build() -> dict:
         guide_source_rows = [
             ("공식 출처", source_links_html([(s["label"], s["url"]) for s in g["official_sources"]])),
             ("최종 확인일", e(f'{g["checked_date"]} (공식 출처 대조 확인)')),
-            ("편집 기준", e(guides_doc.get("editorial_standard", ""))),
-            ("문서 안내", e(guides_doc.get("note", ""))),
         ]
         b.write_page(
             f"/guide/{g['slug']}/",
@@ -1206,10 +1261,13 @@ def build() -> dict:
         if extra_urls:
             course_source_rows.append((f"추가 확인 출처 {len(extra_urls)}곳", extra_source_links_html(extra_urls)))
         course_source_rows.append(("최종 확인일", e(verified_text)))
-        course_source_rows.append(("편집 기준", EDITORIAL_STANDARD_COURSE))
-        lead_line = c.get("address") or (
-            f'정기 휴장일 · {c["closed_days"]}' if c.get("closed_days") else f'{r["name"]} 공식 출처 확인 구장'
-        )
+        lead_line = (c.get("address") or "").strip()
+        if not lead_line:
+            closed_days = (c.get("closed_days") or "").strip()
+            if closed_days and not has_unknown_marker(closed_days):
+                lead_line = f'정기 휴장일 · {closed_days}'
+            else:
+                lead_line = f'{r["name"]} 공식 출처 확인 구장'
         operator_chip = f'<span class="meta-chip">운영기관 {e(c["operator"])}</span>' if c.get("operator") else ""
         discount_chip = (
             f'<span class="meta-chip meta-chip--discount">{e(c["discount_badge"])}</span>'
@@ -1250,7 +1308,6 @@ def build() -> dict:
         theme_source_rows = [
             ("공식 출처", f"각 구장 페이지의 공식 출처 링크 참조 ({n}곳)"),
             ("최종 확인일", e(f"{DATA_DATE} (공식 출처 확인)")),
-            ("편집 기준", EDITORIAL_STANDARD_THEME),
         ]
         if t_courses:
             theme_course_block = (
