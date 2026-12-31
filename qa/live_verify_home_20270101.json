@@ -1,0 +1,153 @@
+{
+  "generated_at": "2027-01-01T05:37:52+0900",
+  "cb": "1798749472",
+  "main_sha": "e868f29",
+  "gh_pages_sha": "8b6829a",
+  "fails": [],
+  "sitemap": {
+    "http": 200,
+    "urls": 93
+  },
+  "all_urls": {
+    "ok200": 93,
+    "index_follow": 93,
+    "noindex": 0,
+    "banned": 0,
+    "mihwakin": 0,
+    "check_need_total": 39,
+    "phone_check": 39,
+    "tech_tokens": 0,
+    "home_changed": 1,
+    "other_same_as_dist": 92,
+    "other_changed": [],
+    "bad": []
+  },
+  "home": {
+    "http": 200,
+    "h1": "파크골프장, 가기 전에 네 가지만 먼저 보세요",
+    "lead": "예약 방법, 타지역 주민 이용 여부, 이용료, 홀 수를 구장마다 정리했습니다.",
+    "h1_ok": true,
+    "lead_ok": true,
+    "h1_visible_ok": true,
+    "lead_visible_ok": true,
+    "old_home_hits": {
+      "네 칸으로 먼저 봅니다": 0,
+      "가기 전에 꼭 알아야 할": 0,
+      "이용료가 무료로 공식 확인된 구장": 0,
+      "관외(타지역) 주민도 이용 가능한 구장": 0,
+      "온라인 예약·온라인 사전예약을 운영하는 구장": 0,
+      "월요일에 정기 휴장하지 않는 구장": 0,
+      "정보 기준": 0,
+      "공식 출처 우선": 0,
+      "데이터 기준일": 0,
+      "공식 출처에서 확인한 구장 정보를 게시합니다": 0,
+      "확인되지 않은": 0
+    },
+    "old_raw_hits": {
+      "네 칸으로 먼저 봅니다": 0,
+      "가기 전에 꼭 알아야 할": 0,
+      "이용료가 무료로 공식 확인된 구장": 0,
+      "관외(타지역) 주민도 이용 가능한 구장": 0,
+      "온라인 예약·온라인 사전예약을 운영하는 구장": 0,
+      "월요일에 정기 휴장하지 않는 구장": 0,
+      "정보 기준": 0,
+      "공식 출처 우선": 0,
+      "데이터 기준일": 0,
+      "공식 출처에서 확인한 구장 정보를 게시합니다": 0,
+      "확인되지 않은": 0
+    },
+    "old_8_places": 0,
+    "tiles": [
+      {
+        "slug": "free",
+        "title": "무료 파크골프장",
+        "desc": "돈 내지 않고 칠 수 있는 곳",
+        "count": "15곳"
+      },
+      {
+        "slug": "non-resident",
+        "title": "관외 이용 가능 파크골프장",
+        "desc": "타지역 주민도 갈 수 있는 곳",
+        "count": "12곳"
+      },
+      {
+        "slug": "online-reservation",
+        "title": "온라인 예약 가능 파크골프장",
+        "desc": "집에서 미리 예약할 수 있는 곳",
+        "count": "34곳"
+      },
+      {
+        "slug": "open-monday",
+        "title": "월요일 여는 파크골프장",
+        "desc": "월요일에도 여는 곳",
+        "count": "7곳"
+      }
+    ],
+    "tiles_ok": true,
+    "note_new": true,
+    "standards_heading": false,
+    "notice_box": 0,
+    "phase_note": 1,
+    "title": "파크골프링크 — 지역별 파크골프장 4칸 요약",
+    "meta_description": "전국 17개 시·도 파크골프장의 예약·관외 이용·이용료·홀 수를 공식 출처로 확인해 4칸 요약으로 정리합니다."
+  },
+  "home_changed_lines": {
+    "added": 8,
+    "removed": 14
+  },
+  "fixed": {
+    "robots.txt": {
+      "http": 200,
+      "same": true,
+      "sha256": "d91b490ca7254910f2767b7655869d763fa40b0eee84c3b814578ec87a732a0e"
+    },
+    "sitemap.xml": {
+      "http": 200,
+      "same": true,
+      "sha256": "c5e7befddf6bcae18968ae7de27361a6f383c87fba3c3e40229ed343c9b2c7e4"
+    },
+    "google86024c57f47f9ef7.html": {
+      "http": 200,
+      "same": true,
+      "sha256": "0deb59a05d8e421b9a4f2b987d4d86b52d4a708c01aaed0866a479ae63718648"
+    },
+    "CNAME": {
+      "http": 200,
+      "same": true,
+      "sha256": "16cf886ca414cd5a7fd35cba2b43c2a43245bc4598710e120f10c61aa5f4ee0f"
+    },
+    ".nojekyll": {
+      "http": 200,
+      "same": true,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  "playwright": {
+    "console_errors": [],
+    "page_errors": [],
+    "http_ge_400": [],
+    "shots": {
+      "home-m360": "/workspace/downloads/parkgolf_home_20270101/home-m360.png",
+      "themes": "/workspace/downloads/parkgolf_home_20270101/home-m360-themes.png",
+      "bottom": "/workspace/downloads/parkgolf_home_20270101/home-m360-bottom.png"
+    },
+    "metrics": {
+      "overflowPx": 0,
+      "h1Visible": true,
+      "h1": "파크골프장, 가기 전에 네 가지만 먼저 보세요",
+      "lead": "예약 방법, 타지역 주민 이용 여부, 이용료, 홀 수를 구장마다 정리했습니다.",
+      "tiles": [
+        "무료 파크골프장 돈 내지 않고 칠 수 있는 곳 15곳",
+        "관외 이용 가능 파크골프장 타지역 주민도 갈 수 있는 곳 12곳",
+        "온라인 예약 가능 파크골프장 집에서 미리 예약할 수 있는 곳 34곳",
+        "월요일 여는 파크골프장 월요일에도 여는 곳 7곳"
+      ],
+      "lastText": "구장 정보는 운영기관 공식 안내를 기준으로 하며, 최종 확인일은 2026-12-31입니다.",
+      "lastHeight": 62,
+      "bodyFont": 17,
+      "standardsHeading": false
+    },
+    "http_status": 200
+  },
+  "pass": true
+}

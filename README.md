@@ -373,6 +373,26 @@ python3 scripts/qa_pre_adsense.py   # PRE-ADSENSE 전체 QA (93페이지 × 3뷰
 - **라이브 검증**(`scripts/verify_live_copyfix_guides.py` → `qa/live_verify_copyfix_guides_20270101.json`): `sitemap.xml` 93 URL 전수(`?cb=`): HTTP **200 93/93** · `index,follow` **93/93** · 금지어 0 · `미확인` 0 · `확인 필요` 39건 전부 `전화 확인 필요` · `검증 완료` 0 · 보이는 글자 `/contact.html` 0 · `읽는 시간` 0 · `한눈에 보기` 0 · `표로 보기` 0 · 옛 제목 패턴 0 · 기술 토큰 0. 가이드 15편 전부 200, 새 제목이 `title`·`og:title`·`h1`·브레드크럼에 일치, `lead` 와 첫 본문 문단 중복 0, 단일 FAQ 제목=질문, 다중 FAQ는 `자주 묻는 질문`. `/guide/` 목록 15행 모두 새 제목·내부 메모 0, 홈 가이드 카드 6편 새 제목 일치. 공식 출처 3/6/2 보존, 매너 표 5행, `faq` 문의하기 링크 PASS. 라이브 Playwright 360×780(2x): `목록`·`what-is`·`etiquette` overflow 0px · console 0 · pageerror 0 · HTTP ≥400 0 · h1 표시.
 - **스크린샷(라이브 360px, 2x)**: `/workspace/downloads/parkgolf_copyfix_guides_20270101/guides-m360-list.png` · `guides-m360-what-is.png` · `guides-m360-etiquette.png`.
 
+## AI 문구 정리 — 홈 카피 자연화 (PG-AI-COPYFIX-20270101, 2027-01-01)
+
+`/workspace/downloads/parkgolf_copyfix_20270101/ai_copyfix.json` 의 `page_fixes.home` 3건만 반영했다. **홈(`dist/index.html`) 1장만** 바뀌고 다른 92페이지·템플릿·데이터·URL·`sitemap.xml`(93 URL)·`robots.txt`·인증파일·`CNAME`·에셋은 그대로다. 바뀐 파일: `templates/pages/home.html`, `scripts/build.py`(홈 전용 `HOME_THEME_DESCS`), `scripts/qa_copyfix_p0.py`(P0-3 홈 문장 상수 갱신), `dist/index.html`.
+
+| 위치 | 전 | 후 |
+| --- | --- | --- |
+| 홈 h1 | 파크골프장, 네 칸으로 먼저 봅니다. | 파크골프장, 가기 전에 네 가지만 먼저 보세요 |
+| 홈 리드 | 가기 전에 꼭 알아야 할 예약 방법, 타지역 주민 이용 여부, 이용료, 홀 수를 구장마다 정리했습니다. | 예약 방법, 타지역 주민 이용 여부, 이용료, 홀 수를 구장마다 정리했습니다. (h1과 겹치던 `가기 전에` 제거) |
+| 무료 타일 | 이용료가 무료로 공식 확인된 구장 · 15곳 | 돈 내지 않고 칠 수 있는 곳 · 15곳 |
+| 관외 타일 | 관외(타지역) 주민도 이용 가능한 구장 · 12곳 | 타지역 주민도 갈 수 있는 곳 · 12곳 |
+| 온라인 예약 타일 | 온라인 예약·온라인 사전예약을 운영하는 구장 · 34곳 | 집에서 미리 예약할 수 있는 곳 · 34곳 |
+| 월요일 타일 | 월요일에 정기 휴장하지 않는 구장 · 7곳 | 월요일에도 여는 곳 · 7곳 (아라동 분리 기준 유지, `8곳` 0) |
+| 정보 기준 섹션 | `정보 기준` 제목 + 안내 박스 + `데이터 기준일 2026-12-31.` | 제목·박스 삭제, 한 줄 알약 `구장 정보는 운영기관 공식 안내를 기준으로 하며, 최종 확인일은 2026-12-31입니다.` |
+
+- 홈 테마 타일 설명만 `HOME_THEME_DESCS` 로 갈아 끼워 `/region/` 타일(기존 `THEMES.desc`)·테마 4페이지는 건드리지 않았다. 타일 제목은 테마 페이지와 같은 이름을 유지한다.
+- `qa_copyfix_p0.py` 의 `P03_NEW` 는 홈 리드 문장이 바뀐 만큼 새 문장으로 갱신했다(검사 취지 동일: 홈에 새 문장이 있고 옛 문장 0). `qa_copyfix_p058.py` 의 홈 타일 정규식(`무료 파크골프장.*?15곳`, `월요일 여는 파크골프장.*?7곳`)은 제목을 유지해 수정 없이 통과했다.
+- **로컬 QA**: `qa_copyfix_p0.py` FAILURES 0 · `qa_copyfix_p058.py` FAILURES 0 · `qa_h4.py` **93페이지 × 3뷰포트 = 279/279 PASS**(overflow 0px · body 17px · touch 44px · console 0 · 금지어 0 · `미확인` 0).
+- **배포·라이브 검증**(`scripts/verify_live_home_20270101.py` → `qa/live_verify_home_20270101.json`): `main` `e868f29` · `gh-pages` `8b6829a`(dist 동기화, 부모 `265520b`) · GitHub Pages build `status: built`(commit `8b6829a`). `sitemap.xml` 93 URL 전수(`?cb=`) HTTP **200 93/93** · `index,follow` **93/93** · 금지어 0 · `미확인` 0 · `확인 필요` 39건 전부 `전화 확인 필요` · 기술 토큰 0 · 비홈 92페이지 라이브 sha256 = 로컬 dist(변경 없음). 홈: 새 h1·리드 노출, 옛 문구 0(`네 칸으로 먼저 봅니다`·`가기 전에 꼭 알아야 할`·옛 테마 설명 4개·`정보 기준`·`공식 출처 우선`·`데이터 기준일`), 테마 타일 4개(15/12/34/7곳)·`8곳` 0, 한 줄 알약 1개. `robots.txt`·`sitemap.xml`·`google86024c57f47f9ef7.html`·`CNAME`·`.nojekyll` 해시 무변경. 라이브 Playwright 360×780(2x) 홈: overflow 0px · console 0 · pageerror 0 · HTTP ≥400 0 · h1 표시.
+- **스크린샷(라이브 360px, 2x)**: `/workspace/downloads/parkgolf_home_20270101/home-m360.png`(+ 같은 폴더 `home-m360-themes.png` · `home-m360-bottom.png`).
+
 ## Phase 2로 넘어가기 전 체크리스트
 
 - [x] GitHub Pages 연결: `whiskyworld-kr/parkgolflink.kr` (public, 저장소 이름에 점 포함) · `gh-pages` 브랜치 루트 · CNAME `parkgolflink.kr`
