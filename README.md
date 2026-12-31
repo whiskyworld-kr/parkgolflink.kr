@@ -287,6 +287,22 @@ python3 scripts/qa_pre_adsense.py   # PRE-ADSENSE 전체 QA (93페이지 × 3뷰
 - **최종 감사 JSON**: `/workspace/downloads/parkgolf_addon_20261231/pg_h4_addon_audit_20261231.json`, 스크린샷: `addon-m360-home.png` · `addon-m360-course.png`(경주파크골프장 2구장) · `addon-m360-404.png`.
 - **고정 파일**: `about.html`·`contact.html`·`terms.html`·`privacy.html` 의 `<main>`·푸터 해시 무변경(바뀐 것은 `base.html` 의 OG/twitter 메타 추가뿐). `robots.txt`·`sitemap.xml`(93 URL 동일)·`google86024c57f47f9ef7.html`·Naver 메타·`dist/CNAME`·`dist/.nojekyll` 무변경. WhiskyWorld 저장소·폴더는 건드리지 않았다.
 
+## AI 문구 정리 P0-1~P0-4 반영 (PG-AI-COPYFIX-20270101, 2027-01-01)
+
+`/workspace/downloads/parkgolf_copyfix_20270101/ai_copyfix.json` 의 **P0-1~P0-4 만** 공통 템플릿·빌드에 반영했다. P0-5~P0-8, 가이드 제목·본문, URL·slug, `sitemap.xml`(93 URL), `robots.txt`, `404.html`, `og-default.png`, Google/Naver 확인 파일·메타, 정책 5페이지 본문은 손대지 않았다.
+
+- **P0-1 (가이드 15편 문서 안내 삭제)**: `scripts/build.py` 가 `guides.json` 의 `note` 행을 출력하지 않게 하고, `data/guides.json` 의 `note`·`editorial_standard` 필드를 지웠다. 가이드 15편에서 '문서 안내'(협회 규정 PDF 세부 조항…쿠팡파트너스·외부 제휴 링크 없음) 행 삭제, 0건.
+- **P0-2 (편집 기준 박스 → 한 줄)**: `source-slot` 의 '편집 기준' 행(가이드 15 · 구장 50 · 지역 17 · 테마 4 = **86페이지**)과 4종 편집 기준 문구를 모두 지우고, 제목을 `공식 출처 · 최종 확인일` 로 바꾸고, 같은 자리에 한 줄 `요금과 예약 방법은 바뀔 수 있습니다. 가기 전에 구장 안내를 확인해 주세요.` 를 넣었다(`templates/partials/source_slot.html`, `.source-note`). 86/86페이지 1회씩.
+- **P0-3 (홈 문장 교체)**: 홈 첫 화면 리드를 `가기 전에 꼭 알아야 할 예약 방법, 타지역 주민 이용 여부, 이용료, 홀 수를 구장마다 정리했습니다.` 로 교체. PG-H4-COPYFIX 가 지목한 나머지 3문장도 '미확인' 설명 없이 교체 — 범례 설명 → `모든 구장 페이지 맨 위에 같은 네 칸이 있습니다. 공식 안내에서 확인한 내용부터 먼저 보여드립니다.`, 정보 기준 안내 → `공식 출처 우선 · 최종 확인일 표시 · 운영기관 공식 안내가 항상 우선합니다.`(+소개·약관 링크), 하단 기준 문장 → `공식 출처에서 확인한 구장 정보를 게시합니다. 데이터 기준일 2026-12-31.` 4칸 범례의 '미확인' 선택지 4곳은 `전화 확인 필요` 로 바꿨다.
+- **P0-4 ('미확인'·'확인 필요' 숨김·통일)**: `data/courses.json` 원본·VERIFIED 사실 데이터는 수정하지 않고 렌더 단계에서 처리했다.
+  - 목록 카드(홈·`/region/`·지역 17·테마 4): 모르는 칸은 카드에서 숨김 — 미니 칸 **135칸**(20개 구장) 제거.
+  - 구장 상세 4칸 요약: 모르는 칸 35칸(예약 9 · 관외 13 · 요금 7 · 홀 수 6)은 `전화 확인 필요`(상세 `운영기관에 전화로 문의해 주세요`, 점선 muted 톤)로 통일.
+  - 상세 본문: 모르는 값 불릿 28줄·문단 18개·내부 메모 문단 20개 삭제(내용이 빈 섹션 32개는 통째로 제외).
+  - 기본 정보: `월요일 운영 확인 필요` 배지 11곳 숨김, 주차 문구의 `; 요금·면수 미확인` 꼬리 8곳 정리, 카드 한 줄의 `요금 확인 필요` 7곳은 `확인일 2026-12-31` 만, 주소 없는 구장의 `정기 휴장일 · 확인 필요` 리드 2곳은 지역·공식 출처 문구로 대체.
+- **QA**: `scripts/qa_h4.py` 로컬 전수 **93페이지 × 3뷰포트 = 279/279 PASS** (overflow 0px · body 17px · touch 44px · console 0 · 금지어 0 · 보이는 글자 '미확인' 0). `scripts/qa_copyfix_p0.py` → `qa/copyfix_p0_local.json` **PASS**: P0-1 옛 문구 0 · P0-2 옛 문구 0, 한 줄 안내 86/86p · P0-3 새 문장 true, 홈 옛 '미확인' 설명 0 · P0-4 '미확인' 0, '확인 필요' 39건 전부 `전화 확인 필요`(그 외 0) · 금지어 0 · 기술 토큰 0 · 대표 18경로 × 3뷰포트 실패 0.
+- **배포·라이브 검증** (`scripts/verify_live_copyfix_p0.py` → `qa/live_verify_copyfix_p0_20270101.json`): `main` `0e19697` · `gh-pages` `2d24b37` · Pages build `status: built`(commit `2d24b37`). `sitemap.xml` 93 URL 전수 HTTP **200 93/93** · `index,follow` **93/93** · 금지어 0 · 기술 토큰 0 · 보이는 글자 '미확인' **0** · '확인 필요' **39건 전부 `전화 확인 필요`**(21페이지: 홈 4 + 구장 상세 35) · P0-1/P0-2 옛 문구 0 · 한 줄 안내 86/86p. 캐시 버스터(`?cb=`) 확인: 홈(P0-3 새 문장 4칸 범례 `전화 확인 필요`), `/guide/what-is-parkgolf/`(문서 안내 0·편집 기준 0·한 줄 안내 1), `/course/jeju/jeju-aradong-parkgolf/`(전화 확인 필요 3·한 줄 안내 1) 모두 200. 라이브 Playwright 360px 3페이지: console 0 · pageerror 0 · HTTP ≥400 0 · overflow 0px · h1 표시 · '미확인' 0.
+- **스크린샷(라이브 360px)**: `/workspace/downloads/parkgolf_copyfix_20270101/p0-m360-home.png` · `p0-m360-guide.png` · `p0-m360-course.png` (전체 페이지본 `p0-m360-{home,guide,course}-full.png` 동봉).
+
 ## Phase 2로 넘어가기 전 체크리스트
 
 - [x] GitHub Pages 연결: `whiskyworld-kr/parkgolflink.kr` (public, 저장소 이름에 점 포함) · `gh-pages` 브랜치 루트 · CNAME `parkgolflink.kr`
