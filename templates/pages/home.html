@@ -25,6 +25,13 @@
   </div>
 </section>
 
+<section class="section" aria-labelledby="themes-title">
+  <div class="section__head">
+    <h2 class="section__title" id="themes-title">테마별로 찾기</h2>
+  </div>
+  {{THEME_TILES}}
+</section>
+
 <section class="section" aria-labelledby="legend-title">
   <div class="section__head">
     <h2 class="section__title" id="legend-title">4칸 요약 카드, 이렇게 읽어요</h2>
@@ -43,7 +50,9 @@
     <h2 class="section__title" id="courses-title">확인된 구장</h2>
     <a class="section__more" href="/region/">지역 전체 보기 →</a>
   </div>
+  {{COURSE_FINDER}}
   {{VERIFIED_COURSES}}
+  {{FINDER_EMPTY}}
 </section>
 
 <section class="section" aria-labelledby="regions-title">

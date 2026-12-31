@@ -1,0 +1,13 @@
+<section class="info-card" id="course-info" aria-labelledby="course-info-title">
+  <div class="info-card__head">
+    <h2 class="info-card__title" id="course-info-title">구장 기본 정보</h2>
+    <span class="info-card__date">최종 확인일: {{DATA_DATE}}</span>
+  </div>
+  <dl class="info-list">
+{{ROWS}}
+  </dl>
+  <div class="info-fix">
+    <a class="btn btn--ghost btn--sm info-fix__btn" href="{{MAILTO_HREF}}">틀린 정보 알려주기</a>
+    <p class="info-fix__note">공식 안내와 다른 내용을 발견하면 이메일로 알려 주세요. 확인 후 고치겠습니다.</p>
+  </div>
+</section>

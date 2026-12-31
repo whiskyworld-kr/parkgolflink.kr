@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""파크골프링크 (ParkGolfLink) — H4 정적 빌더 (로컬 전용, PG-H4-VERIFIED50-20261231).
+"""파크골프링크 (ParkGolfLink) — 정적 빌더 (로컬 전용, PG-BENCHMARK-2SITES-PRE-POST-20261231 + PG-H4-PRE-ADSENSE, 2026-12-31).
 
 하는 일
   1. data/regions.json, data/guides.json, data/courses.json 을 읽고 검증한다.
@@ -19,6 +19,7 @@ import re
 import shutil
 import sys
 from pathlib import Path
+from urllib.parse import parse_qs, quote, urlparse
 
 ROOT = Path(__file__).resolve().parent.parent
 DATA_DIR = ROOT / "data"
@@ -64,6 +65,55 @@ TOKEN_RE = re.compile(r"\{\{([A-Z0-9_]+)\}\}")
 
 EDITORIAL_STANDARD_COURSE = "공식 출처에 적힌 내용만 게시 · 미확인 항목은 '미확인' 표시 · 운영기관 공식 안내 우선"
 EDITORIAL_STANDARD_REGION = "지자체·운영기관 공식 페이지로 확인된 구장만 게시 · 확인되지 않은 구장·필드는 게시하지 않음"
+EDITORIAL_STANDARD_THEME = "공식 출처로 확인된 구장만 테마별로 묶음 · 확인되지 않은 필드는 표시하지 않음 · 방문 전 운영기관 공식 안내 우선"
+
+DATA_DATE = "2026-12-31"
+MAILTO_TO = "gentlemcw@gmail.com"
+
+# 테마별 구장 모음 (/theme/{slug}/) — 2026-12-31 공식정보 보강 데이터 기준.
+THEMES = [
+    {
+        "slug": "free",
+        "key": "free",
+        "title": "무료 파크골프장",
+        "chip": "무료",
+        "desc": "이용료가 무료로 공식 확인된 구장",
+        "intro": "이용료가 무료라고 공식 안내에 확인된 파크골프장을 모았습니다. 무료 여부와 이용 조건은 구장마다 다를 수 있으니 방문 전 각 구장 페이지와 공식 출처를 확인하세요.",
+        "heading": "무료로 확인된 구장",
+    },
+    {
+        "slug": "non-resident",
+        "key": "nonresident",
+        "title": "관외 이용 가능 파크골프장",
+        "chip": "관외 가능",
+        "desc": "관외(타지역) 주민도 이용 가능한 구장",
+        "intro": "거주 지역이 달라도 이용할 수 있다고 공식 확인된 파크골프장을 모았습니다. 관외 이용은 예약 방법과 신분증 확인 등 조건이 붙는 경우가 있습니다.",
+        "heading": "관외 이용 '가능'으로 확인된 구장",
+    },
+    {
+        "slug": "online-reservation",
+        "key": "online",
+        "title": "온라인 예약 가능 파크골프장",
+        "chip": "온라인 예약",
+        "desc": "온라인 예약·온라인 사전예약을 운영하는 구장",
+        "intro": "온라인 예약, 온라인·현장 혼합, 온라인 사전예약(추첨 포함)으로 접수한다고 공식 확인된 파크골프장을 모았습니다. 예약 전에 회원가입·관내 한정 등 조건을 확인하세요.",
+        "heading": "온라인 예약으로 확인된 구장",
+    },
+    {
+        "slug": "open-monday",
+        "key": "monday",
+        "title": "월요일 여는 파크골프장",
+        "chip": "월요일 운영",
+        "desc": "월요일에 정기 휴장하지 않는 구장",
+        "intro": "월요일에 문을 여는 파크골프장을 모았습니다. 공식 휴장일이 화요일·수요일이거나 정기 휴장일이 없다고 확인된 구장입니다. 공휴일·기상악화·잔디 생육기간에는 쉴 수 있습니다.",
+        "heading": "월요일 정상 운영으로 확인된 구장",
+    },
+]
+
+THEME_DATA_NOTE = (
+    "이 목록은 2026-12-31 기준 지자체·운영기관 공식 안내로 확인된 내용만 담았습니다. "
+    "공식 안내가 바뀌면 실제 운영과 다를 수 있으니 방문 전 구장 페이지의 공식 출처와 전화로 확인하세요."
+)
 
 
 class BuildError(Exception):
@@ -192,6 +242,28 @@ def validate(regions: list, guides: list, courses: list) -> None:
                 raise BuildError(f"VERIFIED 구장 {c['id']} 의 공식 출처 항목이 잘못됐습니다: {s}")
         if not c.get("sections"):
             raise BuildError(f"VERIFIED 구장 {c['id']} 에 sections 가 없습니다")
+        # 2026-12-31 공식정보 보강 필드 검증 (null 은 허용 — 화면에서 깔끔히 숨김)
+        if c.get("open_monday") not in (True, False, None):
+            raise BuildError(f"VERIFIED 구장 {c['id']} 의 open_monday 값이 잘못됐습니다: {c.get('open_monday')!r}")
+        for key in ("address", "phone", "hours", "parking", "closed_note", "source_url"):
+            val = c.get(key)
+            if val is not None and (not isinstance(val, str) or not val.strip()):
+                raise BuildError(f"VERIFIED 구장 {c['id']} 의 {key} 형식이 잘못됐습니다: {val!r}")
+        if not c.get("closed_note"):
+            raise BuildError(f"VERIFIED 구장 {c['id']} 에 closed_note 가 없습니다")
+        if c.get("phone") is None and c.get("phone_detail"):
+            raise BuildError(f"VERIFIED 구장 {c['id']} 는 phone 없이 phone_detail 만 있습니다")
+        surls = c.get("source_urls")
+        if not isinstance(surls, list) or not surls:
+            raise BuildError(f"VERIFIED 구장 {c['id']} 에 source_urls 가 없습니다")
+        for u in surls:
+            if not str(u).startswith("http"):
+                raise BuildError(f"VERIFIED 구장 {c['id']} 의 source_urls 항목이 잘못됐습니다: {u}")
+        if c.get("source_url") and c["source_url"] not in surls:
+            raise BuildError(f"VERIFIED 구장 {c['id']} 의 source_url 이 source_urls 에 없습니다")
+        for d in c.get("phone_detail") or []:
+            if not isinstance(d, dict) or not d.get("label") or not d.get("value"):
+                raise BuildError(f"VERIFIED 구장 {c['id']} 의 phone_detail 항목이 잘못됐습니다: {d}")
         sec_ids = set()
         for s in c["sections"]:
             if not SLUG_RE.match(str(s.get("id", ""))) or not s.get("heading"):
@@ -321,23 +393,115 @@ def mini_summary_html(course: dict) -> str:
     return "".join(cells)
 
 
+def theme_flags(course: dict) -> dict:
+    """테마별 구장 분류 — 2026-12-31 공식 확인 데이터 기준.
+
+    free         이용료 라벨이 '무료'
+    nonresident  관외 이용 라벨이 '가능'
+    online       예약 라벨이 온라인 예약/온라인·현장 혼합 이거나 reservation_type 에 '온라인' 포함
+    monday       open_monday 가 True (공식 휴장일이 화·수요일이거나 정기 휴장일 없음)
+    """
+    s = course["summary"]
+    rt = str(course.get("reservation_type") or "")
+    label = s["reservation"]["label"]
+    return {
+        "free": s["fee"]["label"] == "무료",
+        "nonresident": s["nonresident"]["label"] == "가능",
+        "online": any(k in rt for k in ("온라인", "인터넷", "사전예약")) or label in ("온라인 예약", "온라인·현장 혼합"),
+        "monday": course.get("open_monday") is True,
+    }
+
+
+def fee_card_line(course: dict) -> str:
+    """카드 표준 한 줄: 확인일 2026-12-31 · 요금 {요금요약}."""
+    fee_summary = (course.get("fee_summary") or "").strip()
+    if not fee_summary:
+        fee_summary = course["summary"]["fee"]["label"]
+    return f"확인일 {DATA_DATE} · 요금 {fee_summary}"
+
+
+def course_search_text(course: dict, region: dict) -> str:
+    parts = [course["name"], region["name"], region["short"], course.get("address") or ""]
+    return " ".join(p for p in parts if p)
+
+
+def digits_only(text: str) -> str:
+    return re.sub(r"[^0-9+]", "", text or "")
+
+
+def tel_href(phone: str) -> str | None:
+    """대표전화 → tel: 링크용. '054-480-4924~4926' 처럼 범위면 앞 번호만 연결."""
+    if not phone:
+        return None
+    head = re.split(r"[~,]", phone.strip())[0]
+    num = digits_only(head)
+    if len(num) < 7:
+        return None
+    return "tel:" + num
+
+
 def course_cards_html(courses: list, region_by_code: dict) -> str:
     if not courses:
         return ""
     cards = []
     for c in courses:
-        region_name = region_by_code[c["region"]]["name"]
+        region = region_by_code[c["region"]]
+        flags = theme_flags(c)
+        addr = (c.get("address") or "").strip()
+        addr_html = f'  <span class="course-card__addr">{e(addr)}</span>\n' if addr else ""
+        line = fee_card_line(c)
         cards.append(
-            f'<a class="course-card" href="/course/{e(c["region"])}/{e(c["slug"])}/">\n'
+            f'<a class="course-card" href="/course/{e(c["region"])}/{e(c["slug"])}/" data-course'
+            f' data-search="{e(course_search_text(c, region))}"'
+            f' data-free="{"1" if flags["free"] else "0"}"'
+            f' data-nonresident="{"1" if flags["nonresident"] else "0"}"'
+            f' data-online="{"1" if flags["online"] else "0"}"'
+            f' data-monday="{"1" if flags["monday"] else "0"}">\n'
             f'  <span class="course-card__top"><span class="course-card__name">{e(c["name"])}</span>'
-            f'<span class="course-card__region">{e(region_name)}</span></span>\n'
-            f'  <span class="course-card__addr">{e(c.get("address") or "")}</span>\n'
+            f'<span class="course-card__region">{e(region["name"])}</span></span>\n'
+            f'  <span class="course-card__meta" title="{e(line)}">{e(line)}</span>\n'
+            + addr_html
             + (f'  <span class="course-card__notice">{e(c["notice_banner"])}</span>\n' if c.get("notice_banner") else "")
             + f'  <span class="course-card__grid">{mini_summary_html(c)}</span>\n'
             f'  <span class="course-card__more">4칸 요약과 출처 보기 →</span>\n'
             "</a>"
         )
     return '<div class="course-list">\n' + "\n".join(cards) + "\n</div>"
+
+
+def finder_html(total: int) -> str:
+    """홈·지역 목록용 클라이언트 검색 + 조건 필터 (외부 라이브러리 없음)."""
+    chips = ['<button type="button" class="chip is-active" data-filter="all" aria-pressed="true">전체</button>']
+    for t in THEMES:
+        chips.append(
+            f'<button type="button" class="chip" data-filter="{e(t["key"])}" aria-pressed="false">{e(t["chip"])}</button>'
+        )
+    return render(
+        "partials/finder.html",
+        CHIPS="\n      ".join(chips),
+        TOTAL=str(total),
+    )
+
+
+def finder_empty_html() -> str:
+    return (
+        '<p class="finder-empty" data-finder-empty role="status" hidden>'
+        "조건에 맞는 구장이 없습니다. 검색어를 바꾸거나 다른 조건을 눌러 보세요."
+        "</p>"
+    )
+
+
+def theme_tiles_html(theme_counts: dict) -> str:
+    rows = []
+    for t in THEMES:
+        n = theme_counts.get(t["slug"], 0)
+        rows.append(
+            f'<li><a class="theme-tile" href="/theme/{e(t["slug"])}/">'
+            f'<span class="theme-tile__title">{e(t["title"])}</span>'
+            f'<span class="theme-tile__desc">{e(t["desc"])}</span>'
+            f'<span class="theme-tile__count">{n}곳</span></a></li>'
+        )
+    return '<ul class="theme-grid" aria-label="테마별 구장">\n' + "\n".join(rows) + "\n</ul>"
 
 
 def guide_rows_html(guides: list, limit: int | None = None) -> str:
@@ -357,13 +521,11 @@ def region_tiles_html(regions: list, verified_counts: dict) -> str:
     rows = []
     for r in regions:
         n = verified_counts.get(r["code"], 0)
-        if n:
-            count_html = f'<span class="region-tile__count">확인 {n}곳</span>'
-        else:
-            count_html = '<span class="region-tile__count is-zero">확인 중</span>'
+        zero = " is-zero" if not n else ""
         rows.append(
-            f'<li><a class="region-tile" href="/region/{e(r["code"])}/">'
-            f'<span class="region-tile__short">{e(r["short"])}</span>{count_html}</a></li>'
+            f'<li><a class="region-tile" href="/region/{e(r["code"])}/" aria-label="{e(r["name"])} · {n}곳">'
+            f'<span class="region-tile__short">{e(r["short"])}</span>'
+            f'<span class="region-tile__count{zero}">{n}곳</span></a></li>'
         )
     return '<ul class="region-grid" aria-label="지역 목록">\n' + "\n".join(rows) + "\n</ul>"
 
@@ -380,6 +542,207 @@ def course_detail_html(course: dict) -> str:
             parts.append(tables_to_html(s["tables"]))
         parts.append("</section>")
         blocks.append("\n".join(parts))
+    return "\n".join(blocks)
+
+
+def extra_source_links_html(urls: list[str]) -> str:
+    """source_urls 중 official_sources 에 없는 추가 공식 페이지 — 도메인 라벨 링크."""
+    out = []
+    for url in urls:
+        host = urlparse(url).netloc
+        if host.startswith("www."):
+            host = host[4:]
+        out.append(
+            f'<a class="source-link" href="{e(url)}" target="_blank" rel="noopener noreferrer">{e(host)} ↗</a>'
+            f'<span class="source-url">{e(url)}</span>'
+        )
+    return "".join(out)
+
+
+def course_info_html(course: dict) -> str:
+    """구장 상세 — 공식 확인 기본 정보 5항목(주소·대표전화·운영시간·주차·휴장일/월요일 운영).
+
+    null(미확인) 항목은 줄 자체를 넣지 않는다.
+    """
+    rows: list[str] = []
+
+    address = (course.get("address") or "").strip()
+    if address:
+        main, note = address, ""
+        if " — " in address:
+            main, note = address.split(" — ", 1)
+        dd = e(main)
+        if note:
+            dd += f'<span class="info-note">{e(note)}</span>'
+        rows.append(f'<div class="info-row"><dt>주소</dt><dd>{dd}</dd></div>')
+
+    phone = (course.get("phone") or "").strip()
+    if phone:
+        href = tel_href(phone)
+        main_tel = (
+            f'<a class="info-tel" href="{e(href)}"><span class="info-tel__num">{e(phone)}</span></a>'
+            if href else f'<span class="info-tel__num">{e(phone)}</span>'
+        )
+        extras = []
+        for d in course.get("phone_detail") or []:
+            val = str(d.get("value", "")).strip()
+            if not val or digits_only(val) == digits_only(phone):
+                continue
+            h = tel_href(val)
+            val_html = (
+                f'<a class="info-tel" href="{e(h)}"><span class="info-tel__num">{e(val)}</span></a>'
+                if h else f'<span class="info-tel__num">{e(val)}</span>'
+            )
+            extras.append(
+                f'<span class="info-tel-item"><span class="info-tel-item__label">{e(d.get("label"))}</span>{val_html}</span>'
+            )
+        dd = main_tel
+        if extras:
+            dd += '<span class="info-tel-list">' + "".join(extras) + "</span>"
+        rows.append(f'<div class="info-row"><dt>대표전화</dt><dd>{dd}</dd></div>')
+
+    hours = (course.get("hours") or "").strip()
+    if hours:
+        rows.append(f'<div class="info-row"><dt>운영시간</dt><dd>{e(hours)}</dd></div>')
+
+    parking = (course.get("parking") or "").strip()
+    if parking:
+        rows.append(f'<div class="info-row"><dt>주차</dt><dd>{e(parking)}</dd></div>')
+
+    closed_note = (course.get("closed_note") or "").strip()
+    if closed_note:
+        monday = course.get("open_monday")
+        if monday is True:
+            badge = '<span class="info-badge info-badge--ok">월요일 운영</span>'
+        elif monday is False:
+            badge = '<span class="info-badge info-badge--off">월요일 휴장</span>'
+        else:
+            badge = '<span class="info-badge info-badge--muted">월요일 운영 확인 필요</span>'
+        rows.append(
+            f'<div class="info-row"><dt>휴장일 · 월요일</dt><dd>{e(closed_note)} {badge}</dd></div>'
+        )
+
+    name = course["name"]
+    # 제목: [파크골프링크 정보수정] {구장명} — 공백은 %20, 구장명은 URL 인코딩
+    mailto = f"mailto:{MAILTO_TO}?subject=%5B파크골프링크%20정보수정%5D%20{quote(name, safe='')}"
+    return render(
+        "partials/course_info.html",
+        DATA_DATE=e(DATA_DATE),
+        ROWS="\n".join(rows),
+        MAILTO_HREF=e(mailto),
+    )
+
+
+def course_guides_html(course: dict, guide_by_slug: dict) -> str:
+    """구장 상세 — 관련 이용 가이드 2~3개 (예약·관외·무료/입문)."""
+    flags = theme_flags(course)
+    slugs = ["reservation-methods", "out-of-town-guide"]
+    slugs.append("find-free-courses" if flags["free"] else "beginner-essentials")
+    items = "\n".join(
+        f'    <li><a href="/guide/{e(slug)}/">{e(guide_by_slug[slug]["title"])}</a></li>'
+        for slug in slugs
+        if slug in guide_by_slug
+    )
+    return (
+        '<section class="section" aria-labelledby="course-guide-title">\n'
+        '  <div class="section__head">\n'
+        '    <h2 class="section__title" id="course-guide-title">관련 이용 가이드</h2>\n'
+        '  </div>\n'
+        f'  <ul class="related-links">\n{items}\n  </ul>\n'
+        "</section>"
+    )
+
+
+def theme_guide_links_html(guide_by_slug: dict) -> str:
+    slugs = ["reservation-methods", "out-of-town-guide", "find-free-courses"]
+    items = "\n".join(
+        f'    <li><a href="/guide/{e(s)}/">{e(guide_by_slug[s]["title"])}</a></li>'
+        for s in slugs
+        if s in guide_by_slug
+    )
+    return f'<ul class="related-links">\n{items}\n  </ul>'
+
+
+def note_box_html(label: str, body_html: str, tone: str = "") -> str:
+    cls = "note-box" + (f" note-box--{tone}" if tone else "")
+    return (
+        f'<div class="{cls}" role="note">\n'
+        f'  <p class="note-box__label">{e(label)}</p>\n'
+        f"  {body_html}\n"
+        "</div>"
+    )
+
+
+def theme_notes_html(slug: str, t_courses: list, guide_by_slug: dict, verified: list) -> str:
+    """테마 페이지 안내 상자 — 데이터 기준과 빠진 구장을 정직하게 설명한다."""
+    n = len(t_courses)
+
+    def count_where(pred) -> int:
+        return sum(1 for c in verified if pred(c))
+
+    blocks: list[str] = []
+    if slug == "free":
+        items = [
+            f"이용료를 '무료'로 공식 안내한 {n}곳입니다. '무료(사용료 없음)', '무료 개방'처럼 구장마다 표기는 다릅니다.",
+            "당정근린공원 파크골프장(하남)은 2026년 12월 31일까지 무료 시범 운영으로 확인되어 포함했습니다. 이후 운영 방식은 방문 전 확인이 필요합니다.",
+            "진주 송백지구(진주시민 무료·관외 5,000원), 성남시파크골프장(입장 무료·장비 대여료 별도), 순천 외서(2027년 1월 5일 개장 후 2월까지 무료·3월부터 유료 전환 예정)처럼 조건에 따라 달라지는 구장은 '유료'로 분류해 이 목록에서 뺐습니다.",
+        ]
+        body = '<ul class="note-box__list">\n' + "\n".join(f"    <li>{e(x)}</li>" for x in items) + "\n  </ul>"
+        blocks.append(note_box_html("무료 구장 기준", body, "info"))
+    elif slug == "non-resident":
+        limited = count_where(lambda c: c["summary"]["nonresident"]["label"] == "제한")
+        unknown = count_where(lambda c: c["summary"]["nonresident"]["label"] == "미확인")
+        items = [
+            f"관외(타지역) 이용이 '가능'으로 공식 확인된 {n}곳입니다.",
+            f"'제한'으로 확인된 {limited}곳(관내 주민 우선·사전예약·시간대 제한 등)과 확인되지 않은 {unknown}곳은 이 목록에서 뺐습니다.",
+            "관외 이용도 온라인 예약이나 신분증 확인이 필요한 경우가 있습니다. 각 구장 페이지의 예약 방법과 공식 출처를 함께 확인하세요.",
+        ]
+        body = '<ul class="note-box__list">\n' + "\n".join(f"    <li>{e(x)}</li>" for x in items) + "\n  </ul>"
+        blocks.append(note_box_html("관외 이용 기준", body, "info"))
+    elif slug == "online-reservation":
+        items = [
+            f"예약 방식이 '온라인 예약'·'온라인·현장 혼합'이거나 온라인 사전예약·추첨제로 운영한다고 공식 확인된 {n}곳입니다.",
+            "회원가입, 관내 주민 한정, 시간대별 인원 제한 등 조건이 구장마다 다릅니다. 예약 전에 각 구장 페이지와 공식 출처를 확인하세요.",
+            "현장 선착순·전화 예약만 운영하거나 예약 방식을 확인하지 못한 구장은 이 목록에서 뺐습니다.",
+        ]
+        body = '<ul class="note-box__list">\n' + "\n".join(f"    <li>{e(x)}</li>" for x in items) + "\n  </ul>"
+        blocks.append(note_box_html("온라인 예약 기준", body, "info"))
+    elif slug == "open-monday":
+        # 1) 제주 아라동 주의
+        blocks.append(
+            note_box_html(
+                "방문 전 확인 — 아라동파크골프장(제주)",
+                "<p>아라동파크골프장은 제주도 파크골프장 현황표에 주간 정기 휴장일이 표기돼 있지 않아 월요일 운영으로 분류했습니다. "
+                "다만 제주시 공지에서 화요일 휴장으로 안내된 사례가 있어, 방문 전 전화(064-746-1774)로 확인하세요.</p>",
+                "warn",
+            )
+        )
+        # 2) 월요일 일부만 쉬는 구장 (파주 심학산·성남시)
+        partial = [
+            c for c in verified
+            if c.get("open_monday") is None
+            and "월요일" in (c.get("closed_note") or "")
+            and "일부" in (c.get("closed_note") or "")
+        ]
+        lis = []
+        for c in partial:
+            lis.append(
+                f'    <li><a class="inline-link" href="/course/{e(c["region"])}/{e(c["slug"])}/">{e(c["name"])}</a> — {e(c["closed_note"])}</li>'
+            )
+        body = (
+            '<ul class="note-box__list">\n' + "\n".join(lis) + "\n  </ul>\n"
+            f"  <p>이 {len(partial)}곳은 '매주 월요일 휴장'이 아니라 일부 구장·일부 주만 쉬는 것으로 확인되어, 월요일 운영 여부를 단정하지 않고 이 목록에서 뺐습니다. 방문 전 전화로 확인하세요.</p>"
+        )
+        blocks.append(note_box_html("월요일 일부만 쉬는 구장 (이 목록에서 제외)", body, ""))
+        # 3) 기준 안내
+        null_n = count_where(lambda c: c.get("open_monday") is None)
+        items = [
+            f"공식 휴장일이 화요일·수요일이거나 정기 휴장일이 없다고 확인된 {n}곳입니다.",
+            "월요일이 공휴일이면 다음 날 쉬는 구장(예: 서울 월드컵공원)이 있고, 공휴일·기상악화·잔디 생육기간(3~4월 등)·동절기에는 쉬거나 운영시간이 줄 수 있습니다.",
+            f"공식 자료에 정기 휴장일이 없어 월요일 운영을 확인하지 못한 구장 {null_n}곳은 이 목록에서 뺐습니다.",
+        ]
+        body = '<ul class="note-box__list">\n' + "\n".join(f"    <li>{e(x)}</li>" for x in items) + "\n  </ul>"
+        blocks.append(note_box_html("월요일 운영 기준", body, "info"))
     return "\n".join(blocks)
 
 
@@ -477,7 +840,7 @@ class Builder:
         self.sitemap_paths: list[str] = []
 
     def write_page(self, path: str, *, title: str, description: str, content: str,
-                   active: str = "", back_parent: str | None = "/") -> None:
+                   active: str = "", back_parent: str | None = "/", extra_scripts: str = "") -> None:
         segs = [s for s in path.split("/") if s]
         depth = len(segs) if path.endswith("/") else max(len(segs) - 1, 0)
         root = "../" * depth
@@ -490,6 +853,7 @@ class Builder:
             HEADER=header_html(active, back_parent),
             CONTENT=content,
             FOOTER=render("partials/footer.html"),
+            EXTRA_SCRIPTS=extra_scripts,
         )
         assert ROBOTS_META in doc, f"index,follow 메타 누락: {path}"
         assert NOINDEX_META not in doc, f"noindex 메타가 남아 있습니다: {path}"
@@ -566,13 +930,19 @@ def build() -> dict:
         verified_by_region[c["region"]].append(c)
     verified_counts = {code: len(items) for code, items in verified_by_region.items()}
 
+    theme_groups: dict[str, list] = {}
+    for t in THEMES:
+        theme_groups[t["slug"]] = [c for c in verified if theme_flags(c)[t["key"]]]
+    theme_counts = {t["slug"]: len(theme_groups[t["slug"]]) for t in THEMES}
+    guide_by_slug = {g["slug"]: g for g in guides}
+
     if DIST.exists():
         shutil.rmtree(DIST)
     DIST.mkdir(parents=True)
     shutil.copytree(ASSETS, DIST / "assets")
 
     b = Builder()
-    counts = {"policy5": 0, "region17": 0, "region_index": 0, "guide15": 0, "guide_index": 0, "course": 0}
+    counts = {"policy5": 0, "region17": 0, "region_index": 0, "guide15": 0, "guide_index": 0, "course": 0, "theme4": 0}
 
     # ── policy5 ──
     b.write_page(
@@ -584,14 +954,18 @@ def build() -> dict:
         back_parent=None,
         content=render(
             "pages/home.html",
-            DATA_DATE=e("2026-12-31"),
+            DATA_DATE=e(DATA_DATE),
             STAT_COURSES=str(len(verified)),
             STAT_REGIONS=str(len(regions)),
             STAT_GUIDES=str(len(guides)),
+            THEME_TILES=theme_tiles_html(theme_counts),
+            COURSE_FINDER=finder_html(len(verified)),
             VERIFIED_COURSES=course_cards_html(verified, region_by_code),
+            FINDER_EMPTY=finder_empty_html(),
             REGION_TILES=region_tiles_html(regions, verified_counts),
             GUIDE_ROWS=guide_rows_html(guides, limit=6),
         ),
+        extra_scripts='\n<script src="assets/filter.js" defer></script>',
     )
     counts["policy5"] += 1
 
@@ -621,9 +995,14 @@ def build() -> dict:
             "pages/region_index.html",
             REGION_COUNT=str(len(regions)),
             VERIFIED_COUNT=str(len(verified)),
-            DATA_DATE=e("2026-12-31"),
+            DATA_DATE=e(DATA_DATE),
             REGION_TILES=region_tiles_html(regions, verified_counts),
+            THEME_TILES=theme_tiles_html(theme_counts),
+            COURSE_FINDER=finder_html(len(verified)),
+            VERIFIED_COURSES=course_cards_html(verified, region_by_code),
+            FINDER_EMPTY=finder_empty_html(),
         ),
+        extra_scripts='\n<script src="../assets/filter.js" defer></script>',
     )
     counts["region_index"] += 1
 
@@ -697,7 +1076,8 @@ def build() -> dict:
                     f"{r['name']} 지역의 파크골프장 정보를 모읍니다. 예약 방법·관외 이용·이용료·홀 수를 공식 출처로 확인된 구장만 4칸 요약 카드로 보여 드립니다."
                 ),
                 VERIFIED_N=str(len(region_courses)),
-                DATA_DATE=e("2026-12-31"),
+                REGION_COUNT_LINE=e(f'{r["short"]} · {len(region_courses)}곳'),
+                DATA_DATE=e(DATA_DATE),
                 COURSE_BLOCK=course_block,
                 SOURCE_SLOT=source_slot_html(source_rows),
                 PAGER=pager,
@@ -778,15 +1158,17 @@ def build() -> dict:
     for c in verified:
         r = region_by_code[c["region"]]
         source_links = source_links_html([(s["name"], s["url"]) for s in c["official_sources"]])
+        official_urls = {s["url"] for s in c["official_sources"]}
+        extra_urls = [u for u in c.get("source_urls") or [] if u not in official_urls]
         updated_dates = [s.get("page_updated") for s in c["official_sources"] if s.get("page_updated")]
         verified_text = f'{c["verified_at"]} (공식 출처 확인)'
         if updated_dates:
             verified_text += f' · 공식 페이지 최신 수정일 {", ".join(updated_dates)}'
-        course_source_rows = [
-            ("공식 출처", source_links),
-            ("최종 확인일", e(verified_text)),
-            ("편집 기준", EDITORIAL_STANDARD_COURSE),
-        ]
+        course_source_rows = [("공식 출처", source_links)]
+        if extra_urls:
+            course_source_rows.append((f"추가 확인 출처 {len(extra_urls)}곳", extra_source_links_html(extra_urls)))
+        course_source_rows.append(("최종 확인일", e(verified_text)))
+        course_source_rows.append(("편집 기준", EDITORIAL_STANDARD_COURSE))
         lead_line = c.get("address") or (
             f'정기 휴장일 · {c["closed_days"]}' if c.get("closed_days") else f'{r["name"]} 공식 출처 확인 구장'
         )
@@ -798,7 +1180,7 @@ def build() -> dict:
         b.write_page(
             f"/course/{c['region']}/{c['slug']}/",
             title=f"{c['name']} — 예약·이용료·홀 수 4칸 요약 | 파크골프링크",
-            description=f"{c['name']} ({r['name']}) 공식 출처 확인 정보. 예약 방법, 관외 이용, 이용료, 홀 수를 4칸 요약으로 정리했습니다.",
+            description=f"{c['name']} ({r['name']}) 공식 출처 확인 정보. 주소·대표전화·운영시간·주차·휴장일과 예약·관외 이용·이용료·홀 수를 정리했습니다.",
             active="region",
             back_parent=f"/region/{c['region']}/",
             content=render(
@@ -812,11 +1194,60 @@ def build() -> dict:
                 NOTICE_BANNER=notice_banner_html(c),
                 VERIFIED_AT=e(c["verified_at"]),
                 SUMMARY_CARD=summary_card_html(c),
+                INFO_CARD=course_info_html(c),
                 DETAIL_BODY=course_detail_html(c),
                 SOURCE_SLOT=source_slot_html(course_source_rows),
+                RELATED_GUIDES=course_guides_html(c, guide_by_slug),
             ),
         )
         counts["course"] += 1
+
+    # ── theme4 (/theme/{free,non-resident,online-reservation,open-monday}/) ──
+    for t in THEMES:
+        slug = t["slug"]
+        t_courses = theme_groups[slug]
+        n = len(t_courses)
+        notes_html = theme_notes_html(slug, t_courses, guide_by_slug, verified)
+        theme_source_rows = [
+            ("공식 출처", f"각 구장 페이지의 공식 출처 링크 참조 ({n}곳)"),
+            ("최종 확인일", e(f"{DATA_DATE} (공식 출처 확인)")),
+            ("편집 기준", EDITORIAL_STANDARD_THEME),
+        ]
+        if t_courses:
+            theme_course_block = (
+                '<section class="section" aria-labelledby="theme-courses-title">\n'
+                f'  <div class="section__head"><h2 class="section__title" id="theme-courses-title">{e(t["heading"])} {n}곳</h2></div>\n'
+                f"{course_cards_html(t_courses, region_by_code)}\n"
+                "</section>"
+            )
+        else:
+            theme_course_block = (
+                '<section class="section" aria-labelledby="theme-courses-title">\n'
+                f'  <div class="section__head"><h2 class="section__title" id="theme-courses-title">{e(t["heading"])}</h2></div>\n'
+                '  <div class="empty-state"><p class="empty-state__title">아직 해당하는 구장이 없습니다</p>'
+                '<p class="empty-state__body">공식 출처로 확인되는 대로 이 페이지에 표시됩니다.</p></div>\n'
+                "</section>"
+            )
+        b.write_page(
+            f"/theme/{slug}/",
+            title=f"{t['title']} {n}곳 — 테마별 구장 | 파크골프링크",
+            description=f"{t['intro'][:60]}… 공식 출처로 확인된 {t['title']} {n}곳을 정리했습니다.",
+            active="region",
+            back_parent="/",
+            content=render(
+                "pages/theme.html",
+                THEME_TITLE=e(t["title"]),
+                THEME_INTRO=e(t["intro"]),
+                THEME_COUNT=str(n),
+                THEME_NOTES=notes_html,
+                COURSE_BLOCK=theme_course_block,
+                DATA_NOTE=e(THEME_DATA_NOTE),
+                DATA_DATE=e(DATA_DATE),
+                SOURCE_SLOT=source_slot_html(theme_source_rows),
+                GUIDE_LINKS=theme_guide_links_html(guide_by_slug),
+            ),
+        )
+        counts["theme4"] += 1
 
     # ── GitHub Pages 설정 파일: CNAME / .nojekyll / robots.txt / sitemap.xml ──
     (DIST / "CNAME").write_text(SITE_DOMAIN + "\n", encoding="utf-8")
@@ -871,7 +1302,8 @@ def build() -> dict:
     assert counts["guide15"] == 15, counts
     assert counts["guide_index"] == 1, counts
     assert counts["course"] == len(verified), counts
-    assert len(html_files) == 5 + 1 + 17 + 1 + 15 + len(verified), len(html_files)
+    assert counts["theme4"] == len(THEMES) == 4, counts
+    assert len(html_files) == 5 + 1 + 17 + 1 + 15 + len(verified) + 4, len(html_files)
     assert len(b.sitemap_paths) == len(html_files), (len(b.sitemap_paths), len(html_files))
 
     if (DIST / "CNAME").read_text(encoding="utf-8") != SITE_DOMAIN + "\n":
@@ -902,6 +1334,14 @@ def build() -> dict:
         "notice_banner_slugs": [c["slug"] for c in verified if c.get("notice_banner")],
         "discount_badges": len([c for c in verified if c.get("discount_badge")]),
         "guides_verified": len([g for g in guides if g.get("status") == "VERIFIED"]),
+        "themes": {t["slug"]: theme_counts[t["slug"]] for t in THEMES},
+        "theme_paths": [f"/theme/{t['slug']}/" for t in THEMES],
+        "theme_slugs": {t["slug"]: [c["slug"] for c in theme_groups[t["slug"]]] for t in THEMES},
+        "region_counts": verified_counts,
+        "enriched_fields_filled": {
+            key: sum(1 for c in verified if c.get(key) not in (None, "", []))
+            for key in ("address", "phone", "phone_detail", "hours", "parking", "open_monday", "closed_note", "source_urls")
+        },
         "courses_by_batch": {
             "verified17": len([c for c in verified if str(c.get("batch", "")).startswith("H2-verified17")]),
             "phase1_verified": len([c for c in verified if c.get("batch") == "phase1-verified"]),
@@ -914,11 +1354,12 @@ def build() -> dict:
         json.dumps(report, ensure_ascii=False, indent=2) + "\n", encoding="utf-8"
     )
 
-    print("=== parkgolflink (파크골프링크) H4 build (PG-H4-VERIFIED50-20261231) ===")
+    print("=== parkgolflink (파크골프링크) build (PG-BENCHMARK-2SITES-PRE-POST-20261231 + PG-H4-PRE-ADSENSE, 2026-12-31) ===")
     print(f"policy5: {counts['policy5']}")
     print(f"region17: {counts['region17']} (+ index {counts['region_index']})")
     print(f"guide15: {counts['guide15']} (+ index {counts['guide_index']})")
     print(f"course: {counts['course']} VERIFIED / {len(excluded)} excluded (leaked {len(leak_hits)})")
+    print(f"theme4: {counts['theme4']} → " + ", ".join(f"/theme/{t['slug']}/ {theme_counts[t['slug']]}곳" for t in THEMES))
     print(f"html files: {len(html_files)} / sitemap urls: {len(b.sitemap_paths)}")
     print("robots.txt: Allow: / + Sitemap: https://parkgolflink.kr/sitemap.xml")
     print(f"index,follow meta on all html: {len(html_files) - len(missing_index)}/{len(html_files)} (missing {len(missing_index)}, noindex left {len(noindex_left)})")

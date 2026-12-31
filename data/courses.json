@@ -1,7 +1,7 @@
 {
   "version": "2026-12-31",
   "batch": "PG-H4-VERIFIED50-20261231",
-  "note": "단일 진실 원천(Single Source of Truth). build.py는 status === VERIFIED 인 레코드만 dist/course/ 와 sitemap.xml 에 출력한다. NEED_REVIEW / UNVERIFIED 레코드는 어떤 필드도 출력물에 남지 않는다. H4: 기존 검증 19곳 유지 + PG-H4 후보 50건 중 겹치지 않는 31곳 추가 = VERIFIED 50곳. 후보의 excluded_need_review 21건은 가져오지 않았다.",
+  "note": "단일 진실 원천(Single Source of Truth). build.py는 status === VERIFIED 인 레코드만 dist/course/ 와 sitemap.xml 에 출력한다. NEED_REVIEW / UNVERIFIED 레코드는 어떤 필드도 출력물에 남지 않는다. H4: 기존 검증 19곳 유지 + PG-H4 후보 50건 중 겹치지 않는 31곳 추가 = VERIFIED 50곳. 후보의 excluded_need_review 21건은 가져오지 않았다. 2026-12-31 보강: 50곳 전부에 공식 출처로 확인한 주소·대표전화·운영시간·주차·월요일 운영 여부·휴장일 근거·출처 URL(source_urls)을 병합했다(몽이 검증본).",
   "allowed_status": [
     "VERIFIED",
     "NEED_REVIEW",
@@ -92,6 +92,28 @@
             "요금·예약·휴장일은 운영기관 사정으로 바뀔 수 있습니다. 방문 전 아래 공식 출처에서 최신 안내를 확인하세요."
           ]
         }
+      ],
+      "address": "서울특별시 마포구 하늘공원로 86, 노을공원 내 (상암동 478-1)",
+      "phone": "02-304-3212",
+      "phone_detail": [
+        {
+          "label": "파크골프장 관리사무소",
+          "value": "02-304-3212"
+        },
+        {
+          "label": "서부공원여가센터",
+          "value": "02-300-5576"
+        }
+      ],
+      "hours": "제1구장 08:50~17:10(동절기 12~3월 휴장) / 제2구장 하절기 08:10~17:40, 춘·추절기 09:00~17:10",
+      "parking": "가능 (노을공원 주차장 이용, 주차공간이 부족한 관계로 대중교통 이용 권장)",
+      "open_monday": false,
+      "closed_note": "매주 월요일(월요일이 공휴일인 경우 다음 날), 제1구장 동절기(12~3월) 휴장",
+      "source_url": "https://www.seoul.go.kr/news/news_report.do?nttNo=464470",
+      "source_urls": [
+        "https://www.seoul.go.kr/news/news_report.do?nttNo=464470",
+        "https://sports.seoul.go.kr/main/facilities/facilities_view.do?ft_idx=922",
+        "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S260815155248476662"
       ]
     },
     {
@@ -174,6 +196,28 @@
             "요금·예약·휴장일은 운영기관 사정으로 바뀔 수 있습니다. 방문 전 아래 공식 출처에서 최신 안내를 확인하세요."
           ]
         }
+      ],
+      "address": "서울특별시 송파구 올림픽로 25(잠실동), 잠실종합운동장 내",
+      "phone": "02-2240-8802",
+      "phone_detail": [
+        {
+          "label": "시설 안내",
+          "value": "02-2240-8802"
+        },
+        {
+          "label": "예약 문의",
+          "value": "02-2240-8763"
+        }
+      ],
+      "hours": "매년 4월 1일~11월 30일, 09:00~17:00 / 1부 09:00~10:50, 2부 11:00~12:50, 3부 13:00~14:50, 4부 15:00~16:50 (15:00까지 입장)",
+      "parking": "가능 (잠실종합운동장 주차장 이용, 주차요금 별도)",
+      "open_monday": false,
+      "closed_note": "매주 월요일(코스 정비), 우천 시, 동절기(12월~3월) 미운영",
+      "source_url": "https://stadium.seoul.go.kr/lecture/now-3",
+      "source_urls": [
+        "https://stadium.seoul.go.kr/lecture/now-3",
+        "https://sports.seoul.go.kr/main/facilities/facilities_view.do?ft_idx=949",
+        "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?locale=ko&rsv_svc_id=S220325100057463252"
       ]
     },
     {
@@ -274,6 +318,19 @@
             "요금·예약·휴장일은 운영기관 사정으로 바뀔 수 있습니다. 방문 전 아래 공식 출처에서 최신 안내를 확인하세요."
           ]
         }
+      ],
+      "address": "인천광역시 연수구 송도동 1번지, 송도 달빛공원 내",
+      "phone": "032-456-2867",
+      "hours": "1부 08:00~10:00, 2부 10:20~12:20, 3부 12:40~14:40, 4부 15:00~17:00 (2025년 12월 운영시간 기준; 하절기(5~9월)·동절기(10~2월)·혹서기(7~8월) 운영시간 변경 안내 있음)",
+      "parking": "가능 (달빛공원 주차장 100면)",
+      "open_monday": false,
+      "closed_note": "매주 월요일, 설날, 추석, 동절기(1월 초~3월 말), 기타 휴관이 필요할 시",
+      "source_url": "https://www.insiseol.or.kr/main/bbs/bbsMsgDetail.do?msg_seq=1592&bcd=faq",
+      "source_urls": [
+        "https://www.insiseol.or.kr/main/bbs/bbsMsgDetail.do?msg_seq=1592&bcd=faq",
+        "https://www.incheon.go.kr/IC010205/view?curPage=1591&repSeq=DOM_0000000002497015",
+        "https://reserve.insiseol.or.kr/bbs/bbsMsgDetail.do?bcd=notice&msg_seq=466",
+        "https://reserve.insiseol.or.kr/bbs/bbsMsgDetail.do?bcd=notice&msg_seq=513"
       ]
     },
     {
@@ -356,6 +413,22 @@
             "요금·예약·휴장일은 운영기관 사정으로 바뀔 수 있습니다. 방문 전 아래 공식 출처에서 최신 안내를 확인하세요."
           ]
         }
+      ],
+      "address": "부산광역시 강서구 대저1동 1-5 (대저생태공원 내)",
+      "phone": "051-310-6052",
+      "phone_detail": [
+        {
+          "label": "낙동강관리본부 공원관리팀",
+          "value": "051-310-6052"
+        }
+      ],
+      "hours": "일출~일몰 (폭염으로 인한 7·8월 휴장시간 변경 11:00~15:00)",
+      "parking": "가능 (공원 내 넓은 주차장 마련; 요금·면수 미확인)",
+      "open_monday": false,
+      "closed_note": "매주 월요일",
+      "source_url": "https://www.busan.go.kr/parkgolf/parkgolf03",
+      "source_urls": [
+        "https://www.busan.go.kr/parkgolf/parkgolf03"
       ]
     },
     {
@@ -438,6 +511,22 @@
             "요금·예약·휴장일은 운영기관 사정으로 바뀔 수 있습니다. 방문 전 아래 공식 출처에서 최신 안내를 확인하세요."
           ]
         }
+      ],
+      "address": "부산광역시 북구 화명동 1718-11, 1718-14 (화명생태공원 내)",
+      "phone": "051-310-6052",
+      "phone_detail": [
+        {
+          "label": "낙동강관리본부 공원관리팀",
+          "value": "051-310-6052"
+        }
+      ],
+      "hours": "일출~일몰 (폭염으로 인한 7·8월 휴장시간 변경 11:00~15:00)",
+      "parking": "가능 (공원 내 넓은 주차장 마련; 요금·면수 미확인)",
+      "open_monday": false,
+      "closed_note": "매주 월요일",
+      "source_url": "https://www.busan.go.kr/parkgolf/parkgolf02",
+      "source_urls": [
+        "https://www.busan.go.kr/parkgolf/parkgolf02"
       ]
     },
     {
@@ -520,6 +609,22 @@
             "요금·예약·휴장일은 운영기관 사정으로 바뀔 수 있습니다. 방문 전 아래 공식 출처에서 최신 안내를 확인하세요."
           ]
         }
+      ],
+      "address": "부산광역시 사상구 삼락동 (삼락생태공원 내)",
+      "phone": "051-310-6052",
+      "phone_detail": [
+        {
+          "label": "낙동강관리본부 공원관리팀",
+          "value": "051-310-6052"
+        }
+      ],
+      "hours": "일출~일몰 (폭염으로 인한 7·8월 휴장시간 변경 11:00~15:00)",
+      "parking": "가능 (공원 내 넓은 주차장 마련; 요금·면수 미확인)",
+      "open_monday": false,
+      "closed_note": "매주 월요일",
+      "source_url": "https://www.busan.go.kr/parkgolf/parkgolf01",
+      "source_urls": [
+        "https://www.busan.go.kr/parkgolf/parkgolf01"
       ]
     },
     {
@@ -605,6 +710,16 @@
             "요금·예약·휴장일은 운영기관 사정으로 바뀔 수 있습니다. 방문 전 아래 공식 출처에서 최신 안내를 확인하세요."
           ]
         }
+      ],
+      "address": "광주광역시 남구 승촌동 588-47번지 일원 (승촌공원 내)",
+      "phone": "062-655-0283",
+      "hours": "하계(6~9월) 오전 06:00~11:30, 오후 13:00~19:00 / 동계(10~5월) 오전 07:00~11:30, 오후 13:00~18:00 (시간 변동 가능)",
+      "parking": "가능 (주차장 있음; 요금·면수 미확인)",
+      "open_monday": false,
+      "closed_note": "매주 월요일 휴장 (화~일요일 운영)",
+      "source_url": "https://www.namgu.gwangju.kr/sports/menu.es?mid=a10105000000",
+      "source_urls": [
+        "https://www.namgu.gwangju.kr/sports/menu.es?mid=a10105000000"
       ]
     },
     {
@@ -687,6 +802,16 @@
             "요금·예약·휴장일은 운영기관 사정으로 바뀔 수 있습니다. 방문 전 아래 공식 출처에서 최신 안내를 확인하세요."
           ]
         }
+      ],
+      "address": "대전광역시 유성구 탑립동 184-4번지 일원",
+      "phone": "042-724-3236",
+      "hours": "09:00~18:00 (09:00 이전·18:00 이후 자율이용) / 2부제: 오전 09:00~13:00, 오후 14:00~18:00",
+      "parking": null,
+      "open_monday": false,
+      "closed_note": "매주 월요일, 3~4월(잔디생육기), 우천(강설) 시",
+      "source_url": "https://www.djsiseol.or.kr/res/www/245",
+      "source_urls": [
+        "https://www.djsiseol.or.kr/res/www/245"
       ]
     },
     {
@@ -769,6 +894,16 @@
             "요금·예약·휴장일은 운영기관 사정으로 바뀔 수 있습니다. 방문 전 아래 공식 출처에서 최신 안내를 확인하세요."
           ]
         }
+      ],
+      "address": "대전광역시 유성구 용산동 51-2 (용신교 상류)",
+      "phone": "070-8822-0129",
+      "hours": "09:00~18:00 (09:00 이전·18:00 이후 자율이용) / 2부제: 오전 09:00~13:00, 오후 14:00~18:00",
+      "parking": null,
+      "open_monday": false,
+      "closed_note": "매주 월요일, 3~4월(잔디생육기), 우천(강설) 시",
+      "source_url": "https://www.djsiseol.or.kr/res/www/245",
+      "source_urls": [
+        "https://www.djsiseol.or.kr/res/www/245"
       ]
     },
     {
@@ -854,6 +989,22 @@
             "요금·예약·휴장일은 운영기관 사정으로 바뀔 수 있습니다. 방문 전 아래 공식 출처에서 최신 안내를 확인하세요."
           ]
         }
+      ],
+      "address": "세종특별자치시 세종동 747-212번지",
+      "phone": "044-301-3334",
+      "phone_detail": [
+        {
+          "label": "세종특별자치시 시설관리사업소 체육시설과",
+          "value": "044-301-3334"
+        }
+      ],
+      "hours": "1부(오전) 07:00~12:00 / 2부(오후) 13:00~18:00 (12:00~13:00 구장정비 시간으로 출입금지)",
+      "parking": null,
+      "open_monday": false,
+      "closed_note": "매주 월요일 휴무",
+      "source_url": "https://www.sejong.go.kr/bbs/R0071/view.do?nttId=B000000128580Bm3mQ3k",
+      "source_urls": [
+        "https://www.sejong.go.kr/bbs/R0071/view.do?nttId=B000000128580Bm3mQ3k"
       ]
     },
     {
@@ -946,6 +1097,16 @@
             "요금·예약·휴장일은 운영기관 사정으로 바뀔 수 있습니다. 방문 전 아래 공식 출처에서 최신 안내를 확인하세요."
           ]
         }
+      ],
+      "address": "강원특별자치도 춘천시 서면 박사로 800 (현암리)",
+      "phone": "033-240-1760",
+      "hours": "08:00~17:00 (동절기 휴장)",
+      "parking": null,
+      "open_monday": false,
+      "closed_note": "매주 월요일, 동절기 휴장, 기상악화 시 임시휴장",
+      "source_url": "https://rev.cuc.or.kr/www/57",
+      "source_urls": [
+        "https://rev.cuc.or.kr/www/57"
       ]
     },
     {
@@ -956,16 +1117,7 @@
       "name": "충청북도 도립파크골프장",
       "address": "충청북도 청주시 청원구 내수읍 구성리 414-41번지 일원",
       "operator": "충청북도 체육진흥과",
-      "phone": [
-        {
-          "label": "예약문의",
-          "value": "043-213-2573~2574"
-        },
-        {
-          "label": "행정문의",
-          "value": "043-220-3883 (충청북도 체육진흥과)"
-        }
-      ],
+      "phone": "043-213-2573~2574",
       "summary": {
         "reservation": {
           "label": "예약 필수",
@@ -1079,7 +1231,25 @@
       "fee_summary": "도민 6,000원, 관외 10,000원, 65세 이상·유공자 등 50% 감면",
       "closed_days": "매주 월요일, 법정공휴일(토·일 제외)",
       "discount_badge": "65세 이상 50% 할인",
-      "senior_discount_badge_raw": "65세 이상 50% 할인"
+      "senior_discount_badge_raw": "65세 이상 50% 할인",
+      "phone_detail": [
+        {
+          "label": "예약문의(도립파크골프장)",
+          "value": "043-213-2573~2574"
+        },
+        {
+          "label": "행정문의(충청북도 체육진흥과)",
+          "value": "043-220-3883"
+        }
+      ],
+      "hours": "하절기(5월~9월) 07:00~18:00 / 동절기(10월~3월) 08:00~17:00 (점심시간 12:00~13:00)",
+      "parking": null,
+      "open_monday": false,
+      "closed_note": "매주 월요일, 법정공휴일(토·일 제외)",
+      "source_url": "https://www.chungbuk.go.kr/www/contents.do?key=5357",
+      "source_urls": [
+        "https://www.chungbuk.go.kr/www/contents.do?key=5357"
+      ]
     },
     {
       "id": "chungnam-cheonan-yugwansun-parkgolf",
@@ -1174,6 +1344,17 @@
             "요금·예약·휴장일은 운영기관 사정으로 바뀔 수 있습니다. 방문 전 아래 공식 출처에서 최신 안내를 확인하세요."
           ]
         }
+      ],
+      "address": "충청남도 천안시 서북구 백석동 574번지 (백석동 쓰레기 매립장 일원)",
+      "phone": "041-559-3645",
+      "hours": "하절기(5~9월) 07:00~18:00(휴식 12:00~14:00, 오전 1부 07:00~12:00·오후 2부 14:00~18:00) / 동절기(10~3월) 08:00~17:00(휴식 12:00~13:00, 오전 1부 08:00~12:00·오후 2부 13:00~17:00), 입장마감은 종료 2시간 전",
+      "parking": "가능 (구장 내 주차장; 요금·면수 미확인)",
+      "open_monday": true,
+      "closed_note": "매주 화요일, 4월(잔디생육기간), 1월 1일·설·추석 당일, 비·눈·폭염 등 기상악화 시 휴장",
+      "source_url": "https://parkgolf.cauc.or.kr/reservation/capg/parkGolf",
+      "source_urls": [
+        "https://parkgolf.cauc.or.kr/reservation/capg/parkGolf",
+        "https://www.cauc.or.kr/_parkgolf/main.asp?no=8"
       ]
     },
     {
@@ -1271,6 +1452,18 @@
             "요금·예약·휴장일은 운영기관 사정으로 바뀔 수 있습니다. 방문 전 아래 공식 출처에서 최신 안내를 확인하세요."
           ]
         }
+      ],
+      "address": "전라남도 나주시 남평읍 서산리 93 (1구장) / 남평읍 남석리 702 (2구장)",
+      "phone": "061-339-4528",
+      "hours": null,
+      "parking": "가능 (무료 주차)",
+      "open_monday": false,
+      "closed_note": "매주 월요일 휴장 (주 6일 운영)",
+      "source_url": "https://www.naju.go.kr/sports/facilities/nampyeong_golf",
+      "source_urls": [
+        "https://www.naju.go.kr/sports/facilities/nampyeong_golf",
+        "https://blog.naver.com/PostView.naver?blogId=najusipr&logNo=224269485567",
+        "https://booking.kakao.com/detail/ticketStore/202258"
       ]
     },
     {
@@ -1358,6 +1551,17 @@
             "요금·예약·휴장일은 운영기관 사정으로 바뀔 수 있습니다. 방문 전 아래 공식 출처에서 최신 안내를 확인하세요."
           ]
         }
+      ],
+      "address": "경상북도 포항시 북구 흥해읍 용전리 965 (곡강천 둔치)",
+      "phone": "054-280-9515",
+      "hours": "하절기(5~9월) 07:00~10:30 / 동절기(10~3월) 07:30~10:30",
+      "parking": null,
+      "open_monday": false,
+      "closed_note": "매주 월요일, 동절기 잔디보호기간, 설·추석 연휴(당일), 기타 임시휴장",
+      "source_url": "https://www.phsisul.org/sisul_5/main.do",
+      "source_urls": [
+        "https://www.phsisul.org/sisul_5/main.do",
+        "https://www.phsisul.org/sisul_5/sub/info_1.do"
       ]
     },
     {
@@ -1440,6 +1644,16 @@
             "요금·예약·휴장일은 운영기관 사정으로 바뀔 수 있습니다. 방문 전 아래 공식 출처에서 최신 안내를 확인하세요."
           ]
         }
+      ],
+      "address": "경상북도 경주시 석장동 1175-11 일원",
+      "phone": "054-750-8595",
+      "hours": "11월~2월 08:00~18:00 / 5월~10월 07:00~19:00",
+      "parking": "가능 (주차장)",
+      "open_monday": false,
+      "closed_note": "매주 월요일, 설·추석 당일, 3월~4월(잔디보호기간), 시설관리상 지장이 있다고 인정하는 경우",
+      "source_url": "https://gjfmc.or.kr/gjsiseol/facility/facilityTab1.do?classId=HEALTH&itemId=T0000043&menuNo=141",
+      "source_urls": [
+        "https://gjfmc.or.kr/gjsiseol/facility/facilityTab1.do?classId=HEALTH&itemId=T0000043&menuNo=141"
       ]
     },
     {
@@ -1522,6 +1736,16 @@
             "요금·예약·휴장일은 운영기관 사정으로 바뀔 수 있습니다. 방문 전 아래 공식 출처에서 최신 안내를 확인하세요."
           ]
         }
+      ],
+      "address": null,
+      "phone": null,
+      "hours": "하절기(4~9월) 06:00~19:00 / 동절기(10~3월) 07:00~17:00 (오전 하절기 06:00~12:00·동절기 07:00~12:00 / 오후 하절기 13:00~19:00·동절기 13:00~17:00)",
+      "parking": "가능 (출입구 바깥 오른쪽에 주차장 있음; 요금·면수 미확인)",
+      "open_monday": true,
+      "closed_note": "매주 수요일(공휴일인 경우 다음 날), 1월 1일, 설날·추석 연휴, 개보수·잔디보호 기간",
+      "source_url": "https://www.cwsisul.or.kr/_daesanpark/_sub01/sub01_01.html",
+      "source_urls": [
+        "https://www.cwsisul.or.kr/_daesanpark/_sub01/sub01_01.html"
       ]
     },
     {
@@ -1532,20 +1756,7 @@
       "name": "양평파크골프장",
       "address": "경기도 양평군 강상면 교평리 419 일원",
       "operator": "양평군 문화체육과 체육시설팀",
-      "phone": [
-        {
-          "label": "시설 운영·관리",
-          "value": "031-770-2946"
-        },
-        {
-          "label": "매표소",
-          "value": "031-773-3052"
-        },
-        {
-          "label": "예약문의",
-          "value": "031-770-2947"
-        }
-      ],
+      "phone": "031-770-2946",
       "summary": {
         "reservation": {
           "label": "예약 필수",
@@ -1667,7 +1878,29 @@
       "holes": 81,
       "reservation_type": "혼합(관외 사전예약 추첨·군민 현장 매표)",
       "out_of_town_access": "가능",
-      "fee_summary": "관내 평일 65세 미만 2,000원·주말 4,000원(65세 이상/국가유공자 0원), 관외 평일 65세 미만 8,000원·주말 10,000원(65세 이상/국가유공자 평일 4,000원·주말 5,000원)"
+      "fee_summary": "관내 평일 65세 미만 2,000원·주말 4,000원(65세 이상/국가유공자 0원), 관외 평일 65세 미만 8,000원·주말 10,000원(65세 이상/국가유공자 평일 4,000원·주말 5,000원)",
+      "phone_detail": [
+        {
+          "label": "시설 운영·관리(문화체육과 체육시설팀)",
+          "value": "031-770-2946"
+        },
+        {
+          "label": "매표소",
+          "value": "031-773-3052"
+        },
+        {
+          "label": "예약문의",
+          "value": "031-770-2947"
+        }
+      ],
+      "hours": "매일 09:00~18:00",
+      "parking": null,
+      "open_monday": true,
+      "closed_note": "공식 안내 운영시간 '매일 09:00~18:00' (별도 정기 휴장일 명시 없음)",
+      "source_url": "https://www.yp21.go.kr/www/contents.do?key=3879",
+      "source_urls": [
+        "https://www.yp21.go.kr/www/contents.do?key=3879"
+      ]
     },
     {
       "id": "gyeongbuk-gumi-dongnak",
@@ -1677,12 +1910,7 @@
       "name": "동락파크골프장",
       "address": "경북 구미시 진평동 879 (구미시 시설현황 표기: 진평동 947-31번지)",
       "operator": "구미시 체육진흥과 체육시설2팀",
-      "phone": [
-        {
-          "label": "시설 문의",
-          "value": "054-480-4924~4926"
-        }
-      ],
+      "phone": "054-480-4924~4926",
       "summary": {
         "reservation": {
           "label": "예약 필수",
@@ -1796,7 +2024,22 @@
       "out_of_town_access": "가능",
       "fee_summary": "무료(평일·토·일·공휴일 0원)",
       "closed_days": "정기 휴관 해당 없음",
-      "senior_discount_badge_raw": "무료"
+      "senior_discount_badge_raw": "무료",
+      "phone_detail": [
+        {
+          "label": "구미시 체육진흥과 체육시설2팀",
+          "value": "054-480-4924~4926"
+        }
+      ],
+      "hours": "08:30~17:30",
+      "parking": null,
+      "open_monday": true,
+      "closed_note": "정기 휴관 해당 없음 (평일·토·일·공휴일 운영)",
+      "source_url": "https://www.gumi.go.kr/reservation/www/viewTnAlsfcU.do?alsfcKey=2023&guid=37ad8bb2-48f4-47cf-8b28-3d0714275794&key=62&rcpp=12&sc1=GOLF",
+      "source_urls": [
+        "https://www.gumi.go.kr/reservation/www/viewTnAlsfcU.do?alsfcKey=2023&guid=37ad8bb2-48f4-47cf-8b28-3d0714275794&key=62&rcpp=12&sc1=GOLF",
+        "https://www.gumi.go.kr/life/contents.do?mid=0306000000"
+      ]
     },
     {
       "id": "seoul-placeholder-a",
@@ -1916,6 +2159,16 @@
             "일부 항목은 공식 출처에서 확인되지 않아 '확인 필요' 또는 '미확인'으로 표시했습니다."
           ]
         }
+      ],
+      "address": "대구광역시 동구 불로동 939",
+      "phone": null,
+      "hours": null,
+      "parking": null,
+      "open_monday": null,
+      "closed_note": "공식 출처(대구광역시의회 연구보고서)에 정기 휴장일 명시되지 않음",
+      "source_url": "https://council.daegu.go.kr/attach/bbs/policy/da608b3a9f2240384c2eb071772978c6.pdf",
+      "source_urls": [
+        "https://council.daegu.go.kr/attach/bbs/policy/da608b3a9f2240384c2eb071772978c6.pdf"
       ]
     },
     {
@@ -2000,6 +2253,27 @@
             "일부 항목은 공식 출처에서 확인되지 않아 '확인 필요' 또는 '미확인'으로 표시했습니다."
           ]
         }
+      ],
+      "address": "울산광역시 남구 대공원로 94 (울산대공원 내 남문 골프장)",
+      "phone": "052-226-0390",
+      "phone_detail": [
+        {
+          "label": "울산대공원 남문 골프장",
+          "value": "052-226-0390"
+        },
+        {
+          "label": "울산시설공단 대표",
+          "value": "052-271-8816~8820"
+        }
+      ],
+      "hours": "09:30~17:30(입장마감 16:30) / 1월~6월·9월~12월 1부 09:30~11:50, 2부 13:00~15:20, 3부 15:30~17:50 / 하절기(7~8월) 1부 07:10~09:30, 2부 09:30~11:50, 3부 13:00~15:20, 4부 15:30~17:50",
+      "parking": null,
+      "open_monday": false,
+      "closed_note": "매주 월요일 휴무(울산대공원 공원 휴무일)",
+      "source_url": "https://www.uic.or.kr/ulsanpark/institution/institution07.do",
+      "source_urls": [
+        "https://www.uic.or.kr/ulsanpark/institution/institution07.do",
+        "https://uic.or.kr/ulsanpark/introduction/intro02_2.do"
       ]
     },
     {
@@ -2084,6 +2358,28 @@
             "일부 항목은 공식 출처에서 확인되지 않아 '확인 필요' 또는 '미확인'으로 표시했습니다."
           ]
         }
+      ],
+      "address": "서울특별시 강서구 양천로 201 (마곡동)",
+      "phone": "02-3660-2257",
+      "phone_detail": [
+        {
+          "label": "서울물재생시설공단",
+          "value": "02-3660-2257"
+        },
+        {
+          "label": "서남운영관리팀",
+          "value": "02-3660-2226"
+        }
+      ],
+      "hours": "개장기간 매년 4월 1일~12월 31일 / 09:00~17:00 (마지막 입장 17:00; 09:00~11:00, 11:00~13:00, 13:00~15:00, 15:00~17:00 4회차)",
+      "parking": "가능 (지정 주차구역 이용; 요금 미확인)",
+      "open_monday": false,
+      "closed_note": "매주 월요일, 설·추석 연휴, 동절기(1~3월) 휴장",
+      "source_url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S230131090246367142",
+      "source_urls": [
+        "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S230131090246367142",
+        "https://www.swr.or.kr/cpage/contents/C0202.do?menu_cd=C0202",
+        "https://sports.seoul.go.kr/main/facilities/facilities_view.do?ft_idx=1589"
       ]
     },
     {
@@ -2168,6 +2464,16 @@
             "일부 항목은 공식 출처에서 확인되지 않아 '확인 필요' 또는 '미확인'으로 표시했습니다."
           ]
         }
+      ],
+      "address": "서울특별시 노원구 월계동 230-10 (중랑천유휴부지 월계동측)",
+      "phone": "02-2116-0825",
+      "hours": "주중(화~금) 09:00~17:00 / 주말·공휴일 휴무",
+      "parking": "불가",
+      "open_monday": false,
+      "closed_note": "매주 월요일, 공휴일 휴무, 1월~4월 휴장",
+      "source_url": "https://sports.seoul.go.kr/main/facilities/facilities_view.do?ft_idx=1059",
+      "source_urls": [
+        "https://sports.seoul.go.kr/main/facilities/facilities_view.do?ft_idx=1059"
       ]
     },
     {
@@ -2251,6 +2557,26 @@
             "요금·예약·휴장일은 운영기관 사정으로 바뀔 수 있습니다. 방문 전 아래 공식 출처에서 최신 안내를 확인하세요."
           ]
         }
+      ],
+      "address": "경기도 용인시 기흥구 덕영대로 1826 (하갈동) / 위치 하갈동 434-4 일원",
+      "phone": "031-6193-6047",
+      "phone_detail": [
+        {
+          "label": "예약문의",
+          "value": "031-6193-6047"
+        },
+        {
+          "label": "시설관리(기흥구청 자치행정과 문화체육팀)",
+          "value": "031-6193-6051"
+        }
+      ],
+      "hours": "07:00~18:00 (클럽 거치 마감 17:00) / 동절기 사용시간 변경 안내(2026년 10월~2027년 2월) 있음",
+      "parking": null,
+      "open_monday": true,
+      "closed_note": "매주 화요일, 설·추석 연휴, 잔디생육기간(3~4월) 휴장",
+      "source_url": "https://publicsports.yongin.go.kr/publicsports/sports/selectFcltyRceptResveViewU.do?checkSearchMonthNow=false&key=4292&pageIndex=1&pageUnit=8&resveId=15452&searchFcltyFieldNm=ITEM_11&searchResveType=GNRLRESVE",
+      "source_urls": [
+        "https://publicsports.yongin.go.kr/publicsports/sports/selectFcltyRceptResveViewU.do?checkSearchMonthNow=false&key=4292&pageIndex=1&pageUnit=8&resveId=15452&searchFcltyFieldNm=ITEM_11&searchResveType=GNRLRESVE"
       ]
     },
     {
@@ -2340,6 +2666,27 @@
             "일부 항목은 공식 출처에서 확인되지 않아 '확인 필요' 또는 '미확인'으로 표시했습니다."
           ]
         }
+      ],
+      "address": null,
+      "phone": "031-949-3215",
+      "phone_detail": [
+        {
+          "label": "심학산파크골프장 이용문의",
+          "value": "031-949-3215"
+        },
+        {
+          "label": "예약전화",
+          "value": "031-941-6010"
+        }
+      ],
+      "hours": null,
+      "parking": null,
+      "open_monday": null,
+      "closed_note": "매월 둘째·넷째 월요일(시설점검의 날), 설·추석 연휴, 동절기 휴관 2월~4월 (월요일 일부만 휴관)",
+      "source_url": "https://www.paju.go.kr/www/paticipation/paticipation_04/paticipation_04_04/paticipation_04_04_01.jsp",
+      "source_urls": [
+        "https://www.paju.go.kr/www/paticipation/paticipation_04/paticipation_04_04/paticipation_04_04_01.jsp",
+        "https://www.paju.go.kr/www/paticipation/paticipation_04/paticipation_04_13/paticipation_04_13_03.jsp"
       ]
     },
     {
@@ -2433,6 +2780,32 @@
             "요금·예약·휴장일은 운영기관 사정으로 바뀔 수 있습니다. 방문 전 아래 공식 출처에서 최신 안내를 확인하세요."
           ]
         }
+      ],
+      "address": "인천광역시 서해구 첨단서로 130 (공촌유수지 체육시설)",
+      "phone": "032-456-2724",
+      "phone_detail": [
+        {
+          "label": "청라도시기반사업단 기반시설팀",
+          "value": "032-456-2724"
+        },
+        {
+          "label": "예약·결제 문의",
+          "value": "032-473-8307"
+        },
+        {
+          "label": "예약·결제 문의",
+          "value": "032-456-2717"
+        }
+      ],
+      "hours": "1차 08:00~10:00(7~8월 07:00~09:00) / 2차 10:20~12:20(5~6·9월 10:15~12:15, 7~8월 09:10~11:10) / 3차 12:40~14:40(5~6·9월 12:30~14:30, 7~8월 11:20~13:20) / 4차 15:00~17:00(5~6·9월 14:45~16:45) / 5차 17:00~19:00(동절기 10~4월), 17:10~19:10(5~6·9월) — 7~8월 5차 없음",
+      "parking": "가능 (주차장 일반 184대, 대형 50대, 장애인 7대, 임산부 4대)",
+      "open_monday": false,
+      "closed_note": "매주 월요일, 1월 1일, 설날·추석 연휴(전일·당일), 4월 1일~5월 12일 천연잔디 식재 휴장",
+      "source_url": "https://www.insiseol.or.kr/life/urban/facility/gongchon_guide.jsp",
+      "source_urls": [
+        "https://www.insiseol.or.kr/life/urban/facility/gongchon_guide.jsp",
+        "https://www.insiseol.or.kr/life/urban/facility/gongchon_facility.jsp",
+        "https://www.insiseol.or.kr/main/bbs/bbsMsgDetail.do?bcd=faq&msg_seq=1453&pgno=2"
       ]
     },
     {
@@ -2522,6 +2895,27 @@
             "일부 항목은 공식 출처에서 확인되지 않아 '확인 필요' 또는 '미확인'으로 표시했습니다."
           ]
         }
+      ],
+      "address": "대구광역시 북구 서변동 1568-2 (서변동 1506번지)",
+      "phone": "053-803-8322",
+      "phone_detail": [
+        {
+          "label": "문의전화",
+          "value": "053-803-8322"
+        },
+        {
+          "label": "예약 문의",
+          "value": "053-803-8321"
+        }
+      ],
+      "hours": "하절기 07:00~19:00 / 동절기 07:00~일몰 (12:00~13:00 점심시간 휴식)",
+      "parking": "가능 (구장 인근 서변대교 밑 공터 주차)",
+      "open_monday": false,
+      "closed_note": "매주 월요일 휴장, 잔디보호기간(3월~4월) 휴장",
+      "source_url": "https://www.eshare.go.kr/UserPortal/Upv/UprResrcGym/index.do?rsrc_no=EE19J2327014",
+      "source_urls": [
+        "https://www.eshare.go.kr/UserPortal/Upv/UprResrcGym/index.do?rsrc_no=EE19J2327014",
+        "https://council.daegu.go.kr/attach/bbs/policy/da608b3a9f2240384c2eb071772978c6.pdf"
       ]
     },
     {
@@ -2606,6 +3000,16 @@
             "일부 항목은 공식 출처에서 확인되지 않아 '확인 필요' 또는 '미확인'으로 표시했습니다."
           ]
         }
+      ],
+      "address": "강원특별자치도 강릉시 입암동 606-3",
+      "phone": "033-646-4177",
+      "hours": "하계(5월~10월) 07:00~19:00 / 동계(1월~4월, 11월~12월) 08:00~17:00",
+      "parking": null,
+      "open_monday": true,
+      "closed_note": "매주 수요일 휴관",
+      "source_url": "https://www.gn.go.kr/gaf/contents.do?key=6283",
+      "source_urls": [
+        "https://www.gn.go.kr/gaf/contents.do?key=6283"
       ]
     },
     {
@@ -2690,6 +3094,16 @@
             "일부 항목은 공식 출처에서 확인되지 않아 '확인 필요' 또는 '미확인'으로 표시했습니다."
           ]
         }
+      ],
+      "address": "충청남도 아산시 염치읍 석정리 536-1",
+      "phone": "041-540-2396",
+      "hours": null,
+      "parking": null,
+      "open_monday": false,
+      "closed_note": "법정공휴일, 매주 월요일",
+      "source_url": "https://www.asan.go.kr/sports/athletic/?m_mode=view&pds_no=2023120515415683026&PageNo=1&sltOption=all&txtKeyword=%ED%8C%8C%ED%81%AC%EA%B3%A8%ED%94%84",
+      "source_urls": [
+        "https://www.asan.go.kr/sports/athletic/?m_mode=view&pds_no=2023120515415683026&PageNo=1&sltOption=all&txtKeyword=%ED%8C%8C%ED%81%AC%EA%B3%A8%ED%94%84"
       ]
     },
     {
@@ -2774,6 +3188,16 @@
             "일부 항목은 공식 출처에서 확인되지 않아 '확인 필요' 또는 '미확인'으로 표시했습니다."
           ]
         }
+      ],
+      "address": "충청남도 서산시 남부순환로 482-36 (양대동)",
+      "phone": "041-660-3984",
+      "hours": "평일·토요일·일요일/공휴일 종일개방 (상시운영)",
+      "parking": null,
+      "open_monday": null,
+      "closed_note": "공식 자료(공유누리)에 휴관일 미명시",
+      "source_url": "https://www.eshare.go.kr/UserPortal/Upv/UprResrcGym/index.do?rsrc_no=BA10A0016254",
+      "source_urls": [
+        "https://www.eshare.go.kr/UserPortal/Upv/UprResrcGym/index.do?rsrc_no=BA10A0016254"
       ]
     },
     {
@@ -2858,6 +3282,23 @@
             "일부 항목은 공식 출처에서 확인되지 않아 '확인 필요' 또는 '미확인'으로 표시했습니다."
           ]
         }
+      ],
+      "address": null,
+      "phone": "063-853-9790",
+      "phone_detail": [
+        {
+          "label": "목천지구 파크골프장 사무실",
+          "value": "063-853-9790"
+        }
+      ],
+      "hours": "하절기(4~9월) 07:00~18:00 / 동절기(10~3월) 08:00~17:00 (익산시 체육진흥 시설관리 및 운영 조례 제7조)",
+      "parking": null,
+      "open_monday": null,
+      "closed_note": "익산시 조례상 체육시설 휴관일은 노동절(5월 1일)로 명시, 매주 월요일 휴장 여부는 공식 자료에서 확인되지 않음",
+      "source_url": "https://www.iksan.go.kr/board/post/view.do?boardUid=ff80808199dd1d7d0199e15235920a20&codeUids=&menuUid=&page=28&postUid=53b35ce7da26402495c06d33d9464557",
+      "source_urls": [
+        "https://www.iksan.go.kr/board/post/view.do?boardUid=ff80808199dd1d7d0199e15235920a20&codeUids=&menuUid=&page=28&postUid=53b35ce7da26402495c06d33d9464557",
+        "https://www.law.go.kr/LSW/ordinInfoR.do?ordinSeq=2159891"
       ]
     },
     {
@@ -2942,6 +3383,22 @@
             "일부 항목은 공식 출처에서 확인되지 않아 '확인 필요' 또는 '미확인'으로 표시했습니다."
           ]
         }
+      ],
+      "address": "전북특별자치도 군산시 수송동 851 (수송체육공원 내)",
+      "phone": "063-454-5572",
+      "phone_detail": [
+        {
+          "label": "군산시 체육진흥과",
+          "value": "063-454-5572"
+        }
+      ],
+      "hours": null,
+      "parking": null,
+      "open_monday": null,
+      "closed_note": "공식 자료에 정기 휴장일 미명시",
+      "source_url": "https://www.gunsan.go.kr/main/m2567",
+      "source_urls": [
+        "https://www.gunsan.go.kr/main/m2567"
       ]
     },
     {
@@ -3026,6 +3483,27 @@
             "일부 항목은 공식 출처에서 확인되지 않아 '확인 필요' 또는 '미확인'으로 표시했습니다."
           ]
         }
+      ],
+      "address": "전라남도 순천시 외서면 화전리 일원",
+      "phone": "061-811-0750",
+      "phone_detail": [
+        {
+          "label": "외서 파크골프장(전화 예약)",
+          "value": "061-811-0750"
+        },
+        {
+          "label": "순천시 체육시설운영과",
+          "value": "061-749-8478"
+        }
+      ],
+      "hours": "2027년 1월 5일 개장 / 하절기 08:00~18:30 / 동절기 09:00~17:30 (오전·오후 2부제, 1인 1일 1회)",
+      "parking": "가능 (주차장 100면 규모)",
+      "open_monday": false,
+      "closed_note": "매주 월요일 휴장, 3~4월 잔디 생육·코스 품질 확보를 위한 임시 휴장 예정",
+      "source_url": "https://www.gov.kr/portal/locgovNews/4932821?&pageIndex=391&hideurl=N",
+      "source_urls": [
+        "https://www.gov.kr/portal/locgovNews/4932821?&pageIndex=391&hideurl=N",
+        "https://www.sccouncil.go.kr/kr/bodoBBSview.do?uid=412A051870C76DA860733277A7A4A82A"
       ]
     },
     {
@@ -3110,6 +3588,22 @@
             "일부 항목은 공식 출처에서 확인되지 않아 '확인 필요' 또는 '미확인'으로 표시했습니다."
           ]
         }
+      ],
+      "address": "경상북도 구미시 고아읍 괴평리 1123",
+      "phone": "054-480-4924~4925",
+      "phone_detail": [
+        {
+          "label": "구미시 체육진흥과 체육시설2팀",
+          "value": "054-480-4924~4925"
+        }
+      ],
+      "hours": null,
+      "parking": null,
+      "open_monday": null,
+      "closed_note": "공식 자료에 정기 휴장일 미명시",
+      "source_url": "https://www.gumi.go.kr/life/contents.do?mid=0306000000",
+      "source_urls": [
+        "https://www.gumi.go.kr/life/contents.do?mid=0306000000"
       ]
     },
     {
@@ -3194,6 +3688,26 @@
             "일부 항목은 공식 출처에서 확인되지 않아 '확인 필요' 또는 '미확인'으로 표시했습니다."
           ]
         }
+      ],
+      "address": null,
+      "phone": "055-749-8612",
+      "phone_detail": [
+        {
+          "label": "이용문의",
+          "value": "055-749-8612"
+        },
+        {
+          "label": "체육진흥과 체육시설운영팀",
+          "value": "055-749-5913"
+        }
+      ],
+      "hours": "이용시간 09:00~12:00 / 13:00~16:00 (1일 1회 예약)",
+      "parking": null,
+      "open_monday": null,
+      "closed_note": "토·일·공휴일 및 각 구장별 휴장일 제외한 평일 예약 (공식 예약 페이지에 요일별 휴장일 미명시)",
+      "source_url": "https://www.jinju.go.kr/yeyak/08871/10294/10295.web",
+      "source_urls": [
+        "https://www.jinju.go.kr/yeyak/08871/10294/10295.web"
       ]
     },
     {
@@ -3277,6 +3791,22 @@
             "요금·예약·휴장일은 운영기관 사정으로 바뀔 수 있습니다. 방문 전 아래 공식 출처에서 최신 안내를 확인하세요."
           ]
         }
+      ],
+      "address": "(50846) 경상남도 김해시 한림면 시산리 506번지 일원(낙동강 하천부지 내)",
+      "phone": "055-344-5689",
+      "phone_detail": [
+        {
+          "label": "김해시도시개발공사 조경시설관리팀",
+          "value": "055-344-5689"
+        }
+      ],
+      "hours": "하절기(4~10월) 06:00~18:00 / 동절기(11~3월) 08:00~17:00",
+      "parking": "가능 (주차장 있음; 요금·면수 미확인)",
+      "open_monday": false,
+      "closed_note": "매주 월요일, 신정, 설 및 추석 연휴, 선거일, 근로자의 날 등 법정 공휴일, 매년 4월경 잔디 생육 기간",
+      "source_url": "https://www.gimhae.go.kr/yes/05561/05633/05688.web?idx=988&amode=view",
+      "source_urls": [
+        "https://www.gimhae.go.kr/yes/05561/05633/05688.web?idx=988&amode=view"
       ]
     },
     {
@@ -3361,6 +3891,16 @@
             "일부 항목은 공식 출처에서 확인되지 않아 '확인 필요' 또는 '미확인'으로 표시했습니다."
           ]
         }
+      ],
+      "address": "제주특별자치도 제주시 오등동 1834-94",
+      "phone": "064-746-1774",
+      "hours": "하절기(3~10월) 07:00~18:00 / 혹서기(7~9월) 07:00~19:00 / 동절기(11~2월) 08:00~17:00 (휴게시간 12:00~14:00)",
+      "parking": null,
+      "open_monday": true,
+      "closed_note": "3월~4월 휴장(잔디양생기간 등) ※제주도 파크골프장 현황표에 주간 정기휴장일은 표기 없음",
+      "source_url": "https://psf.kr/community/notice.htm?act=download&category=13&no=1&seq=471",
+      "source_urls": [
+        "https://psf.kr/community/notice.htm?act=download&category=13&no=1&seq=471"
       ]
     },
     {
@@ -3445,6 +3985,30 @@
             "일부 항목은 공식 출처에서 확인되지 않아 '확인 필요' 또는 '미확인'으로 표시했습니다."
           ]
         }
+      ],
+      "address": "강원특별자치도 양양군 양양읍 송암리 540번지 일원",
+      "phone": "033-670-2602",
+      "phone_detail": [
+        {
+          "label": "문의(교육체육과)",
+          "value": "033-670-2602"
+        },
+        {
+          "label": "매표소",
+          "value": "033-672-0796"
+        },
+        {
+          "label": "담당(교육체육과 체육시설)",
+          "value": "033-670-2606"
+        }
+      ],
+      "hours": null,
+      "parking": null,
+      "open_monday": null,
+      "closed_note": "공식 시설정보에 휴장일 미명시",
+      "source_url": "https://www.yangyang.go.kr/gw/portal/yyc_partinfo_facilities_parkgolf",
+      "source_urls": [
+        "https://www.yangyang.go.kr/gw/portal/yyc_partinfo_facilities_parkgolf"
       ]
     },
     {
@@ -3529,6 +4093,16 @@
             "일부 항목은 공식 출처에서 확인되지 않아 '확인 필요' 또는 '미확인'으로 표시했습니다."
           ]
         }
+      ],
+      "address": "강원특별자치도 화천군 하남면 춘화로 3061-17",
+      "phone": null,
+      "hours": "1구장 06:00~21:00(야간운영 실시) / 2구장 06:00~일몰",
+      "parking": null,
+      "open_monday": true,
+      "closed_note": "휴장일 없음 (잔디생육기간 4월경 휴장 예정) / 우천·강설 등 기상 악화 시 임시휴장",
+      "source_url": "https://tour.ihc.go.kr/tour/attraction/leports?contsSn=92",
+      "source_urls": [
+        "https://tour.ihc.go.kr/tour/attraction/leports?contsSn=92"
       ]
     },
     {
@@ -3618,6 +4192,23 @@
             "일부 항목은 공식 출처에서 확인되지 않아 '확인 필요' 또는 '미확인'으로 표시했습니다."
           ]
         }
+      ],
+      "address": "경기도 고양시 일산서구 중앙로 1601 일원 (대화동 2325번지)",
+      "phone": "031-929-4800",
+      "phone_detail": [
+        {
+          "label": "고양도시관리공사 대표",
+          "value": "031-929-4800"
+        }
+      ],
+      "hours": null,
+      "parking": "가능 (주차장)",
+      "open_monday": null,
+      "closed_note": "공식 시설안내에 휴장일 미명시",
+      "source_url": "https://www.gys.or.kr/subpage/index/289",
+      "source_urls": [
+        "https://www.gys.or.kr/subpage/index/289",
+        "https://yeyak.gys.or.kr/fmcs/102"
       ]
     },
     {
@@ -3702,6 +4293,26 @@
             "일부 항목은 공식 출처에서 확인되지 않아 '확인 필요' 또는 '미확인'으로 표시했습니다."
           ]
         }
+      ],
+      "address": "경기도 성남시 분당구 수내동 47 (탄천변, A코스 9홀) / 수내동 44번지 (18홀 구장)",
+      "phone": "031-715-4141",
+      "phone_detail": [
+        {
+          "label": "성남시파크골프장 A(9홀)",
+          "value": "031-715-4141"
+        },
+        {
+          "label": "파크골프장(18홀)",
+          "value": "031-727-9962"
+        }
+      ],
+      "hours": "하절기(3~10월) 07:00~18:00 / 동절기(11~2월) 08:00~17:00",
+      "parking": null,
+      "open_monday": null,
+      "closed_note": "A코스 1·3주 월요일, 18홀 구장 2·4주 월요일, 설·추석 연휴와 법정공휴일, A코스 3월 중순~4월 잔디 생육 기간 임시휴장 (월요일 일부 구장만 휴장)",
+      "source_url": "https://spo.isdc.co.kr/oderFacGuide.do",
+      "source_urls": [
+        "https://spo.isdc.co.kr/oderFacGuide.do"
       ]
     },
     {
@@ -3786,6 +4397,22 @@
             "일부 항목은 공식 출처에서 확인되지 않아 '확인 필요' 또는 '미확인'으로 표시했습니다."
           ]
         }
+      ],
+      "address": "경기도 하남시 미사동 39번지 일원 (당정근린공원)",
+      "phone": "031-790-6144",
+      "phone_detail": [
+        {
+          "label": "하남시 체육진흥과 체육지원팀",
+          "value": "031-790-6144"
+        }
+      ],
+      "hours": null,
+      "parking": null,
+      "open_monday": null,
+      "closed_note": "공식 안내에 휴장일 미명시 (2026년 12월 31일까지 무료 시범 운영)",
+      "source_url": "https://www.hanam.go.kr/cleanh/cleanhBbsNttWebView.do?key=8364&nttNo=3615",
+      "source_urls": [
+        "https://www.hanam.go.kr/cleanh/cleanhBbsNttWebView.do?key=8364&nttNo=3615"
       ]
     },
     {
@@ -3874,6 +4501,17 @@
             "요금·예약·휴장일은 운영기관 사정으로 바뀔 수 있습니다. 방문 전 아래 공식 출처에서 최신 안내를 확인하세요."
           ]
         }
+      ],
+      "address": "서울특별시 동작구 현충로 257",
+      "phone": "070-7204-3972",
+      "hours": "수~일요일 09:00~17:50 (1부 09:00~10:50, 2부 11:00~12:50, 정리 13:00~14:00, 3부 14:00~15:50, 4부 16:00~17:50) / 하절기(7~8월) 연장 07:00~08:50·18:00~19:50 / 동절기(11~2월) 3·4부 미운영 ※ 기상 여건에 따라 탄력 조정",
+      "parking": "가능 (동작주차공원 주차장 이용, 유료)",
+      "open_monday": false,
+      "closed_note": "매주 월요일 및 설·추석 명절 휴장, 화요일은 일반 회차 미운영 (운영 수~일요일)",
+      "source_url": "https://sports.idongjak.or.kr/home/882",
+      "source_urls": [
+        "https://sports.idongjak.or.kr/home/882",
+        "https://www.idongjak.or.kr/html/facility/facility01_09_01.php"
       ]
     },
     {
@@ -3957,6 +4595,16 @@
             "요금·예약·휴장일은 운영기관 사정으로 바뀔 수 있습니다. 방문 전 아래 공식 출처에서 최신 안내를 확인하세요."
           ]
         }
+      ],
+      "address": "경기도 시흥시 정왕동 1358",
+      "phone": "031-8084-0145~0146",
+      "hours": "평일 08:00~21:30 / 주말·공휴일 08:00~18:00 (1부 08:00~11:00, 2부 11:30~14:30, 3부 15:00~18:00, 4부 18:30~21:30 평일) / 하절기(7월 1일~8월 31일) 1부 06:00~09:00, 2부 09:30~12:30, 3부 미운영, 4부 18:30~21:30",
+      "parking": null,
+      "open_monday": false,
+      "closed_note": "매주 월요일",
+      "source_url": "https://www.shsi.or.kr/PageLink.do?link=forward%3A%2FPageContent.do&menuNo=030000&subMenuNo=031900&thirdMenuNo=031904",
+      "source_urls": [
+        "https://www.shsi.or.kr/PageLink.do?link=forward%3A%2FPageContent.do&menuNo=030000&subMenuNo=031900&thirdMenuNo=031904"
       ]
     },
     {
@@ -4045,6 +4693,27 @@
             "요금·예약·휴장일은 운영기관 사정으로 바뀔 수 있습니다. 방문 전 아래 공식 출처에서 최신 안내를 확인하세요."
           ]
         }
+      ],
+      "address": "강원특별자치도 동해시 삼화로 163-10 (삼화동)",
+      "phone": "033-539-3770",
+      "phone_detail": [
+        {
+          "label": "문의처",
+          "value": "033-539-3770"
+        },
+        {
+          "label": "예약 문의",
+          "value": "033-539-3723"
+        }
+      ],
+      "hours": "평시 07:00~18:00 / 하절기 06:00~18:00 / 동절기 08:00~17:00 (기상 상황에 따라 탄력 운영)",
+      "parking": "가능 (주차장 운영, 임시주차장 별도 운영)",
+      "open_monday": false,
+      "closed_note": "매주 월요일 휴관, 1월 1일~3월 31일 잔디휴식제 휴장",
+      "source_url": "https://www.dhsisul.org/pages/sub.htm?mv_data=aWR4PTEzJnR5cGU9aGVhbHRo&nav_code=new1701855774",
+      "source_urls": [
+        "https://www.dhsisul.org/pages/sub.htm?mv_data=aWR4PTEzJnR5cGU9aGVhbHRo&nav_code=new1701855774",
+        "https://www.eshare.go.kr/UserPortal/Upv/UprResrcGym/index.do?rsrc_no=FI11T0730048"
       ]
     },
     {
@@ -4138,6 +4807,28 @@
             "요금·예약·휴장일은 운영기관 사정으로 바뀔 수 있습니다. 방문 전 아래 공식 출처에서 최신 안내를 확인하세요."
           ]
         }
+      ],
+      "address": "대전광역시 서구 만년동 516 일원",
+      "phone": "070-8822-0130",
+      "phone_detail": [
+        {
+          "label": "유등천 파크골프장",
+          "value": "070-8822-0130"
+        },
+        {
+          "label": "대전시설관리공단 체육시설관리팀",
+          "value": "042-724-3232"
+        }
+      ],
+      "hours": "09:00~18:00 (09:00 이전·18:00 이후 자율이용) / 2부제: 오전 09:00~13:00, 오후 14:00~18:00",
+      "parking": null,
+      "open_monday": false,
+      "closed_note": "매주 월요일, 3~4월(잔디생육기), 우천·강설 시",
+      "source_url": "https://www.djsiseol.or.kr/portal/sub020716_02.asp",
+      "source_urls": [
+        "https://www.djsiseol.or.kr/portal/sub020716_02.asp",
+        "https://www.djsiseol.or.kr/res/www/245",
+        "https://www.daejeon.go.kr/its/ItsdjNormalboardView.do?boardGubun=itsdj01&boardSeq=3573&menuSeq="
       ]
     },
     {
@@ -4221,6 +4912,22 @@
             "요금·예약·휴장일은 운영기관 사정으로 바뀔 수 있습니다. 방문 전 아래 공식 출처에서 최신 안내를 확인하세요."
           ]
         }
+      ],
+      "address": "전북특별자치도 정읍시 신태인읍 신용리 898번지 일원",
+      "phone": "063-571-3575",
+      "phone_detail": [
+        {
+          "label": "신태인파크골프장 사무실",
+          "value": "063-571-3575"
+        }
+      ],
+      "hours": "매주 화~일 06:00~18:00",
+      "parking": "가능 (주차면수 200면: 일반 198면, 장애인 2면)",
+      "open_monday": false,
+      "closed_note": "매주 월요일, 추석 휴관 (폭염경보·호우주의보 등 재난 발생 시 일시정지·휴장)",
+      "source_url": "https://spt.jeongeup.go.kr/fmcs/13",
+      "source_urls": [
+        "https://spt.jeongeup.go.kr/fmcs/13"
       ]
     },
     {
@@ -4307,6 +5014,17 @@
             "요금·예약·휴장일은 운영기관 사정으로 바뀔 수 있습니다. 방문 전 아래 공식 출처에서 최신 안내를 확인하세요."
           ]
         }
+      ],
+      "address": "경상북도 경주시 충효동 7-1 일원 (경주시시설관리공단 안내) — 경주공공서비스예약 페이지에는 석장동 1175-11 일원으로 표기",
+      "phone": "054-750-8595",
+      "hours": "11월~2월 08:00~18:00 / 5월~10월 07:00~19:00 (3월~4월 잔디보호기간)",
+      "parking": "가능 (주차장)",
+      "open_monday": false,
+      "closed_note": "매주 월요일, 설·추석 당일, 3월~4월(잔디보호기간), 시설관리상 지장 있는 경우",
+      "source_url": "https://www.gyeongju.go.kr/reserve/exp_facilities/facility_view.jsp?mem_id=B0000042&item_id=E0000010",
+      "source_urls": [
+        "https://www.gyeongju.go.kr/reserve/exp_facilities/facility_view.jsp?mem_id=B0000042&item_id=E0000010",
+        "https://gjfmc.or.kr/gjsiseol/facility/facilityTab1.do?classId=HEALTH&itemId=T0000043&menuNo=141"
       ]
     },
     {
@@ -4395,6 +5113,17 @@
             "요금·예약·휴장일은 운영기관 사정으로 바뀔 수 있습니다. 방문 전 아래 공식 출처에서 최신 안내를 확인하세요."
           ]
         }
+      ],
+      "address": "경상남도 밀양시 산외면 다죽리 1199-78",
+      "phone": "055-359-4679",
+      "hours": "동절기 07:30~18:00 / 하절기 06:00~19:00 (하절기 개장~10월 31일, 동절기 11월 1일~휴장) / 타지역이용자: 동절기 09:00~15:00, 하절기 08:00~15:00(1일 최대 3시간)",
+      "parking": null,
+      "open_monday": false,
+      "closed_note": "정기휴무일: 매주 월요일, 설연휴(2일), 추석연휴(2일)",
+      "source_url": "https://yeyak.miryang.go.kr/yeyak/00001/00044/00253.web",
+      "source_urls": [
+        "https://yeyak.miryang.go.kr/yeyak/00001/00044/00253.web",
+        "https://myfmc.or.kr/sub/02_23_02.php"
       ]
     },
     {
@@ -4488,7 +5217,21 @@
             "요금·예약·휴장일은 운영기관 사정으로 바뀔 수 있습니다. 방문 전 아래 공식 출처에서 최신 안내를 확인하세요."
           ]
         }
+      ],
+      "address": "대구광역시 달성군 화원읍 구라리 191-2",
+      "phone": "053-659-4108",
+      "hours": "상시 09:00~18:00(휴식 13:00~14:00) / 하절기(7~8월) 07:00~19:00(휴식 13:00~15:00) / 동절기(11~2월) 09:00~일몰(휴식 12:00~13:00)",
+      "parking": null,
+      "open_monday": false,
+      "closed_note": "매주 월요일(우천·강설 시 탄력운영). 2026년 7월 13일부터 구장별 분산 휴무제로 화원 진천천 구장은 월요일 휴무",
+      "source_url": "https://parkgolf.dssiseol.or.kr/index.do?menu_id=00007496",
+      "source_urls": [
+        "https://parkgolf.dssiseol.or.kr/index.do?menu_id=00007496",
+        "https://parkgolf.dssiseol.or.kr/index.do?menu_id=00007503",
+        "https://www.dssiseol.or.kr/pages/sisul/page.html?mc=1391"
       ]
     }
-  ]
+  ],
+  "enriched_at": "2026-12-31",
+  "enriched_batch": "PG-BENCHMARK-2SITES-PRE-POST-20261231+PG-H4-PRE-ADSENSE"
 }

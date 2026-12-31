@@ -2,10 +2,10 @@
 
 전국 17개 시·도의 파크골프장 정보를 지역별로 찾아보고, **예약 가능 여부 · 관외 이용 가능 · 이용료·무료 여부 · 홀 수·규모**를 4칸 요약 카드로 먼저 보여 주는 정적 사이트입니다. 사이트 이름은 **파크골프링크**(약칭 **파골링**)입니다.
 
-- 작업 ID: `PG-H4-VERIFIED50-20261231` (H2 → H4 확장)
+- 작업 ID: `PG-BENCHMARK-2SITES-PRE-POST-20261231` + `PG-H4-PRE-ADSENSE` (H4 `PG-H4-VERIFIED50-20261231` 위에 2026-12-31 추가 배치)
 - 기준 커밋: `4efcac8` (PG-REDESIGN-V2-PARKGOLFLINK-20261231) 위에 H2 빌드
 - 데이터 기준일 / 최종 확인일: `2026-12-31`
-- 상태: **GitHub Pages 공개 운영(색인 허용, 2026-12-31 전환)**. 공개 저장소 `whiskyworld-kr/parkgolflink.kr`(저장소 이름에 점 포함)의 `gh-pages` 브랜치로 배포하고 custom domain `parkgolflink.kr`(CNAME)을 연결했다. HTTPS 인증서 승인(Let's Encrypt, ~2027-03-31). 모든 HTML `<meta name="robots" content="index,follow">` 89/89 + `robots.txt` `Allow: /` · `Sitemap: https://parkgolflink.kr/sitemap.xml`. DNS: A 185.199.108~111.153 · `www` CNAME `whiskyworld-kr.github.io`.
+- 상태: **GitHub Pages 공개 운영(색인 허용, 2026-12-31 전환)**. 공개 저장소 `whiskyworld-kr/parkgolflink.kr`(저장소 이름에 점 포함)의 `gh-pages` 브랜치로 배포하고 custom domain `parkgolflink.kr`(CNAME)을 연결했다. HTTPS 인증서 승인(Let's Encrypt, ~2027-03-31). 모든 HTML `<meta name="robots" content="index,follow">` 93/93 + `robots.txt` `Allow: /` · `Sitemap: https://parkgolflink.kr/sitemap.xml`. DNS: A 185.199.108~111.153 · `www` CNAME `whiskyworld-kr.github.io`.
 
 ## ⚠️ 가드레일
 
@@ -56,6 +56,18 @@
 - 빌드 메타: `contact.html` 제목 `문의하기 — 파크골프링크`, 소개·문의 설명 문구 갱신. 정책 3페이지에 `{{CONTACT_EMAIL}}` 0건, `VERIFIED`·`NEED_REVIEW`·`UNVERIFIED`·`UNKNOWN`·`index,follow`·`sitemap.xml`·`robots.txt`·`null` 보이는 글자 0건, 금지어 0건.
 - QA: `scripts/qa_policy.py` — 3페이지 × 3뷰포트(360/390/1280) = 9건 실패 0(overflow 0px, body 17px, 터치 44px+, console error 0). 360 뷰포트에서 문의 이메일 버튼(50px) 첫 화면 안 노출 확인. 리포트 `qa/qa_report_policy_20261231.json`, 스크린샷 `/workspace/downloads/parkgolf_policy_copy_20261231/policy-m360-contact.png` · `policy-m360-about.png` · `policy-m360-terms.png`.
 - 전체 회귀: `scripts/qa_h4.py` 재실행 89페이지 × 3뷰포트 = 267건 실패 0(보이는 글자 기술토큰 0, 금지어 0, 터치 44px, 푸터 링크 4 + 문의 이메일 1).
+
+## PRE-ADSENSE 반영 요약 (PG-BENCHMARK-2SITES-PRE-POST-20261231 + PG-H4-PRE-ADSENSE, 2026-12-31)
+
+- **공식정보 보강 병합** (`scripts/merge_enriched.py`): 몽이(김효원 님 비서)가 공식 출처로 검증한 50곳 enriched JSON을 VERIFIED 50곳 레코드에 병합. 기존 필드·slug·영구 URL은 그대로, `address`(46) · `phone`(47) · `phone_detail`(28) · `hours`(41) · `parking`(22) · `open_monday`(true 8 / false 31 / null 11) · `closed_note`(50) · `source_url`(50) · `source_urls`(50) 추가. 기존 label형 phone 3곳(충북 도립·양평·구미 동락)은 `phone_detail` 로 보존했다.
+- **테마 구장 4페이지** (신규, sitemap 등재): `/theme/free/` 무료 15곳 · `/theme/non-resident/` 관외 가능 12곳 · `/theme/online-reservation/` 온라인 예약 34곳 · `/theme/open-monday/` 월요일 운영 8곳. 각 페이지에 요약·구장 수 배지·안내 상자·`최종 확인일: 2026-12-31`·`/region/`·`/guide/` 링크. open-monday는 제주 아라동 주의 상자 + 월요일 일부만 쉬는 구장(파주 심학산·성남시) 별도 안내. 홈·`/region/` 상단 “테마별로 찾기” 타일에서 연결.
+- **구장 카드 표준화**: 홈·지역·테마의 모든 카드에 `확인일 2026-12-31 · 요금 {요금요약}` 한 줄(넘침은 말줄임, 전문은 title). 주소가 있는 구장만 주소 줄 표시.
+- **지역 구장 수**: `/region/` 17개 타일(예: 서울 `5곳`)과 각 `/region/{code}/` 머리말(`서울 · 5곳`)에 표시.
+- **구장 상세 50곳 보강**: `구장 기본 정보` 카드에 주소 · 대표전화(tel: 링크 44px+) · 운영시간 · 주차 · 휴장일·월요일 운영 배지(월요일 운영/휴장/확인 필요)를 표시하고 null 항목은 줄을 넣지 않음. `phone_detail` 라벨 번호는 각각 tel: 링크, 경주 2구장은 주소 병기(충효동 7-1 / 석장동 1175-11)를 작은 주석으로 표시. `틀린 정보 알려주기`(mailto:gentlemcw@gmail.com?subject=%5B파크골프링크%20정보수정%5D%20{구장명}, 46px+) · `관련 이용 가이드` 3링크(예약 방법 · 관외 이용 · 무료 구장/초보 준비물) · `최종 확인일: 2026-12-31` · `source_urls`의 추가 공식 페이지(도메인 라벨 링크) 추가.
+- **검색 + 조건 필터** (`assets/filter.js`, 외부 라이브러리 0): 홈·`/region/`에 검색창(placeholder `구장명·지역 검색`, 48px) + 칩 5개(전체 / 무료 / 관외 가능 / 온라인 예약 / 월요일 운영, 44px+) + `표시 N곳` 실시간 카운트 + 0곳 빈 상태 안내. 360px overflow 0.
+- **빌드**: **HTML 93개 = sitemap 93개** = 정책 5 + 지역 목록 1 + 지역 17 + 가이드 목록 1 + 가이드 15 + 구장 50 + 테마 4. `index,follow` 93/93, `noindex` 0, 금지어 0, 비공개 레코드 누수 0. `about.html`·`contact.html`·`terms.html`·`privacy.html`, 2줄 푸터, Google·Naver 인증 파일/메타, `CNAME`, `.nojekyll`, `robots.txt` 유지.
+- **QA** (`scripts/qa_pre_adsense.py`): 93페이지 × 3뷰포트(360/390/1280) = **279건 실패 0** + 배치 전용 검사 279/279 PASS + 검색·필터 인터랙티브 22단계(홈·`/region/` 360px) 실패 0. overflow 0px, body 17px, 터치 44px+, console/page/HTTP 오류 0, 금지어 0, 보이는 글자 기술토큰 0. `scripts/qa_policy.py` 재실행 9/9 실패 0.
+- **스크린샷** (360×780, 2x): `/workspace/downloads/parkgolf_preapproval_20261231/pre-m360-home-search.png` · `pre-m360-theme-free.png` · `pre-m360-course-enriched.png`(경주 2구장) · `pre-m360-course-guides.png`.
 
 ### H4 지역별 VERIFIED 50곳
 
@@ -130,6 +142,7 @@ python3 -m http.server 8000 --bind 127.0.0.1 --directory dist
 
 # 3) Playwright QA (임의 로컬 포트로 직접 서빙, 외부 노출 없음)
 python3 scripts/qa_playwright.py
+python3 scripts/qa_pre_adsense.py   # PRE-ADSENSE 전체 QA (93페이지 × 3뷰포트 + 검색·필터 + 스크린샷)
 ```
 
 > QA 스크립트는 이 환경의 chromium-headless-shell 이 필요로 하는 공유 라이브러리를 찾도록 `LD_LIBRARY_PATH=/workspace/.libs/root/usr/lib/x86_64-linux-gnu` 를 실행 전에 스스로 설정한다.
@@ -142,8 +155,9 @@ python3 scripts/qa_playwright.py
 | 지역 `region17` | 17 + 목록 | `/region/` · `/region/{code}/` (seoul, gyeonggi, incheon, gangwon, chungbuk, chungnam, daejeon, sejong, jeonbuk, jeonnam, gwangju, gyeongbuk, gyeongnam, daegu, busan, ulsan, jeju) |
 | 가이드 `guide15` | 15 + 목록 | `/guide/` · `/guide/{slug}/` — what-is-parkgolf, beginner-essentials, how-to-choose-club, ball-glove-shoes, basic-rules, score-calculation, reservation-methods, find-free-courses, out-of-town-guide, join-club, tournament-guide, winter-closure, screen-parkgolf, etiquette-manner, faq |
 | 구장 `course` | VERIFIED 50 | `/course/{region}/{slug}/` |
+| 테마 `theme4` | 4 | `/theme/free/` · `/theme/non-resident/` · `/theme/online-reservation/` · `/theme/open-monday/` |
 
-빌드 산출물: HTML **89개** = 정책 5 + 지역 목록 1 + 지역 17 + 가이드 목록 1 + 가이드 15 + 구장 50. `sitemap.xml` URL 89개(동일 목록).
+빌드 산출물: HTML **93개** = 정책 5 + 지역 목록 1 + 지역 17 + 가이드 목록 1 + 가이드 15 + 구장 50 + 테마 4. `sitemap.xml` URL 93개(동일 목록).
 
 ## 구장 데이터와 VERIFIED 규칙
 
