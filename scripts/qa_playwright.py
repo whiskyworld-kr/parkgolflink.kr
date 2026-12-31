@@ -10,7 +10,7 @@ dist/ 를 127.0.0.1 임의 포트로 서빙한 뒤(외부 노출 없음), 세 �
   - 인터랙티브 터치 대상 min-height >= 44px (인라인 본문 링크·skip link 제외)
   - 스플래시 요소 0, 전체 화면 고정 오버레이 0, h1 즉시 표시
   - console error 0, pageerror 0, HTTP >= 400 0, requestfailed 0
-  - meta robots == noindex,nofollow
+  - meta robots == index,follow (공개 색인)
   - 금지어(1음절, U+C2FC) 0건
   - 구장·가이드 상세 페이지의 공식 출처 외부 링크(target=_blank rel=noopener noreferrer) 1개 이상
   - notice_banner 안내띠 렌더링 페이지 수(5곳 = 15건) 일치
@@ -214,7 +214,7 @@ def main() -> int:
                     "fullscreen_overlays": 0,
                     "h1_not_visible": 0,
                     "forbidden_word_hits": 0,
-                    "noindex_violations": 0,
+                    "robots_violations": 0,
                     "back_button_violations": 0,
                     "scroll_restoration_not_manual": 0,
                     "per_page": {},
@@ -269,8 +269,8 @@ def main() -> int:
                     if not m["h1Visible"]:
                         agg["h1_not_visible"] += 1
                     agg["forbidden_word_hits"] += m["forbiddenCount"]
-                    if m["robotsContent"] != "noindex,nofollow":
-                        agg["noindex_violations"] += 1
+                    if m["robotsContent"] != "index,follow":
+                        agg["robots_violations"] += 1
                     expected_back = 0 if path == "/" else 1
                     if m["backButtons"] != expected_back:
                         agg["back_button_violations"] += 1
@@ -306,8 +306,8 @@ def main() -> int:
                         page_fail.append(f"http >=400: {http_errors[:3]}")
                     if req_failed:
                         page_fail.append(f"request failed: {req_failed[:3]}")
-                    if m["robotsContent"] != "noindex,nofollow":
-                        page_fail.append(f"robots meta = {m['robotsContent']!r}")
+                    if m["robotsContent"] != "index,follow":
+                        page_fail.append(f"robots meta = {m['robotsContent']!r} (expected index,follow)")
                     if m["forbiddenCount"]:
                         page_fail.append(f"forbidden word hits: {m['forbiddenCount']}")
                     if m["backButtons"] != expected_back:
@@ -458,7 +458,8 @@ def main() -> int:
                 "fullscreen_overlays": sum(v["fullscreen_overlays"] for v in results["per_viewport"].values()),
                 "h1_not_visible": sum(v["h1_not_visible"] for v in results["per_viewport"].values()),
                 "forbidden_word_hits": sum(v["forbidden_word_hits"] for v in results["per_viewport"].values()),
-                "noindex_violations": sum(v["noindex_violations"] for v in results["per_viewport"].values()),
+                "robots_violations": sum(v["robots_violations"] for v in results["per_viewport"].values()),
+                "robots_expected": "index,follow",
                 "back_button_violations": sum(v["back_button_violations"] for v in results["per_viewport"].values()),
                 "scroll_restoration_not_manual": sum(v["scroll_restoration_not_manual"] for v in results["per_viewport"].values()),
                 "notice_banner_pages": sum(v.get("notice_banner_pages", 0) for v in results["per_viewport"].values()),
@@ -495,7 +496,7 @@ def main() -> int:
                     f" | touch width min={v['min_touch_width_px']}px"
                     f" | console err={v['console_errors']} pageerr={v['page_errors']} http>=400={v['http_ge_400']}"
                     f" | splash={v['splash_elements']} overlays={v['fullscreen_overlays']}"
-                    f" | forbidden={v['forbidden_word_hits']} noindex_bad={v['noindex_violations']}"
+                    f" | forbidden={v['forbidden_word_hits']} robots_bad={v['robots_violations']}"
                 )
             print("nav tests:", json.dumps(results["nav_tests"], ensure_ascii=False))
             print("screenshots:", results["screenshots"])

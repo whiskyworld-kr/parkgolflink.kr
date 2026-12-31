@@ -6,7 +6,7 @@
   2. templates/ + assets/ 로 dist/ 를 만든다.
   3. 구장 페이지와 sitemap.xml 에는 status == "VERIFIED" 인 구장만 넣는다.
      NEED_REVIEW / UNVERIFIED 레코드는 어떤 필드도 출력물에 남지 않는다(누수 검사).
-  4. 모든 HTML 에 noindex,nofollow 와 robots.txt Disallow: / 를 넣는다.
+  4. 모든 HTML 에 index,follow(공개 색인)와 robots.txt Allow: / + Sitemap 을 넣는다.
   5. 금지어(1음절, U+C2FC)가 프로젝트 어디에도 없는지 검사한다.
 
 실행:  python3 scripts/build.py
@@ -28,8 +28,8 @@ DIST = ROOT / "dist"
 QA_DIR = ROOT / "qa"
 
 # 실제 도메인 (GitHub Pages custom domain CNAME 과 같은 값).
-# canonical·sitemap URL 은 실제 도메인으로 만들지만, 색인은 아직 막아 둔다
-# (모든 HTML noindex,nofollow + robots.txt Disallow: /).
+# canonical·sitemap URL 은 실제 도메인으로 만들고, 2026-12-31 부터 공개 색인을 허용한다
+# (모든 HTML index,follow + robots.txt Allow: / + Sitemap).
 SITE_ORIGIN = "https://parkgolflink.kr"
 SITE_DOMAIN = "parkgolflink.kr"
 
@@ -55,7 +55,9 @@ NONRESIDENT_LABELS = {"가능", "제한", "제한·불가", "미확인"}
 FEE_LABELS = {"무료", "유료", "미확인"}
 SUMMARY_KEYS = ("reservation", "nonresident", "fee", "size")
 
-ROBOTS_META = '<meta name="robots" content="noindex,nofollow">'
+ROBOTS_META = '<meta name="robots" content="index,follow">'
+NOINDEX_META = '<meta name="robots" content="noindex'
+ROBOTS_TXT = "User-agent: *\nAllow: /\nSitemap: https://parkgolflink.kr/sitemap.xml\n"
 SLUG_RE = re.compile(r"^[a-z0-9][a-z0-9-]*$")
 DATE_RE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
 TOKEN_RE = re.compile(r"\{\{([A-Z0-9_]+)\}\}")
@@ -489,7 +491,8 @@ class Builder:
             CONTENT=content,
             FOOTER=render("partials/footer.html"),
         )
-        assert ROBOTS_META in doc, f"noindex 메타 누락: {path}"
+        assert ROBOTS_META in doc, f"index,follow 메타 누락: {path}"
+        assert NOINDEX_META not in doc, f"noindex 메타가 남아 있습니다: {path}"
         rel = path.lstrip("/")
         out = DIST / rel
         if path.endswith("/"):
@@ -817,7 +820,7 @@ def build() -> dict:
     # ── GitHub Pages 설정 파일: CNAME / .nojekyll / robots.txt / sitemap.xml ──
     (DIST / "CNAME").write_text(SITE_DOMAIN + "\n", encoding="utf-8")
     (DIST / ".nojekyll").write_text("", encoding="utf-8")
-    (DIST / "robots.txt").write_text("User-agent: *\nDisallow: /\n", encoding="utf-8")
+    (DIST / "robots.txt").write_text(ROBOTS_TXT, encoding="utf-8")
 
     sm = [
         '<?xml version="1.0" encoding="UTF-8"?>',
@@ -836,13 +839,20 @@ def build() -> dict:
         raise BuildError(f"NEED_REVIEW/UNVERIFIED 레코드가 출력물에 누수됐습니다: {leak_hits[:10]}")
 
     html_files = sorted(DIST.rglob("*.html"))
-    missing_noindex = []
+    missing_index = []
+    noindex_left = []
     for p in html_files:
         text = p.read_text(encoding="utf-8")
         if ROBOTS_META not in text:
-            missing_noindex.append(str(p.relative_to(DIST)))
-    if missing_noindex:
-        raise BuildError(f"noindex 메타가 없는 HTML: {missing_noindex}")
+            missing_index.append(str(p.relative_to(DIST)))
+        if NOINDEX_META in text:
+            noindex_left.append(str(p.relative_to(DIST)))
+    if missing_index:
+        raise BuildError(f"index,follow 메타가 없는 HTML: {missing_index}")
+    if noindex_left:
+        raise BuildError(f"noindex 메타가 남은 HTML: {noindex_left}")
+    if (DIST / "robots.txt").read_text(encoding="utf-8") != ROBOTS_TXT:
+        raise BuildError("dist/robots.txt 가 공개 색인 설정과 다릅니다")
 
     forbidden_dist = scan_forbidden(DIST)
     if forbidden_dist:
@@ -878,8 +888,11 @@ def build() -> dict:
         "excluded_leaked": len(leak_hits),
         "html_files": len(html_files),
         "sitemap_urls": len(b.sitemap_paths),
-        "robots_txt": "User-agent: *\\nDisallow: /",
-        "noindex_meta_missing": len(missing_noindex),
+        "robots_txt": ROBOTS_TXT.rstrip("\n"),
+        "robots_meta": "index,follow",
+        "index_follow_ok": len(html_files) - len(missing_index),
+        "noindex_meta_count": len(noindex_left),
+        "index_meta_missing": len(missing_index),
         "forbidden_word_hits_dist": len(forbidden_dist),
         "forbidden_word_hits_project": len(forbidden_all),
         "notice_banners": len([c for c in verified if c.get("notice_banner")]),
@@ -903,8 +916,8 @@ def build() -> dict:
     print(f"guide15: {counts['guide15']} (+ index {counts['guide_index']})")
     print(f"course: {counts['course']} VERIFIED / {len(excluded)} excluded (leaked {len(leak_hits)})")
     print(f"html files: {len(html_files)} / sitemap urls: {len(b.sitemap_paths)}")
-    print(f"robots.txt: Disallow: /")
-    print(f"noindex meta on all html: {'OK' if not missing_noindex else 'MISSING'}")
+    print("robots.txt: Allow: / + Sitemap: https://parkgolflink.kr/sitemap.xml")
+    print(f"index,follow meta on all html: {len(html_files) - len(missing_index)}/{len(html_files)} (missing {len(missing_index)}, noindex left {len(noindex_left)})")
     print(f"forbidden word hits: dist={len(forbidden_dist)} project={len(forbidden_all)}")
     print(f"notice banners: {report['notice_banners']} / discount badges: {report['discount_badges']}")
     print(f"guides verified: {report['guides_verified']}/{len(guides)}")

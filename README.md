@@ -5,16 +5,16 @@
 - 작업 ID: `PG-H2-VERIFIED17-GUIDE15-20261231`
 - 기준 커밋: `4efcac8` (PG-REDESIGN-V2-PARKGOLFLINK-20261231) 위에 H2 빌드
 - 데이터 기준일 / 최종 확인일: `2026-12-31`
-- 상태: **GitHub Pages 배포(비색인)**. 공개 저장소 `whiskyworld-kr/parkgolflink.kr`(저장소 이름에 점 포함)의 `gh-pages` 브랜치로 배포하고 custom domain `parkgolflink.kr`(CNAME)을 연결했다. HTTPS 인증서 승인(Let's Encrypt, ~2027-03-31). 모든 HTML `noindex,nofollow` + `robots.txt` `Disallow: /` 유지, 색인 요청(IndexNow/GSC) 없음. DNS: A 185.199.108~111.153 · `www` CNAME `whiskyworld-kr.github.io`.
+- 상태: **GitHub Pages 공개 운영(색인 허용, 2026-12-31 전환)**. 공개 저장소 `whiskyworld-kr/parkgolflink.kr`(저장소 이름에 점 포함)의 `gh-pages` 브랜치로 배포하고 custom domain `parkgolflink.kr`(CNAME)을 연결했다. HTTPS 인증서 승인(Let's Encrypt, ~2027-03-31). 모든 HTML `<meta name="robots" content="index,follow">` 58/58 + `robots.txt` `Allow: /` · `Sitemap: https://parkgolflink.kr/sitemap.xml`. DNS: A 185.199.108~111.153 · `www` CNAME `whiskyworld-kr.github.io`.
 
 ## ⚠️ 가드레일
 
 1. 이 저장소는 **완전히 독립된 폴더**(`/workspace/parkgolf-db/`)이며 다른 사이트 저장소·배포 폴더(특히 위스키월드 `/workspace/work_deploy_ww`, `work_ww_*`, `whiskyworld-kr`의 다른 저장소)를 건드리지 않는다. (원격은 `whiskyworld-kr/parkgolflink.kr` 하나만)
-2. 모든 HTML 에 `<meta name="robots" content="noindex,nofollow">`, `dist/robots.txt` 는 `Disallow: /`. 검색엔진에 노출될 수 있는 요소가 없다.
+2. 모든 HTML 에 `<meta name="robots" content="index,follow">`(공개 색인, 2026-12-31 ON), `dist/robots.txt` 는 `Allow: /` + `Sitemap: https://parkgolflink.kr/sitemap.xml`. `noindex` 메타는 0건이어야 한다.
 3. **구장 정보는 공식 출처로 확인된 `status: "VERIFIED"` 레코드만 게시**한다. `NEED_REVIEW` / `UNVERIFIED` 레코드는 어떤 필드도 출력물(`dist/`, `sitemap.xml`)에 남지 않으며, 빌드가 누수 검사를 한다.
 4. 확인되지 않은 전화번호·요금·예약 정책을 지어내지 않는다. 확인 못 한 칸은 `미확인`으로 표시한다.
 5. 금지어: 1음절 `ㅅ+ㅏ+ㄴ`(U+C2FC). UI 문구·데이터·주석·산출물 어디에도 쓰지 않는다. 빌드가 프로젝트 전체를 검사한다.
-6. `SITE_ORIGIN` = `https://parkgolflink.kr`, `dist/CNAME` = `parkgolflink.kr` (빌드가 매번 생성), `dist/.nojekyll` 생성. 색인은 아직 막아 둔다(noindex·robots).
+6. `SITE_ORIGIN` = `https://parkgolflink.kr`, `dist/CNAME` = `parkgolflink.kr` (빌드가 매번 생성), `dist/.nojekyll` 생성. 색인은 2026-12-31부터 공개(index,follow · robots Allow).
 
 ## H2 반영 요약
 
@@ -47,7 +47,7 @@ parkgolf-db/
 │  ├─ guides.json            # 이용 가이드 15편 (VERIFIED · guide15.json 정규화)
 │  └─ courses.json           # 구장 레코드 (VERIFIED 19건 + NEED_REVIEW 4건)
 ├─ templates/
-│  ├─ base.html              # 공통 셸 (noindex, tokens.css, style.css, nav.js)
+│  ├─ base.html              # 공통 셸 (index,follow, tokens.css, style.css, nav.js)
 │  ├─ partials/              # header · back_button · footer · summary_card · notice_banner · source_slot · source_row
 │  └─ pages/                 # home, about, contact, privacy, terms, region_index, region,
 │                            # guide_index, guide, course
@@ -118,7 +118,7 @@ python3 scripts/qa_playwright.py
   - 홀 수·규모: 값 문자열(예: `81홀`) 또는 `미확인`
 - 가이드 레코드 필수값: `order`(1~15 연속), `slug`(`guide15` 순서와 일치), `title`, `summary`, `checked_date`, `official_sources`(label + http URL), 본문(섹션·표·FAQ 중 하나 이상), `related`.
 - 비공개 레코드의 이름·id·slug·주소·note 문자열이 `dist/` 어디에도 없어야 한다(누수 0건이면 통과).
-- 모든 HTML 에 `noindex,nofollow` 메타가 있어야 한다.
+- 모든 HTML 에 `index,follow` 메타가 있어야 하고 `noindex` 메타는 0건이어야 한다.
 - 프로젝트 전체에 금지어 0건이어야 한다.
 
 ### 현재 VERIFIED 구장 19곳 (최종 확인일 2026-12-31)
@@ -195,7 +195,7 @@ python3 scripts/qa_playwright.py
 - 인터랙티브 터치 대상 최소 높이/너비: **44px / 44px**
 - console error **0**, pageerror **0**, HTTP ≥ 400 **0**, requestfailed **0**
 - 스플래시 요소 **0**, 전체 화면 오버레이 **0**, h1 미표시 **0**
-- 금지어 **0건**, noindex 위반 **0**, 뒤로가기 버튼 개수 위반 **0**, `scrollRestoration != manual` **0**
+- 금지어 **0건**, robots 메타(index,follow) 위반 **0**, 뒤로가기 버튼 개수 위반 **0**, `scrollRestoration != manual` **0**
 - 안내띠 렌더링: **15건** = 5개 구장 페이지 × 3 뷰포트 (기대값 일치)
 - 구장·가이드 상세 페이지 공식 출처 외부 링크(`target=_blank rel=noopener noreferrer`) 누락 **0** (3뷰포트 합계 159개 링크)
 - 뒤로가기 스택 체인: `/course/gyeonggi/yangpyeong/ → /region/gyeonggi/ → /region/ → /` ✅
@@ -212,11 +212,11 @@ python3 scripts/qa_playwright.py
 
 ## Phase 2로 넘어가기 전 체크리스트
 
-- [x] GitHub Pages 연결: `whiskyworld-kr/parkgolflink.kr` (public, 저장소 이름에 점 포함) · `gh-pages` 브랜치 루트 · CNAME `parkgolflink.kr` (noindex 유지)
+- [x] GitHub Pages 연결: `whiskyworld-kr/parkgolflink.kr` (public, 저장소 이름에 점 포함) · `gh-pages` 브랜치 루트 · CNAME `parkgolflink.kr`
 - [x] `scripts/build.py` 의 `SITE_ORIGIN` 을 실제 도메인(`https://parkgolflink.kr`)으로 교체
 - [x] DNS 연결 확인: A `185.199.108~111.153` · `www` CNAME `whiskyworld-kr.github.io` · HTTPS 인증서 승인(Let's Encrypt, `parkgolflink.kr`+`www`)
 - [ ] GitHub Pages 설정에서 **Enforce HTTPS** 켜기 (통합 토큰은 Pages 설정 변경 403 → 저장소 Settings → Pages에서 1회 클릭; 현재 `https_enforced=false`)
-- [ ] DNS/HTTPS 잠금 통과 후 대표님 확인 시에만 `noindex,nofollow`·`robots.txt` 해제 (현재는 절대 해제하지 않음)
+- [x] **공개 색인 전환(2026-12-31)**: 모든 HTML `noindex,nofollow` → `index,follow`(58/58), `robots.txt` `Disallow: /` → `Allow: /` + `Sitemap` 등재, 라이브 58/58 검증
 - [ ] `verified17.json` 레코드의 주소·전화·운영시간 등 추가 항목을 공식 출처에서 확인해 보강
 - [ ] 미확인 지역(경기·대구·울산·전북·제주 등) 구장 레코드 승격
 - [ ] 문의 접수 창구(이메일·양식) 개설 후 `contact.html`·`privacy.html` 갱신

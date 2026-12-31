@@ -4,8 +4,8 @@ region17: 17 (+ index 1)
 guide15: 15 (+ index 1)
 course: 19 VERIFIED / 4 excluded (leaked 0)
 html files: 58 / sitemap urls: 58
-robots.txt: Disallow: /
-noindex meta on all html: OK
+robots.txt: Allow: / + Sitemap: https://parkgolflink.kr/sitemap.xml
+index,follow meta on all html: 58/58 (missing 0, noindex left 0)
 forbidden word hits: dist=0 project=0
 notice banners: 5 / discount badges: 6
 guides verified: 15/15

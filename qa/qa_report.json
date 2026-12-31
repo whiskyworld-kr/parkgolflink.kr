@@ -1,5 +1,5 @@
 {
-  "base_url": "http://127.0.0.1:41941",
+  "base_url": "http://127.0.0.1:54203",
   "viewports": [
     {
       "name": "m360",
@@ -97,7 +97,7 @@
       "fullscreen_overlays": 0,
       "h1_not_visible": 0,
       "forbidden_word_hits": 0,
-      "noindex_violations": 0,
+      "robots_violations": 0,
       "back_button_violations": 0,
       "scroll_restoration_not_manual": 0,
       "per_page": {
@@ -587,7 +587,7 @@
       "fullscreen_overlays": 0,
       "h1_not_visible": 0,
       "forbidden_word_hits": 0,
-      "noindex_violations": 0,
+      "robots_violations": 0,
       "back_button_violations": 0,
       "scroll_restoration_not_manual": 0,
       "per_page": {
@@ -1077,7 +1077,7 @@
       "fullscreen_overlays": 0,
       "h1_not_visible": 0,
       "forbidden_word_hits": 0,
-      "noindex_violations": 0,
+      "robots_violations": 0,
       "back_button_violations": 0,
       "scroll_restoration_not_manual": 0,
       "per_page": {
@@ -1614,7 +1614,8 @@
     "fullscreen_overlays": 0,
     "h1_not_visible": 0,
     "forbidden_word_hits": 0,
-    "noindex_violations": 0,
+    "robots_violations": 0,
+    "robots_expected": "index,follow",
     "back_button_violations": 0,
     "scroll_restoration_not_manual": 0,
     "notice_banner_pages": 15,
