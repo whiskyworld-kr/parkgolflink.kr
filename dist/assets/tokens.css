@@ -1,54 +1,60 @@
-/* 파크골프장 지역 DB — Phase 1 디자인 토큰 (시니어 UX 기준)
-   1) 밝은 배경·높은 대비: 야외에서도 읽히는 녹색-중성 팔레트
-   2) 본문 글자 17.5px 이상, 줄간격 1.7
+/* 파크골프링크 (ParkGolfLink) — Phase 1 디자인 토큰 (시니어 UX 기준)
+   1) 밝은 화이트 캔버스 + 헤어라인 보더의 깔끔한 에디토리얼 UI
+   2) 본문 글자 17px, 줄간격 1.65
    3) 모든 터치 대상 최소 44px × 44px
    4) 스플래시 없음 — 첫 화면부터 본문 즉시 표시 */
 
 :root {
-  /* Surface */
+  /* Surface — 순수 화이트 캔버스 + 아주 옅은 쿨그레이 */
   --bg: #ffffff;
-  --bg-soft: #f5f8f4;
-  --bg-sage: #e9f1ea;
+  --bg-soft: #f7f8fa;
+  --bg-mute: #f2f4f7;
+  --bg-tile: #f9fafb;
   --surface: #ffffff;
-  --line: #d6e0d3;
-  --line-strong: #a9bca9;
+  --line: #e5e7eb;
+  --line-soft: #eef0f3;
+  --line-strong: #d1d5db;
 
   /* Text */
-  --ink: #132318;
-  --ink-soft: #2f4538;
-  --ink-muted: #4f6357;
+  --ink: #111827;
+  --ink-soft: #4b5563;
+  --ink-muted: #6b7280;
 
-  /* Brand — 차분한 공원 녹색 */
-  --brand: #1c6a43;
-  --brand-dark: #0f4529;
-  --brand-soft: #e1efe6;
+  /* Brand — 깊은 포레스트 (활성 탭·포인트에만 아껴서 사용) */
+  --brand: #0f3d2e;
+  --brand-dark: #0b2b20;
+  --brand-soft: #e9f1ed;
 
-  /* Status tones (4칸 요약 카드) */
-  --ok-bg: #e0f1e6;
-  --ok-ink: #0f4f2c;
-  --info-bg: #e4eef8;
-  --info-ink: #17486e;
-  --warn-bg: #fff1d9;
-  --warn-ink: #744300;
-  --muted-bg: #edf0ec;
-  --muted-ink: #45564a;
+  /* Status tones (4칸 요약 카드) — 점(dot)과 옅은 배경만으로 구분 */
+  --ok-dot: #12b76a;
+  --ok-ink: #067647;
+  --ok-bg: #ecfdf3;
+  --info-dot: #2563eb;
+  --info-ink: #1d4ed8;
+  --info-bg: #eff6ff;
+  --warn-dot: #f79009;
+  --warn-ink: #b45309;
+  --warn-bg: #fff7ed;
+  --muted-dot: #9ca3af;
+  --muted-ink: #6b7280;
+  --muted-bg: #f3f4f6;
 
   /* Focus / alerts */
-  --focus: #0a58ca;
-  --notice-bg: #fff8e8;
-  --notice-line: #ecd7aa;
-  --notice-ink: #5c3a00;
+  --focus: #2563eb;
+  --notice-bg: #f7f8fa;
+  --notice-line: #e5e7eb;
+  --notice-ink: #4b5563;
 
   /* Typography */
-  --font-sans: "Pretendard", "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", "맑은 고딕", system-ui, -apple-system, "Segoe UI", sans-serif;
-  --fs-body: 17.5px;
+  --font-sans: "Pretendard Variable", "Pretendard", -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", "맑은 고딕", system-ui, "Segoe UI", sans-serif;
+  --fs-body: 17px;
   --fs-sm: 15px;
   --fs-xs: 13.5px;
-  --fs-h1: clamp(1.7rem, 4.8vw, 2.4rem);
-  --fs-h2: clamp(1.28rem, 2.8vw, 1.6rem);
+  --fs-h1: clamp(1.7rem, 5.4vw, 2.4rem);
+  --fs-h2: clamp(1.25rem, 2.6vw, 1.5rem);
   --fs-h3: 1.125rem;
-  --lh-body: 1.7;
-  --lh-tight: 1.3;
+  --lh-body: 1.65;
+  --lh-tight: 1.28;
 
   /* Layout */
   --container: 1080px;
@@ -57,11 +63,11 @@
   --radius: 14px;
   --radius-sm: 10px;
   --radius-pill: 999px;
-  --shadow-sm: 0 1px 2px rgba(19, 35, 24, 0.06), 0 3px 10px rgba(19, 35, 24, 0.05);
-  --shadow-md: 0 2px 4px rgba(19, 35, 24, 0.07), 0 8px 22px rgba(19, 35, 24, 0.08);
+  --shadow-sm: 0 1px 2px rgba(17, 24, 39, 0.04);
+  --shadow-md: 0 4px 16px rgba(17, 24, 39, 0.07);
 
-  /* Sticky header(2줄) 높이 — 앵커 스크롤 여백 계산용 */
-  --header-h: 108px;
+  /* Sticky header(상단바 56px + 탭 스트립) 높이 — 앵커 스크롤 여백 계산용 */
+  --header-h: 112px;
 
   /* Spacing scale */
   --sp-1: 4px;
@@ -77,6 +83,6 @@
 @media (min-width: 768px) {
   :root {
     --gutter: 24px;
-    --header-h: 112px;
+    --header-h: 116px;
   }
 }

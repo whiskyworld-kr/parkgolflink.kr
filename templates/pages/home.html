@@ -1,22 +1,17 @@
 <section class="hero" aria-labelledby="home-title">
-  <p class="eyebrow">파크골프장 지역 DB · Phase 1 로컬 골격</p>
-  <h1 id="home-title">파크골프장, 네 칸으로 먼저 봅니다.</h1>
+  <p class="eyebrow">파크골프장 지역 안내</p>
+  <h1 id="home-title">파크골프장, 네&nbsp;칸으로 먼저 봅니다.</h1>
   <p class="lead">예약 방법, 관외 이용, 이용료, 홀 수를 공식 출처로 확인된 구장만 정리합니다. 확인되지 않은 항목은 '미확인'으로 표시합니다.</p>
   <div class="hero__actions">
     <a class="btn" href="/region/">지역별 구장 찾기</a>
     <a class="btn btn--ghost" href="/guide/">입문 가이드 보기</a>
   </div>
   <div class="stat-strip" role="list" aria-label="현재 정리 현황">
-    <div class="stat" role="listitem"><div class="stat__num">{{STAT_COURSES}}</div><div class="stat__label">확인된 구장</div></div>
-    <div class="stat" role="listitem"><div class="stat__num">{{STAT_REGIONS}}</div><div class="stat__label">지역(시·도)</div></div>
-    <div class="stat" role="listitem"><div class="stat__num">{{STAT_GUIDES}}</div><div class="stat__label">이용 가이드</div></div>
+    <div class="stat" role="listitem"><span class="stat__num">{{STAT_COURSES}}</span><span class="stat__label">확인된 구장</span></div>
+    <div class="stat" role="listitem"><span class="stat__num">{{STAT_REGIONS}}</span><span class="stat__label">지역</span></div>
+    <div class="stat" role="listitem"><span class="stat__num">{{STAT_GUIDES}}</span><span class="stat__label">가이드</span></div>
   </div>
 </section>
-
-<div class="notice" role="note">
-  <span class="notice__tag">Phase 1</span>
-  <span>로컬 골격 단계입니다. 아직 검색엔진에 노출되지 않으며(noindex · robots Disallow), 공식 출처로 확인된 구장만 게시합니다. 데이터 기준일 {{DATA_DATE}}.</span>
-</div>
 
 <section class="section" aria-labelledby="quick-title">
   <div class="section__head">
@@ -74,4 +69,5 @@
   <div class="notice notice--info" role="note">
     <span>공식 출처 우선 · 최종 확인일 표시 · 확인되지 않은 내용은 '미확인' · 운영기관 공식 안내가 항상 우선합니다. 자세한 내용은 <a class="inline-link" href="/about.html">소개</a>와 <a class="inline-link" href="/terms.html">이용약관·운영기준</a>에서 확인하세요.</span>
   </div>
+  <p class="phase-note" role="note">Phase 1 · 로컬 골격 단계입니다. 아직 검색엔진에 노출되지 않으며(noindex · robots Disallow), 공식 출처로 확인된 구장만 게시합니다. 데이터 기준일 {{DATA_DATE}}.</p>
 </section>

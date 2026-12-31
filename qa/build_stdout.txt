@@ -1,4 +1,4 @@
-=== parkgolf-db Phase 1 build ===
+=== parkgolflink (파크골프링크) Phase 1 build ===
 policy5: 5
 region17: 17 (+ index 1)
 guide15: 15 (+ index 1)

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""파크골프장 지역 DB — Phase 1 로컬 Playwright QA.
+"""파크골프링크 (ParkGolfLink) — Phase 1 로컬 Playwright QA.
 
 dist/ 를 127.0.0.1 임의 포트로 서빙한 뒤(외부 노출 없음), 세 뷰포트
 (360x780, 390x844, 1280x800)에서 모든 페이지를 검사한다.
@@ -391,20 +391,20 @@ def main() -> int:
 
             sp.goto(base + "/", wait_until="load")
             sp.wait_for_timeout(150)
-            p1 = SHOTS_DIR / "local-m360-home.png"
+            p1 = SHOTS_DIR / "local-m360-home-v2.png"
             sp.screenshot(path=str(p1))
             results["screenshots"].append(str(p1))
 
             sp.goto(base + "/region/seoul/", wait_until="load")
             sp.wait_for_timeout(150)
-            p2 = SHOTS_DIR / "local-m360-region-seoul.png"
+            p2 = SHOTS_DIR / "local-m360-region-seoul-v2.png"
             sp.screenshot(path=str(p2))
             results["screenshots"].append(str(p2))
 
             sp.goto(base + "/course/gyeonggi/yangpyeong/", wait_until="load")
             sp.evaluate("document.getElementById('summary').scrollIntoView({block: 'start'})")
             sp.wait_for_timeout(200)
-            p3 = SHOTS_DIR / "local-m360-course-card.png"
+            p3 = SHOTS_DIR / "local-m360-course-card-v2.png"
             sp.screenshot(path=str(p3))
             results["screenshots"].append(str(p3))
 
@@ -443,7 +443,7 @@ def main() -> int:
                 json.dumps(results, ensure_ascii=False, indent=2) + "\n", encoding="utf-8"
             )
 
-            print("=== parkgolf-db Phase 1 Playwright QA ===")
+            print("=== parkgolflink (파크골프링크) Phase 1 Playwright QA ===")
             print(f"pages x viewports: {len(paths)} x {len(VIEWPORTS)} = {summary['total_checks']} checks")
             for name, v in results["per_viewport"].items():
                 print(

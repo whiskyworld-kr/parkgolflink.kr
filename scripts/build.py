@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""파크골프장 지역 DB — Phase 1 정적 골격 빌더 (로컬 전용).
+"""파크골프링크 (ParkGolfLink) — Phase 1 정적 골격 빌더 (로컬 전용).
 
 하는 일
   1. data/regions.json, data/guides.json, data/courses.json 을 읽고 검증한다.
@@ -29,7 +29,7 @@ QA_DIR = ROOT / "qa"
 
 # Phase 1 로컬 전용 자리표시자 도메인(.example 예약 TLD — 실제로 열리지 않음).
 # 배포 전에 실제 도메인으로 바꾼다. 지금은 절대 외부에 올리지 않는다.
-SITE_ORIGIN = "https://parkgolf-db.example"
+SITE_ORIGIN = "https://parkgolflink.example"
 
 # 금지어: 1음절 'ㅅ+ㅏ+ㄴ' (U+C2FC). 이스케이프로만 표기해 소스에도 글자가 남지 않게 한다.
 FORBIDDEN_CHAR = "\uc2fc"
@@ -476,7 +476,7 @@ def build() -> dict:
     # ── policy5 ──
     b.write_page(
         "/",
-        title="파크골프장 지역 DB — 지역별 파크골프장 4칸 요약 (Phase 1 로컬 골격)",
+        title="파크골프링크 — 지역별 파크골프장 4칸 요약 (Phase 1 로컬 골격)",
         description="전국 17개 시·도 파크골프장의 예약·관외 이용·이용료·홀 수를 공식 출처로 확인해 4칸 요약으로 정리합니다.",
         active="home",
         back_parent=None,
@@ -494,14 +494,14 @@ def build() -> dict:
     counts["policy5"] += 1
 
     policy_pages = [
-        ("/about.html", "소개 — 파크골프장 지역 DB",
-         "파크골프장 지역 DB (가칭)의 목적, Phase 1 현황, 정보를 싣는 기준을 안내합니다.", "pages/about.html", "about"),
-        ("/contact.html", "문의 — 파크골프장 지역 DB",
+        ("/about.html", "소개 — 파크골프링크",
+         "파크골프링크(ParkGolfLink)의 목적, Phase 1 현황, 정보를 싣는 기준을 안내합니다.", "pages/about.html", "about"),
+        ("/contact.html", "문의 — 파크골프링크",
          "정보 수정 제보와 오류 신고, Phase 1 문의 안내.", "pages/contact.html", ""),
-        ("/privacy.html", "개인정보처리방침 — 파크골프장 지역 DB",
-         "파크골프장 지역 DB (가칭)의 개인정보처리방침입니다.", "pages/privacy.html", ""),
-        ("/terms.html", "이용약관·운영기준 — 파크골프장 지역 DB",
-         "파크골프장 지역 DB (가칭)의 이용약관과 정보 운영 기준입니다.", "pages/terms.html", ""),
+        ("/privacy.html", "개인정보처리방침 — 파크골프링크",
+         "파크골프링크(ParkGolfLink)의 개인정보처리방침입니다.", "pages/privacy.html", ""),
+        ("/terms.html", "이용약관·운영기준 — 파크골프링크",
+         "파크골프링크(ParkGolfLink)의 이용약관과 정보 운영 기준입니다.", "pages/terms.html", ""),
     ]
     for path, title, desc, tpl, active in policy_pages:
         b.write_page(path, title=title, description=desc, content=render(tpl), active=active, back_parent="/")
@@ -510,7 +510,7 @@ def build() -> dict:
     # ── region17 (+ index) ──
     b.write_page(
         "/region/",
-        title="지역별 파크골프장 — 전국 17개 시·도 | 파크골프장 지역 DB",
+        title="지역별 파크골프장 — 전국 17개 시·도 | 파크골프링크",
         description="전국 17개 시·도의 파크골프장 목록. 공식 출처로 확인된 구장만 지역별로 게시합니다.",
         active="region",
         back_parent="/",
@@ -582,7 +582,7 @@ def build() -> dict:
 
         b.write_page(
             f"/region/{code}/",
-            title=f"{r['name']} 파크골프장 — 지역별 구장 정보 | 파크골프장 지역 DB",
+            title=f"{r['name']} 파크골프장 — 지역별 구장 정보 | 파크골프링크",
             description=f"{r['name']} 파크골프장 목록. 예약·관외 이용·이용료·홀 수를 공식 출처로 확인된 구장만 게시합니다.",
             active="region",
             back_parent="/region/",
@@ -605,7 +605,7 @@ def build() -> dict:
     # ── guide15 (+ index) ──
     b.write_page(
         "/guide/",
-        title="파크골프 이용 가이드 15편 | 파크골프장 지역 DB",
+        title="파크골프 이용 가이드 15편 | 파크골프링크",
         description="파크골프 입문 준비물, 기본 규칙, 점수 계산, 예약 방법, 관외 이용, 겨울철 휴장까지 15편으로 정리한 이용 가이드.",
         active="guide",
         back_parent="/",
@@ -649,7 +649,7 @@ def build() -> dict:
         ]
         b.write_page(
             f"/guide/{g['slug']}/",
-            title=f"{g['title']} — 파크골프 가이드 | 파크골프장 지역 DB",
+            title=f"{g['title']} — 파크골프 가이드 | 파크골프링크",
             description=g["summary"],
             active="guide",
             back_parent="/guide/",
@@ -689,7 +689,7 @@ def build() -> dict:
         ]
         b.write_page(
             f"/course/{c['region']}/{c['slug']}/",
-            title=f"{c['name']} — 예약·이용료·홀 수 4칸 요약 | 파크골프장 지역 DB",
+            title=f"{c['name']} — 예약·이용료·홀 수 4칸 요약 | 파크골프링크",
             description=f"{c['name']} ({r['name']}) 공식 출처 확인 정보. 예약 방법, 관외 이용, 이용료, 홀 수를 4칸 요약으로 정리했습니다.",
             active="region",
             back_parent=f"/region/{c['region']}/",
@@ -775,7 +775,7 @@ def build() -> dict:
         json.dumps(report, ensure_ascii=False, indent=2) + "\n", encoding="utf-8"
     )
 
-    print("=== parkgolf-db Phase 1 build ===")
+    print("=== parkgolflink (파크골프링크) Phase 1 build ===")
     print(f"policy5: {counts['policy5']}")
     print(f"region17: {counts['region17']} (+ index {counts['region_index']})")
     print(f"guide15: {counts['guide15']} (+ index {counts['guide_index']})")

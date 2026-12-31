@@ -1,6 +1,6 @@
-# 파크골프장 지역 DB (가칭) — Phase 1 로컬 골격
+# 파크골프링크 (약칭 파골링) — Phase 1 로컬 골격
 
-전국 17개 시·도의 파크골프장 정보를 지역별로 찾아보고, **예약 가능 여부 · 관외 이용 가능 · 이용료·무료 여부 · 홀 수·규모**를 4칸 요약 카드로 먼저 보여 주는 정적 사이트의 Phase 1 골격입니다.
+전국 17개 시·도의 파크골프장 정보를 지역별로 찾아보고, **예약 가능 여부 · 관외 이용 가능 · 이용료·무료 여부 · 홀 수·규모**를 4칸 요약 카드로 먼저 보여 주는 정적 사이트의 Phase 1 골격입니다. 사이트 이름은 **파크골프링크**(약칭 **파골링**)입니다.
 
 - 작업 ID: `PG-PHASE1-SKELETON-HARU-20261231`
 - 데이터 기준일: `2026-12-31`
@@ -28,8 +28,8 @@ parkgolf-db/
 │  └─ pages/                 # home, about, contact, privacy, terms, region_index, region,
 │                            # guide_index, guide, course
 ├─ assets/
-│  ├─ tokens.css             # 디자인 토큰 (색·글자·간격·44px 터치 기준)
-│  ├─ style.css              # 공통 스타일 (라이트 배경, 2×2 4칸 요약 카드, 반응형 표)
+│  ├─ tokens.css             # 디자인 토큰 (화이트·헤어라인 색계, 글자·간격·44px 터치 기준)
+│  ├─ style.css              # 공통 스타일 (화이트 캔버스, 2×2 4칸 요약 타일, 반응형 표)
 │  ├─ nav.js                 # 전역 뒤로가기 도우미 (sessionStorage 스택 + 스크롤 복원)
 │  └─ favicon.svg
 ├─ scripts/
@@ -117,15 +117,20 @@ python3 scripts/qa_playwright.py
 - 편집 기준: `공식 출처로 확인된 내용만 반영 · 확인되지 않은 수치는 '미확인'으로 표시 · 방문 전 운영기관 안내 우선`
 - 문서 상태: `초안(DRAFT) · 공식 출처 확인 전`
 
-## 디자인 토큰 요약 (`assets/tokens.css`)
+## 디자인 토큰 요약 (`assets/tokens.css`) — v2 화이트·헤어라인 리디자인
 
-- **라이트 배경**: `#FFFFFF` / `#F5F8F4` / `#E9F1EA`, 차분한 공원 녹색 브랜드 `#1C6A43`, 본문 잉크 `#132318`, 상태 톤(ok/info/warn/muted) 고대비.
-- **본문 글자**: `17.5px`, 줄간격 `1.7`. 보조 문구 15px·13.5px, 표 16px.
+- **캔버스**: 순수 `#FFFFFF`, 보조 서피스 `#F7F8FA` / `#F2F4F7` / 타일 `#F9FAFB`, 헤어라인 보더 `#E5E7EB` · `#EEF0F3`.
+- **텍스트**: 본문 잉크 `#111827`, 보조 `#4B5563`, 뮤트 `#6B7280`.
+- **포인트 컬러**: 깊은 포레스트 `#0F3D2E` 를 아이브로우·출처 링크·카운트 배지에만 아껴서 사용. 활성 탭·기본 버튼은 `#111827`.
+- **상태 톤(ok/info/warn/muted)**: 4칸 요약 타일의 7px 점(dot) 색으로만 구분(`#12B76A`, `#2563EB`, `#F79009`, `#9CA3AF`), 값은 잉크색.
+- **본문 글자**: `17px`, 줄간격 `1.65`, 자간 `-0.01em`. 보조 문구 15px·13.5px, 표 16px.
+- **헤더**: 상단바 56px(뒤로가기 알약 + 워드마크 `파크골프링크`) + 가로 스크롤 알약 탭 스트립(활성 = `#111827` 흰 글자, 비활성 = `#F3F4F6`).
 - **터치 대상**: 모든 버튼·내비 링크·칩·타일·뒤로가기·출처 링크 `min-height/min-width: 44px`. (본문 속 인라인 링크 `.inline-link` 와 건너뛰기 링크만 예외)
-- **4칸 요약 카드**: 모바일 2×2 그리드(`.summary-grid`), 라벨 + 큰 값(21px) + 상세 한 줄. 톤별 점·글자색으로 상태 구분.
+- **4칸 요약 카드**: 모바일 2×2 그리드(`.summary-grid`), `#F9FAFB` 타일 + 헤어라인 보더 14px 라운드. 라벨 14px 뮤트 + 상태 점, 값 21px(데스크톱 22px) 잉크, 상세 14px 뮤트.
 - **스플래시 없음**: 첫 응답 HTML 에 본문이 그대로 들어 있고, 고정 전체 화면 오버레이·스플래시 요소가 없다.
 - **가로 넘침 0**: 360px 에서 표는 카드형으로 쌓이고(`data-label`), 긴 URL 은 `overflow-wrap:anywhere`.
 - **뒤로가기 버튼**: 홈을 제외한 모든 페이지 헤더에 고정(sticky header)으로 제공.
+- **Phase 1 안내**: 홈의 큰 노란 콜아웃을 없애고 '정보 기준' 섹션 아래 조용한 한 줄 캡션 알약(`.phase-note`)으로 이동.
 
 ## 뒤로가기 도우미 (`assets/nav.js`)
 
@@ -138,7 +143,7 @@ python3 scripts/qa_playwright.py
 
 - 대상: `sitemap.xml` 의 전체 42개 경로 × 3 뷰포트(360×780, 390×844, 1280×800) = **126건 검사, 실패 0건**
 - 가로 넘침 최대: **0px** (세 뷰포트 모두)
-- 본문 글자 최소: **17.5px**
+- 본문 글자 최소: **17px**
 - 인터랙티브 터치 대상 최소 높이/너비: **44px / 44px**
 - console error **0**, pageerror **0**, HTTP ≥ 400 **0**, requestfailed **0**
 - 스플래시 요소 **0**, 전체 화면 오버레이 **0**, h1 미표시 **0**
@@ -151,13 +156,15 @@ python3 scripts/qa_playwright.py
 
 ### 스크린샷 (360×780, 2x)
 
-- `/workspace/downloads/parkgolf_skeleton_20261231/local-m360-home.png`
-- `/workspace/downloads/parkgolf_skeleton_20261231/local-m360-region-seoul.png`
-- `/workspace/downloads/parkgolf_skeleton_20261231/local-m360-course-card.png`
+- `/workspace/downloads/parkgolf_skeleton_20261231/local-m360-home-v2.png`
+- `/workspace/downloads/parkgolf_skeleton_20261231/local-m360-region-seoul-v2.png`
+- `/workspace/downloads/parkgolf_skeleton_20261231/local-m360-course-card-v2.png`
+
+(v1 스크린샷 `local-m360-home.png` · `local-m360-region-seoul.png` · `local-m360-course-card.png` 도 같은 폴더에 이전 버전 기록으로 남아 있다.)
 
 ## Phase 2로 넘어가기 전 체크리스트
 
-- [ ] `scripts/build.py` 의 `SITE_ORIGIN`(현재 `https://parkgolf-db.example` 자리표시자)을 실제 도메인으로 교체
+- [ ] `scripts/build.py` 의 `SITE_ORIGIN`(현재 `https://parkgolflink.example` 자리표시자)을 실제 도메인으로 교체
 - [ ] `noindex,nofollow` 메타와 `robots.txt Disallow: /` 해제 여부 결정 (Phase 1 에서는 절대 해제하지 않음)
 - [ ] 가이드 15편의 공식 출처 링크 연결 및 최종 확인일 채우기
 - [ ] 지역별 구장 레코드를 공식 출처로 확인해 `status: "VERIFIED"` 로 승격

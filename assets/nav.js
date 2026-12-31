@@ -1,4 +1,4 @@
-/* 파크골프장 지역 DB — Phase 1 전역 뒤로가기 도우미
+/* 파크골프링크 (ParkGolfLink) — Phase 1 전역 뒤로가기 도우미
    - sessionStorage 기반의 단순 뒤로가기 스택
    - history.scrollRestoration = 'manual' 로 브라우저 스크롤 복원을 끄고 직접 복원
    - 스택이 비어 있으면 버튼의 data-parent(부모/홈 경로)로 이동 */
